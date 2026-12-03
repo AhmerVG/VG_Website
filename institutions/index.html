@@ -529,7 +529,7 @@ section[aria-label="The ask"]{padding-top:48px}
       <div class="rows" role="group" aria-label="What a lender needs" id="rows"></div>
       <div class="detail" id="detail" aria-live="polite"></div>
     </div>
-    <div class="forl3"><p class="forl">A lender needs 5 things from a borrower, set out in the panel above. The hubs hold full evidence on 3 of them and part of the evidence on the other 2.</p><p class="forl">The FPO at Tando Allahyar was registered in 2026. The other 3 hubs have no legal form of their own yet. The next step for each hub is to borrow in its own name, through its FPO.</p><p class="forl">Until then, credit risk sits in 2 places. In the 4 value chains under contract, the buyer has funded the season since 2022. Each loan is settled against the crop the buyer buys. In the other 4 value chains, the hub bears the input cost and carries the credit risk.</p></div>
+    <div class="forl3"><p class="forl">A lender needs 5 things from a borrower, set out in the panel above. The hubs hold full evidence on 3 of them and part of the evidence on the other 2.</p><p class="forl">The FPO at Tando Allahyar was registered in 2026. The other 3 hubs have no legal form of their own yet. The next step for each hub is to borrow in its own name, through its FPO.</p><p class="forl">Until then, credit risk sits in 2 places. In the 4 value chains under contract, the buyer has funded the season since 2022. The buyer's funding is settled against the crop the buyer buys. In the other 4 value chains, the hub bears the input cost and carries the credit risk.</p></div>
   </div>
 </section>
 
@@ -631,9 +631,9 @@ function dots(id,fn){const g=document.getElementById(id);SC.forEach(([a,b])=>{co
 /* ===== Scorecard: what a lender needs (text from the current page) ===== */
 const LEND=[
  {need:'Predictability',num:'15 crop cycles',hub:'done',short:'A record of repeated seasons',note:'A buyer contract was signed before sowing in each of the 15 crop cycles.'},
- {need:'Visibility',num:'10,200 farmers · 18 clusters',hub:'done',short:'Farmers and fields on record',note:'The hubs hold cluster maps, farmer registrations, satellite crop health data and traceability records.'},
+ {need:'Visibility',num:'10,200 farmers served, including farmers outside the 18 clusters',hub:'done',short:'Farmers and fields on record',note:'The hubs hold cluster maps, farmer registrations, satellite crop health data and traceability records.'},
  {need:'Cash-flow data',num:'15 crop cycles of settlements',hub:'done',short:'Settlements on record',note:'Every settlement runs through the hub and is recorded there.'},
- {need:'Diversification',num:'8 running value chains',hub:'partly',short:'Spread across crops and buyers',note:'8 value chains are running. 3 more are in development or trials. Of the 8, 4 are under contract to national processors and 4 sell through other channels. The 18 clusters sit across the 4 hubs. No single buyer takes all of the hubs\' sales.'},
+ {need:'Diversification',num:'8 running value chains',hub:'partly',short:'Spread across crops and buyers',note:'8 value chains are running. 3 more are in development or trials. Of the 8, 4 are under contract to national processors and 4 sell to other buyers agreed before sowing. The 18 clusters sit across the 4 hubs. No single buyer takes all of the hubs\' sales.'},
  {need:'Market access',num:'4 value chains under contract',hub:'partly',short:'Contracts with national processors',note:'Each of the 4 has a contract with a national processor, agreed before sowing.'}
 ];
 const rowsEl=document.getElementById('rows'), detail=document.getElementById('detail');
@@ -675,17 +675,17 @@ const STAGES=[
   ['Crop quality: handling',3,0,'Farmers still sold the crop raw, after drying it on open ground.',ING.q],
   ['Input / agronomy',0,1,'The input and agronomy risk was reduced by agronomy designed for each crop, input credit designed for each cluster and skills built to meet each buyer’s needs.',ING.ag,'solved'],
   ['Price & offtake',2,2,'Price and offtake held: 2021 was not a price or offtake failure. Sales were still concentrated. That risk was not tested that year.',ING.pr],
-  ['Governance',1,1,'VGreen held the only hub. The collapse was a credit and climate failure. Governance was not the cause.',ING.gv],
+  ['Governance',1,1,'VGreen held both hubs, at Tando Allahyar and Phool Nagar. The collapse was a credit and climate failure. Governance was not the cause.',ING.gv],
   ['Predictability & evidence',3,0,'This was where the risk cost the most. With no record of repeated cycles, 1 good cycle was taken as proof. VGreen decided to scale on a single cycle.',ING.pe,'broke']]},
- {yr:'2022–24',t:'2022–24: the buyer funds the season',story:'In the 4 value chains under contract, the buyer funds the season and carries the credit risk. In the other 4, the hub bears the input cost and carries the credit risk. VGreen supervises the farming and is responsible for the agronomy. Loans are settled against the crop at harvest. Grading and drying moved into the hub. The governance risk that arrived with the hub in 2020 became material.',chips:[
-  ['Credit',1,2,'Closed-loop lending began, under a buyback agreement. The buyer funds the season. The loan is settled against the crop the buyer buys, not repaid separately.',ING.cr],
+ {yr:'2022–24',t:'2022–24: the buyer funds the season',story:'In the 4 value chains under contract, the buyer funds the season and carries the credit risk. In the other 4, the hub bears the input cost and carries the credit risk. VGreen supervises the farming and is responsible for the agronomy. The buyer’s funding is settled against the crop at harvest. Grading and drying moved into the hub. The governance risk that arrived with the hub in 2020 became material.',chips:[
+  ['Credit',1,2,'Value-chain financing began, under a buyback agreement. The buyer funds the season. The funding is settled against the crop the buyer buys, not repaid separately.',ING.cr],
   ['Climate',3,0,'Climate risk stayed with the farmer when credit risk moved.',ING.cl],
   ['Crop quality: handling',2,4,'The hub grades, dries and traces the crop, so this risk moved off the farmer.',ING.q],
-  ['Price & offtake',1,2,'4 value chains were under contract to processors. 4 more were brought together at the hub and sold through other channels. The season\'s sales stopped depending on 1 buyer.',ING.pr],
+  ['Price & offtake',1,2,'4 value chains were under contract to processors. 4 more were brought together at the hub and sold to other buyers agreed before sowing. The season\'s sales stopped depending on 1 buyer.',ING.pr],
   ['Governance',3,1,'Governance became a material risk. At 1 hub, farmers disputed the weight deducted for moisture. At another, decisions were deadlocked. The 4 hubs run 4 different ownership structures, each built for its own cluster. VGreen does the governance work.',ING.gv],
   ['Predictability & evidence',2,4,'The contracts gave forward visibility. The hub also began to record each cycle. That record is the historical evidence a lender reads later.',ING.pe,'building']]},
  {yr:'2025',t:'Climate risk carried by partners, for the first time',story:'Floods hit about 300 farmers. Under contract, 3 value-chain finance partners carried the first loss through a loan freeze, first-loss cover and an input-cost waiver. In return, both sides made a 3-year supply commitment: farmers to supply and processors to buy. Farmers trusted VGreen because VGreen was present at the hub. That trust had begun to spread to other clusters.',chips:[
-  ['Credit',1,2,'The same closed-loop lending continued. The record now covers 15 crop cycles.',ING.cr],
+  ['Credit',1,2,'The same value-chain financing continued. The record now covers 15 crop cycles.',ING.cr],
   ['Climate',2,3,'Under contract, 3 partners carried the first loss for about 300 farmers.',ING.cl],
   ['Crop quality: handling',1,4,'The hub runs programmes for traceability, disease load and aflatoxin (a mould poison that buyers test for).',ING.q],
   ['Price & offtake',1,2,'Supply commitments cover several buyers and channels.',ING.pr],
