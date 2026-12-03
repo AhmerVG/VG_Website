@@ -1,57 +1,1013 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>How it works · VGreen</title>
-    <meta name="description" content="How the VGreen model works, part by part: the season, the household cash position, the 2 contracts and who pays whom, the 4 functions, the structure being built, how trust is built, and the record from 2018 to today." />
-    <meta name="theme-color" content="#06110B" />
-    <link rel="canonical" href="https://vgreen.com.pk/overview/" />
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How it works · VGreen</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<meta name="description" content="How the VGreen model works: market-led agriculture, the 7 steps inside a hub, the 2 contracts and who pays whom, and the structure being built from 1 farmer to a farmer-owned national company.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ===== VGreen design tokens (same as Page 1) ===== */
+:root{
+  --green:#1B4332; --green-2:#2D6A4F; --green-soft:#DCE5DC;
+  --canvas:#F7F5F0; --sand:#EDE8DF; --sand-2:#E2DACB;
+  --terra:#C86D2D; --terra-ink:#9E4F18; --terra-soft:#F6E4D6;
+  --ink:#1E2420; --ink-2:#4A524C; --line:#CFC6B5;
+  --serif:"Newsreader", Georgia, serif; --sans:"Source Sans 3","Segoe UI",system-ui,sans-serif;
+  --max:1240px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--canvas);color:var(--ink);font-family:var(--sans);font-size:18px;line-height:1.55;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 32px}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:500;letter-spacing:-.01em;margin:0;color:var(--green)}
+h1{font-size:clamp(40px,5.2vw,68px);line-height:1.05}
+h2{font-size:clamp(30px,3.6vw,46px);line-height:1.1}
+h3{font-size:26px;line-height:1.2}
+p{margin:0}
+.eyebrow{font-weight:700;font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:var(--terra-ink);display:flex;align-items:center;gap:10px;margin-bottom:18px}
+.eyebrow::before{content:"";width:28px;height:2px;background:var(--terra)}
+.lede{font-size:20px;color:var(--ink-2);max-width:64ch}
+section{padding:72px 0}
+.sand{background:var(--sand)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:18px;line-height:1;padding:16px 22px;border-radius:999px;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:background .2s,color .2s}
+.btn svg{width:18px;height:18px}
+.btn-terra{background:var(--terra);color:#fff}.btn-terra:hover{background:var(--terra-ink)}
+.btn-outline{border-color:var(--green);color:var(--green)}.btn-outline:hover{background:var(--green);color:var(--canvas)}
+.btn-green{background:var(--green);color:var(--canvas)}
+:focus-visible{outline:3px solid var(--terra);outline-offset:3px}
+.draft{font-size:13px;font-weight:600;color:var(--terra-ink);background:var(--terra-soft);border:1px dashed var(--terra);padding:2px 8px;border-radius:6px;white-space:normal;display:inline-block;line-height:1.35}
+.note{font-size:14px;color:var(--ink-2)}
 
-    <!-- Social preview. og:image must be an absolute URL: scrapers fetch it from the public web,
-         so a relative path or a data URI shows nothing. og.png sits at the site root. If the site
-         ever moves off vgreen.com.pk, change SITE in pages.mjs and rebuild. -->
-    <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="VGreen" />
-    <meta property="og:url" content="https://vgreen.com.pk/overview/" />
-    <meta property="og:title" content="How it works · VGreen" />
-    <meta property="og:description" content="How the VGreen model works, part by part: the season, the household cash position, the 2 contracts and who pays whom, the 4 functions, the structure being built, how trust is built, and the record from 2018 to today." />
-    <meta property="og:image" content="https://vgreen.com.pk/og.png" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="VGreen. The buyer is secured before the crop is sown." />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="How it works · VGreen" />
-    <meta name="twitter:description" content="How the VGreen model works, part by part: the season, the household cash position, the 2 contracts and who pays whom, the 4 functions, the structure being built, how trust is built, and the record from 2018 to today." />
-    <meta name="twitter:image" content="https://vgreen.com.pk/og.png" />
+/* Header */
+header{position:sticky;top:0;z-index:20;background:rgba(247,245,240,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--sand-2)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:76px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--serif);font-size:28px;font-weight:600;color:var(--green)}
+.logo svg{width:34px;height:34px}
+.nav ul{list-style:none;display:flex;gap:28px;margin:0;padding:0}
+.nav ul a{text-decoration:none;font-weight:600;font-size:16px}
+.nav ul a[aria-current]{color:var(--terra-ink);box-shadow:inset 0 -2px 0 var(--terra)}
+.nav .btn{font-size:16px;padding:12px 18px}
+.menu-btn{display:none;background:none;border:0;padding:8px;color:var(--green)}
+.menu-btn svg{width:28px;height:28px}
 
-    <link rel="icon" href="/favicon.png" />
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <!-- Fonts are loaded WITHOUT blocking rendering (9 Sep 2026, after an independent audit).
-         A render-blocking stylesheet on a third-party server means a slow response from Google
-         holds the whole page blank: measured at 3.4s blank for a 3s response and 10.4s for a
-         10s one, with the site fully downloaded and idle behind it. That is a real risk on
-         Pakistani networks where fonts.googleapis.com is throttled rather than cleanly blocked.
-         media="print" makes the browser fetch it at low priority without waiting for it; onload
-         switches it to "all" so it applies the moment it arrives. The page paints immediately in
-         the fallback faces and swaps when the real ones land. <noscript> keeps it working with
-         JavaScript disabled. Do not put this back to a plain blocking stylesheet link. -->
-    <link rel="stylesheet" media="print" onload="this.media='all';this.onload=null" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" />
-    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" /></noscript>
-    <script type="module" crossorigin src="/assets/vendor-Bfx28lbG.js"></script>
-    <script type="module" crossorigin src="/assets/main-2j7AS1sN.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/main-Cz7I9d4h.css">
-  </head>
-  <body>
-    <!-- Old #/hash links (the site used hash routing until 9 Sep 2026) are redirected to the
-         real address before anything else runs, so bookmarks and links already shared do not
-         all land on the homepage. Safe to remove once those links have aged out. -->
-    <script>if('scrollRestoration' in history){history.scrollRestoration='manual'}</script>
-    <script>(function(){var h=location.hash;if(h.indexOf('#/')!==0){return}var t=h.slice(1);if(t.length>1&&t.charAt(t.length-1)==='/'){t=t.slice(0,-1)}var m={'/':'/','/farmers':'/farmers/','/farmers/small':'/farmers/','/farmers/large':'/farmers/large/','/hubs':'/hubs/','/processors':'/processors/','/exporters':'/exporters/','/model':'/overview/','/overview':'/overview/','/institutions':'/institutions/','/energy':'/energy/','/story':'/story/','/notices':'/notices/'};var d=m[t]||'/';if(d!==location.pathname){location.replace(d)}else{history.replaceState({},'',d)}})()</script>
-    <!-- The block inside #root is static text for crawlers and link previews. React clears it
-         when the app mounts, so no visitor sees it. Keep it true to what the page says. -->
-    <div id="root"><div style="max-width:70ch;margin:0 auto;padding:48px 20px;font-family:system-ui,sans-serif;color:#EEF3EC;background:#06110B"><h1>How the model works, part by part.</h1><p>6 parts, in the order they happen on the ground: the season chain with the 4 functions behind it (finance, aggregation, market linkage, academy), the household cash position through the year, the 2 contracts and the hub fee: who pays whom and what is disclosed to both sides, the structure being built from one farmer to a farmer-owned national company, how trust is built, and the record from 4 farmers to 10,200. The risk board, who holds each risk and how that has changed since 2018, is on the For Institutions page.</p><nav aria-label="VGreen pages"><a href="/" style="color:#7FE3A8;margin-right:14px">VGreen</a><a href="/farmers/" style="color:#7FE3A8;margin-right:14px">Farmers &amp; Farms</a><a href="/hubs/" style="color:#7FE3A8;margin-right:14px">The Hubs</a><a href="/processors/" style="color:#7FE3A8;margin-right:14px">Food Processors</a><a href="/exporters/" style="color:#7FE3A8;margin-right:14px">Exporters</a><a href="/institutions/" style="color:#7FE3A8;margin-right:14px">For Institutions</a><a href="/energy/" style="color:#7FE3A8;margin-right:14px">Energy &amp; Biofuel</a><a href="/story/" style="color:#7FE3A8;margin-right:14px">Company Background</a><a href="/notices/" style="color:#7FE3A8;margin-right:14px">Notices</a></nav></div></div>
-  </body>
+/* Hero */
+.hero{padding:64px 0 88px}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.parts{list-style:none;margin:32px 0 0;padding:0;display:grid;gap:10px;counter-reset:p}
+.parts a{display:grid;grid-template-columns:40px 1fr 20px;gap:14px;align-items:center;text-decoration:none;padding:14px 16px;border:1px solid var(--sand-2);border-radius:14px;background:var(--canvas);transition:border-color .2s}
+.parts a:hover{border-color:var(--green)}
+.parts .n{width:40px;height:40px;border-radius:50%;background:var(--green);color:var(--canvas);display:grid;place-items:center;font-weight:700;font-size:16px}
+.parts .t{font-family:var(--serif);font-size:21px;color:var(--green);line-height:1.2}
+.parts svg{width:20px;height:20px;color:var(--terra)}
+.hero-photo{margin:0;border-radius:22px;overflow:hidden;aspect-ratio:4/5;background:var(--sand);position:relative}
+.hero-photo img{width:100%;height:100%;object-fit:cover}
+.hero-photo figcaption{position:absolute;left:14px;bottom:14px}
+.hero-art svg{width:100%;height:100%;display:block}
+@media (max-width:1080px){.hero-photo.hero-art{aspect-ratio:4/5;max-width:520px;width:100%;margin:0 auto}}
+
+/* 1 Comparison */
+.cmp-head{max-width:820px;margin-bottom:48px}
+.cmp-head .lede{margin-top:18px}
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.side{border-radius:22px;padding:32px 30px;display:flex;flex-direction:column;gap:22px}
+.side.prod{background:var(--canvas);border:1px solid var(--sand-2)}
+.side.mkt{background:var(--green);color:var(--canvas)}
+.side.mkt h3,.side.mkt .tag{color:var(--canvas)}
+.tag{font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#7A3A12}
+.side h3{font-size:30px}
+.chart{border-radius:14px;padding:14px 14px 8px}
+.prod .chart{background:var(--sand)}
+.mkt .chart{background:rgba(247,245,240,.08)}
+.chart svg{width:100%;height:auto;display:block}
+.seq{list-style:none;margin:0;padding:0;display:grid;gap:0;position:relative}
+.seq li{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start;padding:0 0 20px;position:relative}
+.seq li:last-child{padding-bottom:0}
+.seq li::before{content:"";position:absolute;left:21px;top:44px;bottom:0;width:2px}
+.prod .seq li::before{background:repeating-linear-gradient(var(--line) 0 5px,transparent 5px 10px)}
+.mkt .seq li::before{background:rgba(247,245,240,.3)}
+.seq li:last-child::before{display:none}
+.seq .dot{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;position:relative;z-index:1}
+.seq .dot svg{width:24px;height:24px}
+.prod .dot{background:linear-gradient(#FFF4E6,#FBE3CC);color:#C86D2D;border:1.5px dashed #C86D2D}
+.prod li:last-child .dot{color:#B5543A;border-color:#B5543A}
+.mkt .dot{background:rgba(233,180,138,.12);color:#E9B48A;border:1.5px dashed rgba(233,180,138,.6)}
+.mkt li.done .dot{background:var(--terra);border:1.5px solid var(--terra);color:#fff;box-shadow:0 6px 12px rgba(200,109,45,.35)}
+.prod .chart{background:linear-gradient(90deg,#FFF4E6,#FBE3CC 50%,#FFF4E6)!important;border:2px dashed #C86D2D}
+.mkt .chart{background:rgba(247,245,240,.07)!important;border:2px solid rgba(233,180,138,.25)}
+.seq b{display:block;font-size:19px;line-height:1.3;margin-top:9px}
+.seq .st{display:inline-block;margin-top:6px;font-size:13px;font-weight:700;letter-spacing:.04em;padding:3px 10px;border-radius:999px}
+.mkt .st{background:rgba(247,245,240,.14);color:var(--canvas)}
+.mkt li.done .st{background:var(--terra);color:#fff}
+
+/* 2 Hub loop */
+.loop-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;margin-top:48px}
+.ring svg{width:100%;height:auto;display:block;max-width:560px;margin:0 auto}
+.rnode{cursor:pointer}
+.rnode .b{fill:#FFFBF5;stroke:#E2B78E;stroke-width:2;stroke-dasharray:6 5;transition:fill .45s ease,stroke .45s ease}
+.rnode .ic{color:#D29B6A;transition:color .45s ease}
+.rnode text{font-family:var(--sans);font-weight:700;font-size:15px;fill:var(--ink)}
+.rnode text.k{font-size:11.5px;letter-spacing:.1em;fill:var(--ink-2)}
+.rnode.done .b{fill:#1B4332;stroke:#1B4332;stroke-dasharray:none}
+.rnode.done .ic{color:#E9B48A}
+.rnode.on .b{fill:#C86D2D;stroke:#C86D2D;stroke-dasharray:none}
+.rnode.on .ic{color:#fff}
+.rnode.on{filter:drop-shadow(0 6px 12px rgba(200,109,45,.35))}
+.rnode.on text.k{fill:#9E4F18}
+.rnode:hover .b{stroke:var(--terra)}
+.rnode:focus{outline:none}.rnode:focus-visible .b{stroke:var(--green);stroke-width:4;stroke-dasharray:none}
+.spanel{background:var(--canvas);border:1px solid var(--sand-2);border-radius:20px;padding:36px 38px;min-height:330px;display:flex;flex-direction:column}
+.spanel .k{font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--terra-ink)}
+.spanel h3{font-size:34px;margin:10px 0 14px}
+.spanel p{color:var(--ink-2);font-size:18px}
+.spanel .who{display:flex;gap:10px;align-items:center;margin-top:18px;font-size:16px;font-weight:600;color:var(--green)}
+.spanel .who svg{width:22px;height:22px}
+.pnav{display:flex;gap:10px;margin-top:auto;padding-top:26px;align-items:center}
+.pnav button{all:unset;cursor:pointer;width:46px;height:46px;border-radius:50%;border:2px solid var(--green);display:grid;place-items:center;color:var(--green)}
+.pnav button:hover{background:var(--green);color:var(--canvas)}
+.pnav button:focus-visible{outline:3px solid var(--terra);outline-offset:3px}
+.pnav svg{width:20px;height:20px}
+.pnav .count{margin-left:8px;font-size:15px;font-weight:700;color:var(--ink-2)}
+.cs{margin-top:18px;font-size:15px;color:var(--ink-2)}
+
+/* Spirit band */
+.spirit{background:var(--green);color:var(--canvas);padding:88px 0}
+.spirit-grid{display:grid;grid-template-columns:260px 1fr;gap:56px;align-items:center}
+.spirit-art{width:260px;height:auto}
+.spirit-line{font-family:var(--serif);font-size:clamp(32px,4vw,52px);line-height:1.1;color:#fff}
+.spirit-pts{list-style:none;margin:24px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.spirit-pts li{border-top:2px solid var(--terra);padding-top:14px;font-size:18px;color:#DCE5DC}
+.spirit-pts b{color:#fff}
+@media (max-width:720px){.spirit{padding:60px 0}.spirit-grid{grid-template-columns:1fr;gap:24px}.spirit-art{width:150px}.spirit-pts{grid-template-columns:1fr}}
+
+/* 3 Contracts */
+.ct-head{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:end;margin-bottom:40px}
+.ct-head p{color:var(--ink-2)}
+.toggle{display:inline-flex;background:var(--canvas);border:1px solid var(--sand-2);border-radius:999px;padding:5px;gap:4px;margin-bottom:24px}
+.toggle button{all:unset;cursor:pointer;padding:11px 20px;border-radius:999px;font-weight:700;font-size:16px;color:var(--ink-2)}
+.toggle button[aria-pressed=true]{background:var(--green);color:var(--canvas)}
+.toggle button:focus-visible{outline:3px solid var(--terra)}
+.stage-intro{max-width:760px;margin-bottom:24px}
+.stage-intro h3{font-size:28px;margin-bottom:8px}
+.stage-intro p{color:var(--ink-2)}
+.flowbox{background:var(--canvas);border:1px solid var(--sand-2);border-radius:22px;padding:22px}
+.flowbox svg{width:100%;height:auto;display:block}
+.flowbox svg.tall{display:none;max-width:420px;margin:0 auto}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px}
+#st2 .cards{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--canvas);border:1px solid var(--sand-2);border-radius:16px;padding:22px}
+.card .k{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.card .k span{width:36px;height:36px;flex:0 0 36px;border-radius:10px;display:grid;place-items:center;background:var(--green);color:#E9B48A}
+.card .k span svg{width:18px;height:18px}
+.card h4{font-size:21px}
+.card p{font-size:16px;color:var(--ink-2)}
+.legal{margin-top:20px;border-left:4px solid var(--terra);background:var(--canvas);border-radius:0 14px 14px 0;padding:18px 22px;font-size:17px;color:var(--ink-2)}
+.legal b{color:var(--ink)}
+.modes{margin-top:16px;font-size:16px;color:var(--ink-2)}
+[hidden]{display:none!important}
+
+/* 4 Structure */
+.st-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:56px;align-items:start;margin-top:48px}
+.nest{background:var(--sand);border-radius:22px;padding:18px;position:sticky;top:96px}
+.nest svg{width:100%;height:auto;display:block}
+.nest .note{padding:6px 8px 2px}
+.tiers{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.tier{display:grid;grid-template-columns:54px 1fr;gap:16px;background:var(--canvas);border:1.5px solid var(--sand-2);border-radius:16px;padding:18px 20px;cursor:pointer;transition:border-color .2s}
+.tier:hover,.tier.on{border-color:var(--green)}
+.tier.future{border-style:dashed;background:transparent}
+.tier .lv{width:54px;height:54px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(#52B788,#2D6A4F);color:#fff;font-weight:700;font-family:var(--serif);font-size:22px;transition:background .45s ease,box-shadow .45s ease}
+.tier.future .lv{background:#FFFBF5;border:1.5px dashed #E2B78E;color:#9E4F18}
+.tier.aim .lv{background:#1B4332;color:#E9B48A;border:0}
+.tier.on .lv{background:var(--terra);color:#fff;border:0;box-shadow:0 6px 12px rgba(200,109,45,.35)}
+.tier h4{font-size:22px}
+.tier .sub{font-size:14px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--terra-ink);margin:2px 0 6px}
+.tier p{font-size:16px;color:var(--ink-2)}
+.divider{display:flex;align-items:center;gap:12px;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2);margin:10px 0 2px}
+.divider::before,.divider::after{content:"";flex:1;height:0;border-top:1.5px dashed var(--line)}
+.found{margin-top:22px;background:var(--green);color:var(--canvas);border-radius:16px;padding:20px 22px;font-size:17px}
+.found b{color:#fff}
+
+/* Close */
+.close{display:grid;grid-template-columns:1.3fr auto;gap:40px;align-items:center}
+.close p{font-family:var(--serif);font-size:clamp(22px,2.2vw,30px);line-height:1.35;color:var(--green)}
+
+/* Footer */
+footer{background:var(--ink);color:#D9D6CE;padding:64px 0 40px}
+.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px}
+footer .logo{color:var(--canvas)}
+footer h5{margin:0 0 12px;font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:#E9B48A}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:16px}
+footer a{text-decoration:none}footer a:hover{text-decoration:underline}
+.foot-base{margin-top:48px;padding-top:20px;border-top:1px solid rgba(255,255,255,.12);font-size:14px;color:#A9A69E;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+
+@media (max-width:1080px){
+  .nav ul{display:none}.menu-btn{display:block}
+  .hero-grid,.loop-grid,.ct-head,.st-grid{grid-template-columns:1fr}
+  .hero-photo{aspect-ratio:16/10}
+  .nest{position:relative;top:0}
+  .cards{grid-template-columns:1fr 1fr}
+  .foot{grid-template-columns:1fr 1fr}
+}
+@media (max-width:720px){
+  body{font-size:17px}
+  .wrap{padding:0 16px}
+  section{padding:44px 0}
+  .nav{height:64px}.nav .btn{display:none}
+  .hero{padding:28px 0 60px}
+  .lede{font-size:18px}
+  .hero-photo{aspect-ratio:4/3.2;border-radius:16px}
+  .parts .t{font-size:19px}
+  .cmp{grid-template-columns:1fr}
+  .side{padding:24px 18px}
+  .side h3{font-size:26px}
+  .loop-grid{gap:20px;margin-top:28px}
+  .spanel{padding:24px 20px;min-height:0}
+  .rnode text:not(.k){display:none}
+  .rnode text.k{font-size:21px;fill:var(--ink)}
+  .spanel h3{font-size:28px}
+  .toggle{display:flex;width:100%}
+  .toggle button{flex:1;text-align:center;padding:11px 8px;font-size:15px}
+  .flowbox{padding:12px}
+  .cards,#st2 .cards{grid-template-columns:1fr}
+  .flowbox svg.wide{display:none}
+  .flowbox svg.tall{display:block}
+  .tier{grid-template-columns:44px 1fr;gap:12px;padding:16px}
+  .tier .lv{width:44px;height:44px;font-size:19px}
+  .tier h4{font-size:20px}
+  .close{grid-template-columns:1fr}
+  .close .btn{width:100%;justify-content:center}
+  .foot{grid-template-columns:1fr;gap:28px}
+}
+
+/* Real VGreen logo (embedded) */
+.logo img{display:block;height:44px;width:auto}
+footer .logo{display:inline-flex;background:#F7F5F0;border-radius:12px;padding:8px 14px}
+footer .logo img{height:36px}
+@media (max-width:720px){header .logo img{height:36px}}
+
+/* ===== Fixes after the independent design review (3 Dec 2026) ===== */
+/* Minor 1: the hero drawing is cropped to the land; less empty sky */
+.hero-photo.hero-art{aspect-ratio:600/554}
+@media (max-width:1080px){.hero-photo.hero-art{aspect-ratio:600/554}}
+/* Minor 2: section joins brought to one rhythm (about 112 to 128 px) */
+section{padding:64px 0}
+.hero{padding-top:64px;padding-bottom:48px}
+@media (max-width:720px){section{padding:44px 0}.hero{padding:28px 0 60px}.spirit{padding:60px 0}}
+.spirit{padding:56px 0}
+/* M12: the quick-link numbers sit in filled boxes, as the other icon boxes do */
+.parts .n{border-radius:12px;background:linear-gradient(#52B788,#2D6A4F);color:#fff;box-shadow:0 4px 10px rgba(45,106,79,.22)}
+.spanel .who svg{box-sizing:border-box;width:34px;height:34px;padding:6px;border-radius:10px;background:#1B4332;color:#E9B48A}
+/* Minor 3: the production-led list spreads down its card, so the card has no empty bottom */
+.side.prod .seq{flex:1}
+/* M4: the ring is wider, so its labels can sit outside the band */
+.loop-grid{grid-template-columns:1.12fr .88fr;gap:44px}
+.ring svg{max-width:660px}
+@media (max-width:1080px){.loop-grid{grid-template-columns:1fr}}
+/* Final fixes (3 Dec 2026), Minor 5: "STEP n" at about 12 px on desktop */
+@media (min-width:721px){.rnode text.k{font-size:13.6px}}
+@media (max-width:720px){
+  .rnode text.k{font-size:24px}
+  /* M9: chart words at least 11 px on a phone */
+  .chart svg text{font-size:16px}
+  #ring>g:not(.rnode)>text{font-size:23px}
+}
+/* ===== Motion (play when visible; the engine script at the end sets data-mo-ready, so without JS every drawing stays complete) ===== */
+[data-mo-ready] .mo-sun{transform:translateY(28px);transition:transform 1.6s cubic-bezier(.25,.7,.3,1)}
+.mo-in .mo-sun{transform:none}
+[data-mo-ready] .mo-truck{transform:translate(-64px,-20px);opacity:0;transition:transform 1.5s cubic-bezier(.25,.7,.3,1) .6s,opacity .5s ease .6s}
+.mo-in .mo-truck{transform:none;opacity:1}
+@keyframes mocflow{to{stroke-dashoffset:-26}}
+.mo-cflow{animation:mocflow 2.6s linear infinite;animation-play-state:paused}
+.mo-play .mo-cflow{animation-play-state:running}
+@keyframes motour{from{stroke-dashoffset:180}to{stroke-dashoffset:-1258}}
+#ring .mo-tour{stroke-dasharray:180 1400;stroke-dashoffset:180;pointer-events:none}
+#ring.mo-in .mo-tour{animation:motour 4.2s cubic-bezier(.45,.05,.4,1) .4s both;animation-play-state:paused}
+#ring.mo-play .mo-tour{animation-play-state:running}
+/* Motion plays even when the device asks for reduced motion (Tahir, 2 Dec 2026): restate the motion transitions over the page rule above */
+@media (prefers-reduced-motion:reduce){
+[data-mo-scene] .mo-draw{transition:stroke-dashoffset var(--mo-d,1.3s) ease var(--mo-dl,0s)!important}
+[data-mo-scene] .mo-pop{transition:transform .55s cubic-bezier(.3,1.55,.5,1) var(--mo-dl,0s)!important}
+[data-mo-scene] .mo-fade{transition:opacity .6s ease var(--mo-dl,0s),transform .6s ease var(--mo-dl,0s)!important}
+[data-mo-seq]>*{transition:opacity .5s ease,transform .5s ease!important}
+[data-mo-ready] .mo-sun{transition:transform 1.6s cubic-bezier(.25,.7,.3,1)!important}
+[data-mo-ready] .mo-truck{transition:transform 1.5s cubic-bezier(.25,.7,.3,1) .6s,opacity .5s ease .6s!important}
+.mo-cflow{animation-name:mocflow!important;animation-duration:2.6s!important;animation-timing-function:linear!important;animation-iteration-count:infinite!important;animation-delay:0s!important;animation-play-state:paused!important}
+.mo-play .mo-cflow{animation-play-state:running!important}
+#ring.mo-in .mo-tour{animation-name:motour!important;animation-duration:4.2s!important;animation-timing-function:cubic-bezier(.45,.05,.4,1)!important;animation-delay:.4s!important;animation-fill-mode:both!important;animation-iteration-count:1!important;animation-play-state:paused!important}
+#ring.mo-play .mo-tour{animation-play-state:running!important}
+.rnode .b{transition:fill .45s ease,stroke .45s ease!important}
+.rnode .ic{transition:color .45s ease!important}
+.tier .lv{transition:background .45s ease,box-shadow .45s ease!important}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="M20 12H5m6-6-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v15m-6-6 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-people" viewBox="0 0 24 24"><circle cx="8" cy="8" r="3" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17" cy="9" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2.5 19c0-3.3 2.5-5.5 5.5-5.5s5.5 2.2 5.5 5.5m1-4.5c2.8-.6 6 .9 6 4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <!-- comparison icons -->
+    <symbol id="c-seed" viewBox="0 0 24 24"><path d="M12 21V11m0 3c-3.5 0-5-2.5-5-5 3 0 5 2 5 5zm0-1.5c3.5 0 5-2.5 5-5-3 0-5 2-5 5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 21h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="c-sun" viewBox="0 0 24 24"><circle cx="12" cy="9" r="3.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2v1.5M12 14.5V16M5 9h1.5m11 0H19M7 4l1 1m8 8 1 1m0-10-1 1m-8 8-1 1" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M3 20c3-1.5 5-1.5 7-.5s5 1 7 0 3-1 4 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="c-zig" viewBox="0 0 24 24"><path d="M3 15l4-8 4 11 4-12 3 7h3" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="c-buyer" viewBox="0 0 24 24"><rect x="5" y="3" width="12" height="16" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 7h6M8 10.5h6M8 14h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="m14 18 2 2 4.5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="c-hub" viewBox="0 0 24 24"><path d="M3 11 12 4l9 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 10v10h14V10" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="9.5" y="14" width="5" height="6" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+    <symbol id="c-nation" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+    <!-- hub step icons (redrawn from the current Hubs page) -->
+    <symbol id="h1" viewBox="0 0 48 48"><path d="M4 34H44M8 34V22H26V34M12 22V14H22V22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="36" cy="26" r="4" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M30 34v-3a6 6 0 0 1 12 0v3" fill="none" stroke="currentColor" stroke-width="2.4"/></symbol>
+    <symbol id="h2" viewBox="0 0 48 48"><path d="M24 8V40M8 40H40M8 16H40M10 16 4 28H16ZM38 16 32 28H44Z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="h3" viewBox="0 0 48 48"><circle cx="12" cy="14" r="5" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="26" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="38" cy="15" r="3" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M6 30H42M6 30v10h36V30M16 30v10M30 30v10" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/></symbol>
+    <symbol id="h4" viewBox="0 0 48 48"><path d="M6 14H42M6 24H42M6 34H42M10 14V42M38 14V42" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M18 8q2-3 4 0t4 0M28 8q2-3 4 0t4 0" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+    <symbol id="h5" viewBox="0 0 48 48"><path d="M18 6H30M20 6V22L10 40H38L28 22V6M16 32H32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="h6" viewBox="0 0 48 48"><path d="M8 18 24 10l16 8v18l-16 8-16-8zM8 18l16 8 16-8M24 26v18M30 13 14 21" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/></symbol>
+    <symbol id="h7" viewBox="0 0 48 48"><path d="M4 32H30V16H4ZM30 22h8l6 6v4H30" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><circle cx="12" cy="36" r="4" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="36" cy="36" r="4" fill="none" stroke="currentColor" stroke-width="2.4"/></symbol>
+    <!-- contract card icons -->
+    <symbol id="k-doc" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8.5 8h7M8.5 12h7M8.5 16h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="k-coin" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v10M9.5 9.5h4a1.7 1.7 0 0 1 0 3.4h-3a1.7 1.7 0 0 0 0 3.4h4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="k-sprout" viewBox="0 0 24 24"><path d="M12 21V11m0 3c-3.5 0-5-2.5-5-5 3 0 5 2 5 5zm0-1.5c3.5 0 5-2.5 5-5-3 0-5 2-5 5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="k-hub" viewBox="0 0 24 24"><path d="M3 11 12 4l9 7M5 10v10h14V10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <!-- diagram icons (same drawings as the Story gap diagram) -->
+    <symbol id="d-mkt" viewBox="0 0 48 48"><path d="M5 42V22l9 6v-6l9 6v-6l9 6V8h8v34ZM3 42h42" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 36h5M20 36h5M29 36h5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></symbol>
+    <symbol id="d-seed" viewBox="94 132 48 62"><path d="M118 190v-36m0 11c-11 0-16-8-16-16 10 0 16 6 16 16zm0-5c11 0 16-8 16-16-10 0-16 6-16 16z" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="d-hub" viewBox="-46 -44 92 84"><path d="M-40 -6 0 -38l40 32M-32 -10v44h64v-44" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><rect x="-10" y="12" width="20" height="22" fill="none" stroke="currentColor" stroke-width="5"/></symbol>
+  </defs>
+</svg>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="/" aria-label="VGreen home"><img src="data:image/png;base64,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" alt="VGreen" width="123" height="44"></a>
+    <ul>
+      <li><a href="#" aria-current="page">How it works</a></li>
+      <li><a href="/hubs/">The hubs</a></li>
+      <li><a href="/farmers/">Farmers</a></li>
+      <li><a href="/processors/">Buyers</a></li>
+      <li><a href="/institutions/">Institutions</a></li>
+      <li><a href="/story/">Story</a></li>
+    </ul>
+    <a class="btn btn-green" href="/#partner">Partner with us</a>
+    <button class="menu-btn" aria-label="Open menu"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+</header>
+
+<main>
+
+<!-- ========== HERO ========== -->
+<section class="hero" aria-labelledby="h1">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">How it works</div>
+      <h1 id="h1">How the model works, part by part.</h1>
+      <ol class="parts" aria-label="Parts on this page">
+        <li><a href="#market"><span class="n">1</span><span class="t">Production-led and market-led farming</span><svg><use href="#i-down"/></svg></a></li>
+        <li><a href="#steps"><span class="n">2</span><span class="t">The 7 steps inside a hub</span><svg><use href="#i-down"/></svg></a></li>
+        <li><a href="#contracts"><span class="n">3</span><span class="t">1 chain, 2 phases</span><svg><use href="#i-down"/></svg></a></li>
+        <li><a href="#build"><span class="n">4</span><span class="t">From 1 farmer to a farmer-owned national company</span><svg><use href="#i-down"/></svg></a></li>
+      </ol>
+    </div>
+    <figure class="hero-photo hero-art">
+      <svg data-mo-scene viewBox="0 196 600 554" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration: a cluster of small plots, a dashed path to a hub with drying racks of turmeric and chilli, crates on a scale, and a truck leaving to the buyer under a confirmed contract">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F3E6D3"/><stop offset="1" stop-color="#EDE8DF"/></linearGradient>
+          <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#E9A86B" stop-opacity=".55"/><stop offset="1" stop-color="#E9A86B" stop-opacity="0"/></radialGradient>
+          <pattern id="furA" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-18)"><path d="M0 4.5h9" stroke="#1B4332" stroke-opacity=".28" stroke-width="1.2"/></pattern>
+          <pattern id="furB" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(24)"><path d="M0 4h8" stroke="#1B4332" stroke-opacity=".22" stroke-width="1.1"/></pattern>
+          <pattern id="dotsY" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="3.5" cy="3.5" r="2.1" fill="#D9A43A"/></pattern>
+          <pattern id="dotsR" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="3.5" cy="3.5" r="2.1" fill="#B5462B"/></pattern>
+          <linearGradient id="heroFarm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#52B788"/><stop offset="1" stop-color="#2D6A4F"/></linearGradient>
+        </defs>
+        <rect width="600" height="750" fill="url(#sky)"/>
+        <!-- sun -->
+        <circle class="mo-sun" cx="470" cy="262" r="118" fill="url(#glow)"/>
+        <circle class="mo-sun" cx="470" cy="262" r="46" fill="#C86D2D"/>
+        <!-- far hills -->
+        <path d="M0 300 C90 262 170 270 250 290 S420 252 600 278 V420 H0Z" fill="#B9C7B2"/>
+        <path d="M0 340 C120 306 210 318 300 332 S480 300 600 318 V460 H0Z" fill="#8FA88B"/>
+        <!-- patchwork plots (the cluster) -->
+        <g stroke="#1B4332" stroke-width="1.6" stroke-linejoin="round">
+          <path d="M0 380 L120 356 L190 380 L70 410Z" fill="#6F9A6A"/><path d="M0 380 L120 356 L190 380 L70 410Z" fill="url(#furA)"/>
+          <path d="M120 356 L230 336 L300 358 L190 380Z" fill="#A9BE8E"/><path d="M120 356 L230 336 L300 358 L190 380Z" fill="url(#furB)"/>
+          <path d="M70 410 L190 380 L262 408 L140 442Z" fill="#C9B26A"/><path d="M70 410 L190 380 L262 408 L140 442Z" fill="url(#furA)"/>
+          <path d="M190 380 L300 358 L370 384 L262 408Z" fill="#5E8A5C"/><path d="M190 380 L300 358 L370 384 L262 408Z" fill="url(#furB)"/>
+          <path d="M0 418 L70 410 L140 442 L20 480 L0 476Z" fill="#8DAF7C"/><path d="M0 418 L70 410 L140 442 L20 480 L0 476Z" fill="url(#furB)"/>
+          <path d="M140 442 L262 408 L330 440 L210 480Z" fill="#7FA36F"/><path d="M140 442 L262 408 L330 440 L210 480Z" fill="url(#furA)"/>
+        </g>
+        <!-- crop rows on two plots -->
+        <g stroke="#1B4332" stroke-width="1.6" stroke-linecap="round" fill="none">
+          <path d="M150 432v-9m0 3c-3 0-4.5-2-4.5-4 2.5 0 4.5 1.6 4.5 4zM172 426v-9m0 3c3 0 4.5-2 4.5-4-2.5 0-4.5 1.6-4.5 4zM194 420v-9m0 3c-3 0-4.5-2-4.5-4 2.5 0 4.5 1.6 4.5 4zM216 414v-9m0 3c3 0 4.5-2 4.5-4-2.5 0-4.5 1.6-4.5 4z"/>
+          <path d="M238 372v-8m0 3c-3 0-4-2-4-3.6 2.4 0 4 1.4 4 3.6zM258 368v-8m0 3c3 0 4-2 4-3.6-2.4 0-4 1.4-4 3.6zM278 364v-8m0 3c-3 0-4-2-4-3.6 2.4 0 4 1.4 4 3.6z"/>
+        </g>
+        <!-- ground -->
+        <path d="M0 470 C160 450 320 456 600 440 V750 H0Z" fill="#E4D7C0"/>
+        <path d="M0 520 C200 500 380 506 600 490" stroke="#CFC0A3" stroke-width="2" fill="none" stroke-dasharray="2 9" stroke-linecap="round"/>
+        <!-- the hub -->
+        <g stroke="#1B4332" stroke-width="2.4" stroke-linejoin="round">
+          <path d="M226 486 L340 404 L454 486Z" fill="#1B4332"/>
+          <rect x="246" y="486" width="188" height="150" fill="#F7F5F0"/>
+          <path d="M298 430 L382 430 L372 452 L288 452Z" fill="#2D6A4F"/>
+          <path d="M309 430 L301 452M330 430 L324 452M351 430 L346 452M372 430 L368 452" stroke="#DCE5DC" stroke-width="1.2"/>
+        </g>
+        <!-- drying racks inside -->
+        <g stroke="#1B4332" stroke-width="1.6">
+          <rect x="262" y="508" width="70" height="12" fill="url(#dotsY)"/>
+          <rect x="262" y="534" width="70" height="12" fill="url(#dotsR)"/>
+          <rect x="262" y="560" width="70" height="12" fill="url(#dotsY)"/>
+          <path d="M262 508v120M332 508v120" fill="none"/>
+        </g>
+        <!-- door / crates -->
+        <rect x="350" y="548" width="66" height="88" fill="#E9D8B8" stroke="#1B4332" stroke-width="2.4"/>
+        <g stroke="#1B4332" stroke-width="1.6">
+          <rect x="356" y="596" width="26" height="18" fill="#C86D2D"/><rect x="384" y="596" width="26" height="18" fill="#C86D2D"/><rect x="370" y="578" width="26" height="18" fill="#D9A43A"/>
+          <rect x="356" y="614" width="54" height="22" fill="#B5462B"/>
+        </g>
+        <!-- scale in front of the hub -->
+        <g stroke="#1B4332" stroke-width="2.2" fill="none" stroke-linecap="round">
+          <path d="M276 690h56M304 690v-34M284 656h40"/><path d="M286 656l-8 16h16zM322 656l-8 16h16z" fill="#F7F5F0"/>
+        </g>
+        <!-- path: field to hub to buyer -->
+        <path d="M120 470 C150 560 210 620 248 640" fill="none" stroke="#E9C9A6" stroke-width="12" stroke-linecap="round" opacity=".7"/>
+        <path id="heroP1" d="M120 470 C150 560 210 620 248 640" fill="none" stroke="#C86D2D" stroke-width="3" stroke-dasharray="8 8" stroke-linecap="round"/>
+        <path d="M434 640 C470 650 490 660 512 664" fill="none" stroke="#E9C9A6" stroke-width="12" stroke-linecap="round" opacity=".7"/>
+        <path id="heroP2" d="M434 640 C470 650 490 660 512 664" fill="none" stroke="#C86D2D" stroke-width="3" stroke-dasharray="8 8" stroke-linecap="round"/>
+        <g id="heroDots"></g>
+        <!-- truck to the buyer -->
+        <g class="mo-truck"><g transform="translate(470 612)" stroke="#1B4332" stroke-width="2.2" stroke-linejoin="round">
+          <rect x="0" y="22" width="78" height="46" rx="4" fill="#F7F5F0"/>
+          <path d="M78 34h22l14 16v18H78Z" fill="#2D6A4F"/>
+          <path d="M86 40h12l8 10H86Z" fill="#DCE5DC"/>
+          <rect x="8" y="30" width="18" height="14" fill="#C86D2D"/><rect x="30" y="30" width="18" height="14" fill="#D9A43A"/><rect x="52" y="30" width="18" height="14" fill="#C86D2D"/>
+          <circle cx="20" cy="72" r="10" fill="#1E2420"/><circle cx="92" cy="72" r="10" fill="#1E2420"/>
+        </g></g>
+        <!-- the buyer's contract, signed before sowing -->
+        <g transform="translate(470 470)">
+          <rect width="96" height="116" rx="12" fill="#1B4332"/>
+          <path d="M16 26h64M16 44h64M16 62h44" stroke="#E9B48A" stroke-width="2.6" stroke-linecap="round"/>
+          <path d="M16 90c8-10 14 4 22-4s12-3 18 0" fill="none" stroke="#E9B48A" stroke-width="2.2" stroke-linecap="round"/>
+          <g class="mo-pop" data-mo-delay="2.2"><circle cx="86" cy="104" r="20" fill="#C86D2D"/><path d="m77 104 6 6 12-13" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+        </g>
+        <!-- seed sown, with the contract already in place -->
+        <g transform="translate(60 640)">
+          <circle r="38" fill="url(#heroFarm)"/>
+          <path d="M-22 10q22-8 44 0M-18 20q18-6 36 0" fill="none" stroke="#B7E4C7" stroke-width="2.2" stroke-linecap="round" opacity=".8"/>
+          <path d="M0 18V-2m0 6c-7 0-10-5-10-10 6 0 10 4 10 10zm0-3c7 0 10-5 10-10-6 0-10 4-10 10z" fill="none" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+      </svg>
+    </figure>
+  </div>
+</section>
+
+<!-- ========== 1 PRODUCTION-LED vs MARKET-LED ========== -->
+<section class="sand" id="market" aria-labelledby="h-mkt">
+  <div class="wrap">
+    <div class="cmp-head">
+      <div class="eyebrow">Market-led agriculture</div>
+      <h2 id="h-mkt">Production-led and market-led farming</h2>
+      <p class="lede">Planting starts only after a buyer has committed to the crop.</p>
+    </div>
+    <div class="cmp">
+      <div class="side prod">
+        <div><div class="tag">Production-led</div><h3>Grown first, sold afterwards</h3></div>
+        <div class="chart">
+          <svg data-mo-scene viewBox="0 0 400 150" role="img" aria-label="Illustration: price and supply swing up and down from season to season">
+            <defs><linearGradient id="gLoss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E08A2E" stop-opacity=".38"/><stop offset="1" stop-color="#B5543A" stop-opacity=".05"/></linearGradient></defs>
+            <path class="mo-fade" data-mo-delay="1.2" d="M10 92 C40 20 62 20 82 70 S120 138 150 120 S190 18 222 34 S262 140 292 118 S338 22 362 46 S384 104 390 96 V130 H10Z" fill="url(#gLoss)"/>
+            <path d="M10 130H390" stroke="#D29B6A" stroke-width="1.5"/>
+            <path id="waveP" class="mo-draw" style="--mo-d:1.5s" data-mo-delay="0.2" d="M10 92 C40 20 62 20 82 70 S120 138 150 120 S190 18 222 34 S262 140 292 118 S338 22 362 46 S384 104 390 96" fill="none" stroke="#C86D2D" stroke-width="3.4" stroke-linecap="round"/>
+            <g id="waveDots"></g>
+            <g fill="#9E4F18" font-family="Source Sans 3" font-size="12" font-weight="700"><text class="mo-fade" data-mo-delay="0.45" x="58" y="16">boom</text><text class="mo-fade" data-mo-delay="0.7" x="128" y="146">bust</text><text class="mo-fade" data-mo-delay="0.95" x="206" y="16">boom</text><text class="mo-fade" data-mo-delay="1.2" x="272" y="146">bust</text></g>
+          </svg>
+        </div>
+        <ol class="seq">
+          <li><span class="dot"><svg><use href="#c-seed"/></svg></span><b>Sown with no buyer agreed</b></li>
+          <li><span class="dot"><svg><use href="#c-sun"/></svg></span><b>Open-sky drying and distress sale</b></li>
+          <li><span class="dot"><svg><use href="#c-zig"/></svg></span><b>Boom-and-bust shocks</b></li>
+        </ol>
+      </div>
+      <div class="side mkt">
+        <div><div class="tag" style="color:#E9B48A">Market-led</div><h3>Starts with the buyer</h3></div>
+        <div class="chart">
+          <svg data-mo-scene viewBox="0 0 400 150" role="img" aria-label="Illustration: a steady line, planned against a buyer before sowing">
+            <defs><linearGradient id="gKeep" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#52B788" stop-opacity=".16"/><stop offset=".5" stop-color="#52B788" stop-opacity=".3"/><stop offset="1" stop-color="#52B788" stop-opacity=".16"/></linearGradient></defs>
+            <path class="mo-fade" data-mo-delay="1.4" d="M10 66 H390 V90 H10Z" fill="url(#gKeep)"/>
+            <path d="M10 130H390" stroke="rgba(247,245,240,.35)" stroke-width="1.5"/>
+            <path id="steadyP" class="mo-draw" style="--mo-d:1.5s" data-mo-delay="0.45" d="M10 78 H390" fill="none" stroke="#E9B48A" stroke-width="3.4" stroke-linecap="round"/>
+            <g id="steadyDots"></g>
+            <path class="mo-fade" data-mo-delay="1.7" d="M10 90 H390 M10 66 H390" fill="none" stroke="rgba(233,180,138,.35)" stroke-width="1.5" stroke-dasharray="4 5"/>
+            <circle class="mo-pop" data-mo-delay="0.1" cx="10" cy="78" r="6" fill="#C86D2D"/><text class="mo-fade" data-mo-delay="0.2" x="22" y="118" font-family="Source Sans 3" font-size="12" font-weight="700" fill="#E9D8B8">buyer agreed before sowing</text>
+          </svg>
+        </div>
+        <ol class="seq">
+          <li class="done"><span class="dot"><svg><use href="#c-buyer"/></svg></span><div><b>Buyer first</b><span class="st">Done at the 4 hubs</span></div></li>
+          <li><span class="dot"><svg><use href="#c-hub"/></svg></span><div><b>Building the missing middle and delivering it every season</b><span class="st">Next</span></div></li>
+          <li><span class="dot"><svg><use href="#c-nation"/></svg></span><div><b>Scaling the delivery to national level</b><span class="st">After that</span></div></li>
+        </ol>
+      </div>
+    </div>
+    <p class="note" style="margin-top:14px">Both lines are illustrations, not data. The missing middle is the small but critical infrastructure close to the farm that adds value to the crop.</p>
+  </div>
+</section>
+
+<!-- ========== 2 THE 7 STEPS INSIDE A HUB ========== -->
+<section id="steps" aria-labelledby="h-steps">
+  <div class="wrap">
+    <div class="eyebrow">Inside the hub</div>
+    <h2 id="h-steps">The 7 steps inside a hub.</h2>
+    <div class="loop-grid">
+      <div class="ring"><svg id="ring" data-mo-scene viewBox="-72 -6 704 560" role="tablist" aria-label="The 7 steps inside a hub"></svg></div>
+      <div class="spanel" role="tabpanel" aria-live="polite">
+        <div class="k"></div>
+        <h3></h3>
+        <p class="d"></p>
+        <div class="who"><svg><use href="#i-people"/></svg><span></span></div>
+        <div class="flag"></div>
+        <div class="pnav">
+          <button class="prev" aria-label="Previous step"><svg><use href="#i-left"/></svg></button>
+          <button class="next" aria-label="Next step"><svg><use href="#i-arrow"/></svg></button>
+          <span class="count"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== THE SPIRIT OF THE MODEL ========== -->
+<section class="spirit" aria-label="The spirit of the model">
+  <div class="wrap spirit-grid">
+    <svg class="spirit-art" viewBox="0 0 220 180" aria-hidden="true">
+      <defs><linearGradient id="spWarm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF4E6"/><stop offset="1" stop-color="#FBE3CC"/></linearGradient>
+      <linearGradient id="spFarm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#52B788"/><stop offset="1" stop-color="#2D6A4F"/></linearGradient></defs>
+      <rect x="40" y="88" width="140" height="72" fill="url(#spWarm)"/>
+      <path d="M40 88v72h140V88" fill="none" stroke="#C86D2D" stroke-width="3" stroke-dasharray="9 6" stroke-linejoin="round"/>
+      <path d="M14 98 110 34l96 64Z" fill="#C86D2D" stroke="#C86D2D" stroke-width="4" stroke-linejoin="round"/>
+      <circle cx="110" cy="72" r="9" fill="#E9B48A"/>
+      <g fill="url(#spFarm)"><circle cx="78" cy="112" r="10"/><circle cx="110" cy="106" r="11"/><circle cx="142" cy="112" r="10"/></g>
+      <path d="M60 160c0-20 8-34 18-34s18 14 18 34M92 160c0-22 8-38 18-38s18 16 18 38M124 160c0-20 8-34 18-34s18 14 18 34" fill="url(#spFarm)"/>
+      <g id="spDots"></g>
+      <path d="M8 168h204" stroke="#E9B48A" stroke-width="4" stroke-linecap="round"/>
+    </svg>
+    <div>
+      <div class="eyebrow" style="color:#E9B48A">The spirit of the model</div>
+      <p class="spirit-line">The aim is rural enterprises that farmers own and run.</p>
+      <ul class="spirit-pts">
+        <li><b>Where farmers own the hub,</b> they share the hub's surplus by a formula they agreed among themselves, based on membership and each farmer's ownership stake.</li>
+        <li><b>Where farmers run the hub,</b> each farmer receives a share of the value added, in proportion to the volume that farmer sold to the hub.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 3 THE 2 CONTRACTS ========== -->
+<section class="sand" id="contracts" aria-labelledby="h-ct">
+  <div class="wrap">
+    <div class="ct-head">
+      <div>
+        <div class="eyebrow">Who pays whom</div>
+        <h2 id="h-ct">1 chain, 2 phases.</h2>
+      </div>
+      <p>The hub sells the crop to the buyer. The buyer holds 1 agreement and 1 invoice with the hub. The hub buys the crop from the farmers at the hub gate and pays them. Until the hub has its own legal form, VGreen signs both contracts on the hub's behalf. In Phase 2, the hub contracts in its own name and VGreen works alongside it.</p>
+    </div>
+
+    <div class="toggle" role="group" aria-label="Choose the phase">
+      <button aria-pressed="true" data-s="1">Phase 1 · VGreen signs for the hub</button>
+      <button aria-pressed="false" data-s="2">Phase 2 · the hub signs its own contracts</button>
+    </div>
+
+    <!-- Stage 1 -->
+    <div id="st1">
+      <div class="stage-intro"><h3>The 2 contracts, disclosed in full</h3><p>The buyer's demand becomes the farmer's plan. The 2 contracts set the same grades and delivery dates.</p></div>
+      <div class="flowbox">
+        <svg class="tall" data-mo-scene viewBox="0 0 360 600" aria-hidden="true" font-family="Source Sans 3">
+          <defs><marker id="mt" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#C86D2D"/></marker><marker id="mg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1B4332"/></marker></defs>
+          <defs><linearGradient id="cFarmT1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#52B788"/><stop offset="1" stop-color="#2D6A4F"/></linearGradient><linearGradient id="cMidT1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF4E6"/><stop offset=".5" stop-color="#FBE3CC"/><stop offset="1" stop-color="#FFF4E6"/></linearGradient></defs>
+          <path class="ctrack" d="M180 470V108" fill="none" stroke="#E9C9A6" stroke-width="8" stroke-dasharray="30 18" stroke-linecap="round"/>
+          <g class="clay"></g>
+          <rect x="40" y="8" width="280" height="96" rx="16" fill="#1B4332"/><rect x="52" y="34" width="44" height="44" rx="11" fill="rgba(233,180,138,.16)"/><use href="#d-mkt" x="58" y="40" width="32" height="32" style="color:#E9B48A"/><text x="204" y="50" text-anchor="middle" font-family="Newsreader" font-size="26" fill="#F7F5F0">Buyer</text><text x="204" y="78" text-anchor="middle" font-size="14" fill="#E9D8B8">Processors · exporters · energy</text>
+          <path class="mo-draw" data-mo-delay="0.2" d="M120 108v112" stroke="#1B4332" stroke-width="2.6" marker-start="url(#mg)" marker-end="url(#mg)"/><text x="110" y="160" text-anchor="end" font-size="13" font-weight="700" fill="#1B4332">OFFTAKE</text><text x="110" y="176" text-anchor="end" font-size="13" font-weight="700" fill="#1B4332">CONTRACT</text>
+          <path class="cmoney" d="M240 108v110" stroke="#C86D2D" stroke-width="2.6" marker-end="url(#mt)"/><text x="258" y="160" font-size="14" font-weight="700" fill="#9E4F18">crop + per-kg</text><text x="258" y="177" font-size="14" font-weight="700" fill="#9E4F18">VGreen fee</text>
+          <rect x="40" y="224" width="280" height="130" rx="16" fill="url(#cMidT1)" stroke="#C86D2D" stroke-width="2.2" stroke-dasharray="10 8"/><g style="filter:drop-shadow(0 6px 10px rgba(200,109,45,.35))"><rect x="52" y="240" width="44" height="44" rx="11" fill="#C86D2D"/><use href="#d-hub" x="59" y="248" width="30" height="28" style="color:#FFFFFF"/></g><text x="204" y="266" text-anchor="middle" font-family="Newsreader" font-size="26" fill="#9E4F18">VGreen</text><text x="204" y="292" text-anchor="middle" font-size="14" fill="#6B4A2E">on the hub's behalf</text><text x="180" y="330" text-anchor="middle" font-size="13" font-weight="700" fill="#9E4F18">same grades and dates in both</text>
+          <path class="mo-draw" data-mo-delay="1.0" d="M120 358v112" stroke="#1B4332" stroke-width="2.6" marker-start="url(#mg)" marker-end="url(#mg)"/><text x="110" y="410" text-anchor="end" font-size="13" font-weight="700" fill="#1B4332">FARMER</text><text x="110" y="426" text-anchor="end" font-size="13" font-weight="700" fill="#1B4332">CONTRACT</text>
+          <path class="cmoney" d="M240 358v110" stroke="#C86D2D" stroke-width="2.6" marker-end="url(#mt)"/><text x="258" y="418" font-size="14" font-weight="700" fill="#9E4F18">paid at</text><text x="258" y="435" font-size="14" font-weight="700" fill="#9E4F18">the hub</text>
+          <rect x="40" y="474" width="280" height="96" rx="16" fill="url(#cFarmT1)"/><rect x="52" y="500" width="44" height="44" rx="11" fill="rgba(255,255,255,.18)"/><use href="#d-seed" x="58" y="505" width="32" height="34" style="color:#FFFFFF"/><text x="204" y="516" text-anchor="middle" font-family="Newsreader" font-size="26" fill="#FFFFFF">Farmer pools</text><text x="204" y="544" text-anchor="middle" font-size="14" fill="#D8F3DC">clusters, grown to the plan</text>
+          <text x="180" y="594" text-anchor="middle" font-size="12.5" font-weight="700" fill="#2D6A4F">The crop goes up the chain through the hub</text>
+        </svg>
+        <svg class="wide" data-mo-scene viewBox="0 0 1100 330" role="img" aria-label="Phase 1: the buyer and VGreen sign the offtake contract; VGreen signs the farmer contract on the hub's behalf with farmer pools; the buyer pays the crop price plus a per-kg service fee to VGreen; the farmer is paid at the hub.">
+          <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#C86D2D"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2D6A4F"/></marker></defs>
+          <g font-family="Source Sans 3">
+            <!-- actors -->
+            <defs><linearGradient id="cFarmW1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#52B788"/><stop offset="1" stop-color="#2D6A4F"/></linearGradient><linearGradient id="cMidW1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFF4E6"/><stop offset=".5" stop-color="#FBE3CC"/><stop offset="1" stop-color="#FFF4E6"/></linearGradient></defs>
+            <!-- crop route (behind the blocks) -->
+            <path class="ctrack" d="M850 286H250" fill="none" stroke="#E9C9A6" stroke-width="10" stroke-dasharray="44 22" stroke-linecap="round"/>
+            <path d="M262 286l14-9v18z" fill="#C86D2D"/>
+            <g class="clay"></g>
+            <!-- actors -->
+            <g transform="translate(30 70)"><rect width="230" height="190" rx="18" fill="#1B4332"/><rect x="83" y="18" width="64" height="64" rx="16" fill="rgba(233,180,138,.16)"/><use href="#d-mkt" x="93" y="28" width="44" height="44" style="color:#E9B48A"/><text x="115" y="118" text-anchor="middle" font-family="Newsreader" font-size="26" fill="#F7F5F0">Buyer</text><text x="115" y="146" text-anchor="middle" font-size="14" fill="#E9D8B8">Processors · exporters</text><text x="115" y="166" text-anchor="middle" font-size="14" fill="#E9D8B8">energy &amp; biofuel</text></g>
+            <g transform="translate(435 70)"><rect width="230" height="190" rx="18" fill="url(#cMidW1)" stroke="#C86D2D" stroke-width="2.2" stroke-dasharray="10 8"/><g style="filter:drop-shadow(0 6px 12px rgba(200,109,45,.35))"><rect x="83" y="18" width="64" height="64" rx="16" fill="#C86D2D"/><use href="#d-hub" x="94" y="30" width="42" height="40" style="color:#FFFFFF"/></g><text x="115" y="118" text-anchor="middle" font-family="Newsreader" font-size="26" fill="#9E4F18">VGreen</text><text x="115" y="144" text-anchor="middle" font-size="14" fill="#6B4A2E">on the hub's behalf</text><text x="115" y="172" text-anchor="middle" font-size="13" font-weight="700" fill="#6B4A2E">Hub: grading, sorting, drying</text></g>
+            <g transform="translate(840 70)"><rect width="230" height="190" rx="18" fill="url(#cFarmW1)"/><rect x="83" y="18" width="64" height="64" rx="16" fill="rgba(255,255,255,.18)"/><use href="#d-seed" x="93" y="27" width="44" height="46" style="color:#FFFFFF"/><text x="115" y="118" text-anchor="middle" font-family="Newsreader" font-size="26" fill="#FFFFFF">Farmer pools</text><text x="115" y="146" text-anchor="middle" font-size="14" fill="#D8F3DC">clusters, grown</text><text x="115" y="166" text-anchor="middle" font-size="14" fill="#D8F3DC">to the plan</text></g>
+            <!-- contracts -->
+            <g><rect x="270" y="18" width="156" height="46" rx="12" fill="#FFFBF5" stroke="#1B4332" stroke-width="1.8"/><use href="#k-doc" x="278" y="30" width="22" height="22" style="color:#C86D2D"/><text x="360" y="46" text-anchor="middle" font-size="13" font-weight="700" fill="#1B4332">OFFTAKE CONTRACT</text>
+            <path class="mo-draw" data-mo-delay="0.2" d="M262 150H430" stroke="#1B4332" stroke-width="2.6" marker-start="url(#ag)" marker-end="url(#ag)"/><path d="M348 64v80" stroke="#1B4332" stroke-width="1.4" stroke-dasharray="3 4"/></g>
+            <g><rect x="674" y="18" width="156" height="46" rx="12" fill="#FFFBF5" stroke="#1B4332" stroke-width="1.8"/><use href="#k-doc" x="682" y="30" width="22" height="22" style="color:#C86D2D"/><text x="764" y="46" text-anchor="middle" font-size="13" font-weight="700" fill="#1B4332">FARMER CONTRACT</text>
+            <path class="mo-draw" data-mo-delay="1.0" d="M670 150H836" stroke="#1B4332" stroke-width="2.6" marker-start="url(#ag)" marker-end="url(#ag)"/><path d="M752 64v80" stroke="#1B4332" stroke-width="1.4" stroke-dasharray="3 4"/></g>
+            <text x="550" y="40" text-anchor="middle" font-size="13" font-weight="700" fill="#9E4F18">same grades and dates in both</text>
+            <!-- money -->
+            <path class="cmoney" d="M262 214H430" stroke="#C86D2D" stroke-width="2.6" marker-end="url(#ah)"/><text x="346" y="238" text-anchor="middle" font-size="13" font-weight="700" fill="#9E4F18">crop + per-kg VGreen fee</text>
+            <path class="cmoney" d="M670 214H836" stroke="#C86D2D" stroke-width="2.6" marker-end="url(#ah)"/><text x="752" y="238" text-anchor="middle" font-size="13" font-weight="700" fill="#9E4F18">paid at the hub</text>
+            <!-- crop -->
+            <text x="550" y="318" text-anchor="middle" font-size="13" font-weight="700" fill="#2D6A4F">the crop: graded, dried and traced at the hub, then delivered</text>
+          </g>
+        </svg>
+      </div>
+      <div class="cards">
+        <div class="card"><div class="k"><span><svg><use href="#k-doc"/></svg></span><h4>The offtake contract</h4></div><p>Before the season starts, the buyer commits to the crop, the specification, the quantity and the delivery dates. The whole season is built around that commitment. Planting starts only after the buyer has committed.</p></div>
+        <div class="card"><div class="k"><span><svg><use href="#k-doc"/></svg></span><h4>The farmer contract</h4></div><p>The farmer contract sets the price, grades and delivery dates, agreed before sowing. Its grades and delivery dates match the buyer contract. The price can rise with costs, as the contract states.</p></div>
+        <div class="card"><div class="k"><span><svg><use href="#k-hub"/></svg></span><h4>VGreen</h4></div><p>VGreen manages the season between the buyer and the farmers, so that both sides receive what they signed for. It runs the field teams and CropSight, VGreen's field record system. It is responsible for seeing that all parties are paid.</p></div>
+        <div class="card"><div class="k"><span><svg><use href="#k-coin"/></svg></span><h4>Who pays which fee</h4></div><p>The buyer pays the crop price and a separate service fee per kg to VGreen. The service fee pays for supply that is graded, traceable and delivered on the agreed dates. It can differ by crop. The farmer pays VGreen a separate advisory fee. It is deducted from the farmer's payment at the hub gate when the crop arrives. For turmeric it is Rs 1 per kg. The farmer pays nothing in cash. Both fees are shown in the contract.</p></div>
+        <div class="card"><div class="k"><span><svg><use href="#k-coin"/></svg></span><h4>The farmer is paid at the hub</h4></div><p>The hub buys the fresh crop from the farmer at the hub gate. It pays on arrival, when the crop is weighed. The payment is the agreed price, less the input costs and the advisory fee. A second payment follows after the processed crop is sold. It is the farmer's share of the value added.</p></div>
+        <div class="card"><div class="k"><span><svg><use href="#k-sprout"/></svg></span><h4>Season support, repaid from the crop</h4></div><p>Who pays for the farmer's season inputs depends on how the crop is sold. In the value chains under contract, the buyer also funds the farmers' inputs. That funding is a loan, settled against the crop the buyer buys. In the others, the hub pays for seed, nutrition and crop protection. It deducts the cost from the farmer's first payment at the hub gate. VGreen provides technology and advisory services through the season in both cases. The farmer pays nothing in cash during the season.</p></div>
+      </div>
+    </div>
+
+    <!-- Stage 2 -->
+    <div id="st2" hidden>
+      <div class="stage-intro"><h3>The hub becomes the contracting party</h3><p>In Phase 2, the hub becomes a legal body in its own right. Once a hub has that legal form, it signs its own contracts. VGreen's role then changes, as the 4 cards below show.</p></div>
+      <div class="flowbox">
+        <svg class="tall" data-mo-scene viewBox="0 0 360 600" aria-hidden="true" font-family="Source Sans 3">
+          <defs><marker id="mt2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#C86D2D"/></marker><marker id="mg2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1B4332"/></marker></defs>
+          <defs><linearGradient id="cFarmT2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#52B788"/><stop offset="1" stop-color="#2D6A4F"/></linearGradient></defs>
+          <path class="ctrack" d="M165 470V108" fill="none" stroke="#E9C9A6" stroke-width="8" stroke-dasharray="30 18" stroke-linecap="round"/>
+          <g class="clay"></g>
+          <rect x="40" y="8" width="280" height="96" rx="16" fill="#1B4332"/><rect x="52" y="34" width="44" height="44" rx="11" fill="rgba(233,180,138,.16)"/><use href="#d-mkt" x="58" y="40" width="32" height="32" style="color:#E9B48A"/><text x="204" y="50" text-anchor="middle" font-family="Newsreader" font-size="26" fill="#F7F5F0">Buyer</text><text x="204" y="78" text-anchor="middle" font-size="14" fill="#E9D8B8">Processors · exporters · energy</text>
+          <path class="mo-draw" data-mo-delay="0.2" d="M120 108v112" stroke="#1B4332" stroke-width="2.6" marker-start="url(#mg2)" marker-end="url(#mg2)"/><text x="110" y="160" text-anchor="end" font-size="13" font-weight="700" fill="#1B4332">OFFTAKE</text><text x="110" y="176" text-anchor="end" font-size="13" font-weight="700" fill="#1B4332">CONTRACT</text>
+          <path class="cmoney" d="M240 108v110" stroke="#C86D2D" stroke-width="2.6" marker-end="url(#mt2)"/>
+          <g style="filter:drop-shadow(0 8px 14px rgba(200,109,45,.35))"><rect x="40" y="224" width="280" height="130" rx="16" fill="#C86D2D"/></g><rect x="52" y="240" width="44" height="44" rx="11" fill="rgba(255,255,255,.2)"/><use href="#d-hub" x="59" y="248" width="30" height="28" style="color:#FFFFFF"/><text x="204" y="270" text-anchor="middle" font-family="Newsreader" font-size="26" fill="#fff">The hub</text><text x="204" y="296" text-anchor="middle" font-size="14" fill="#FBE9DA">contracts in its own name</text>
+          <rect x="250" y="330" width="104" height="46" rx="23" fill="#F7F5F0" stroke="#1B4332" stroke-width="1.6" stroke-dasharray="5 4"/><text x="302" y="350" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1B4332">VGreen</text><text x="302" y="366" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1B4332">alongside</text>
+          <path class="mo-draw" data-mo-delay="1.0" d="M120 358v112" stroke="#1B4332" stroke-width="2.6" marker-start="url(#mg2)" marker-end="url(#mg2)"/><text x="110" y="410" text-anchor="end" font-size="13" font-weight="700" fill="#1B4332">BUYS FROM</text><text x="110" y="426" text-anchor="end" font-size="13" font-weight="700" fill="#1B4332">MEMBERS</text>
+          <path class="cmoney" d="M210 384v84" stroke="#C86D2D" stroke-width="2.6" marker-end="url(#mt2)"/><text x="228" y="430" font-size="14" font-weight="700" fill="#9E4F18">pays its members</text>
+          <rect x="40" y="474" width="280" height="96" rx="16" fill="url(#cFarmT2)"/><rect x="52" y="500" width="44" height="44" rx="11" fill="rgba(255,255,255,.18)"/><use href="#d-seed" x="58" y="505" width="32" height="34" style="color:#FFFFFF"/><text x="204" y="516" text-anchor="middle" font-family="Newsreader" font-size="26" fill="#FFFFFF">Farmers</text><text x="204" y="544" text-anchor="middle" font-size="14" fill="#D8F3DC">members of the hub</text>
+        </svg>
+        <svg class="wide" data-mo-scene viewBox="0 0 1100 330" role="img" aria-label="Phase 2: the hub contracts with the buyer in its own name; VGreen works alongside the hub; the farmer deals with the hub.">
+          <defs><marker id="ah2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#C86D2D"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2D6A4F"/></marker></defs>
+          <g font-family="Source Sans 3">
+            <defs><linearGradient id="cFarmW2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#52B788"/><stop offset="1" stop-color="#2D6A4F"/></linearGradient></defs>
+            <path class="ctrack" d="M850 290H250" fill="none" stroke="#E9C9A6" stroke-width="10" stroke-dasharray="44 22" stroke-linecap="round"/>
+            <path d="M262 290l14-9v18z" fill="#C86D2D"/>
+            <g class="clay"></g>
+            <g transform="translate(30 76)"><rect width="230" height="190" rx="18" fill="#1B4332"/><rect x="83" y="18" width="64" height="64" rx="16" fill="rgba(233,180,138,.16)"/><use href="#d-mkt" x="93" y="28" width="44" height="44" style="color:#E9B48A"/><text x="115" y="118" text-anchor="middle" font-family="Newsreader" font-size="26" fill="#F7F5F0">Buyer</text><text x="115" y="146" text-anchor="middle" font-size="14" fill="#E9D8B8">Processors · exporters</text><text x="115" y="166" text-anchor="middle" font-size="14" fill="#E9D8B8">energy &amp; biofuel</text></g>
+            <g transform="translate(435 76)"><g style="filter:drop-shadow(0 8px 14px rgba(200,109,45,.38))"><rect width="230" height="190" rx="18" fill="#C86D2D"/></g><rect x="83" y="18" width="64" height="64" rx="16" fill="rgba(255,255,255,.2)"/><use href="#d-hub" x="94" y="30" width="42" height="40" style="color:#FFFFFF"/><text x="115" y="118" text-anchor="middle" font-family="Newsreader" font-size="26" fill="#fff">The hub</text><text x="115" y="144" text-anchor="middle" font-size="14" fill="#FBE9DA">contracts in its own name</text></g>
+            <g transform="translate(840 76)"><rect width="230" height="190" rx="18" fill="url(#cFarmW2)"/><rect x="83" y="18" width="64" height="64" rx="16" fill="rgba(255,255,255,.18)"/><use href="#d-seed" x="93" y="27" width="44" height="46" style="color:#FFFFFF"/><text x="115" y="118" text-anchor="middle" font-family="Newsreader" font-size="26" fill="#FFFFFF">Farmers</text><text x="115" y="146" text-anchor="middle" font-size="14" fill="#D8F3DC">members of the hub</text></g>
+            <g transform="translate(470 4)"><rect width="160" height="48" rx="24" fill="#FFFBF5" stroke="#1B4332" stroke-width="1.8" stroke-dasharray="5 4"/><text x="80" y="30" text-anchor="middle" font-family="Newsreader" font-size="19" fill="#1B4332">VGreen alongside</text></g>
+            <path d="M550 52v24" stroke="#1B4332" stroke-width="1.4" stroke-dasharray="3 4"/>
+            <rect x="274" y="104" width="150" height="38" rx="11" fill="#FFFBF5" stroke="#1B4332" stroke-width="1.8"/><use href="#k-doc" x="280" y="113" width="20" height="20" style="color:#C86D2D"/><text x="360" y="128" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1B4332">OFFTAKE CONTRACT</text>
+            <path class="mo-draw" data-mo-delay="0.2" d="M262 166H430" stroke="#1B4332" stroke-width="2.6" marker-start="url(#ag2)" marker-end="url(#ag2)"/>
+            <path class="mo-draw" data-mo-delay="1.0" d="M670 166H836" stroke="#1B4332" stroke-width="2.6" marker-start="url(#ag2)" marker-end="url(#ag2)"/><text x="752" y="152" text-anchor="middle" font-size="13" font-weight="700" fill="#1B4332">buys from members</text>
+            <path class="cmoney" d="M262 220H430" stroke="#C86D2D" stroke-width="2.6" marker-end="url(#ah2)"/>
+            <path class="cmoney" d="M670 220H836" stroke="#C86D2D" stroke-width="2.6" marker-end="url(#ah2)"/><text x="752" y="244" text-anchor="middle" font-size="13" font-weight="700" fill="#9E4F18">pays its members</text>
+          </g>
+        </svg>
+      </div>
+      <div class="cards">
+        <div class="card"><div class="k"><span><svg><use href="#k-doc"/></svg></span><h4>The hub holds the offtake</h4></div><p>Once the hub has its legal form, it contracts with the buyer in its own name. The crop, specification, volume and delivery dates are agreed before the season.</p></div>
+        <div class="card"><div class="k"><span><svg><use href="#k-hub"/></svg></span><h4>VGreen steps back from signing</h4></div><p>In Phase 1, VGreen signs for the hub. In Phase 2, the hub contracts directly with the buyer. VGreen is then no longer a party to the buyer contract.</p></div>
+        <div class="card"><div class="k"><span><svg><use href="#k-hub"/></svg></span><h4>VGreen works alongside the hub</h4></div><p>VGreen provides management, advisory services, field teams and CropSight, which the hub buys in. VGreen is no longer a party to the hub's contracts with buyers and farmers. It continues to sell its services to the hub.</p></div>
+        <div class="card"><div class="k"><span><svg><use href="#k-coin"/></svg></span><h4>The farmer deals with the hub</h4></div><p>The hub buys the fresh crop from its members and pays them. The hub sets the terms. Its own governance holds it to them.</p></div>
+      </div>
+    </div>
+
+    <div class="legal"><b>VGreen is building the legal form that lets a hub hold a contract and a loan in its own name.</b> The Tando Allahyar farmer organisation (FPO) was registered in 2026. The hub there is majority-owned by the farmers. The other 3 hubs have no legal form of their own yet. The next step for each hub is to borrow in its own name, through its FPO. Until a hub has its legal form, it works under the Phase 1 arrangement. Each hub is working towards Phase 2.</div>
+    <p class="modes">Farmers join a hub in 4 ways: contract farming, supply agreement, service purchase and ownership stake. The Farmers page sets them out.</p>
+  </div>
+</section>
+
+<!-- ========== 4 STRUCTURE ========== -->
+<section id="build" aria-labelledby="h-build">
+  <div class="wrap">
+    <div class="eyebrow">The intended structure</div>
+    <h2 id="h-build">From 1 farmer to a farmer-owned national company.</h2>
+    <div class="st-grid">
+      <div class="nest">
+        <svg id="nestsvg" data-mo-scene viewBox="0 0 520 556" role="img" aria-label="Nested drawing: farmers in groups, groups in villages, villages in a cluster, clusters served by a hub"></svg>
+        <p class="note">The diagram follows the design rule: 8 to 10 farmers per group, 4 to 5 groups per village and 4 to 5 villages per cluster. Each hub serves several clusters. Select a tier.</p>
+      </div>
+      <div>
+        <ol class="tiers" id="tiers"></ol>
+        <div class="found"><b>This structure is a blueprint that VGreen is testing. The work is at its foundation.</b> In 2026, 4 hubs operate, each serving several clusters. The tiers above them are the structure being built towards.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== CLOSE ========== -->
+<section class="sand" aria-label="VGreen's purpose">
+  <div class="wrap close">
+    <p>VGreen's purpose is to build the missing middle and to offer a blueprint for it. The blueprint is being tested at 4 hubs. VGreen earns its own revenue from the services it provides.</p>
+    <a class="btn btn-terra" href="/institutions/">For institutions <svg><use href="#i-arrow"/></svg></a>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div><a class="logo" href="/"><img src="data:image/png;base64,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" alt="VGreen" width="123" height="44"></a>
+        <p style="margin-top:14px;font-size:16px;max-width:34ch">VGreen builds near-farm enterprises that farmers and communities own, run and grow.</p></div>
+      <div><h5>Work with us</h5><ul><li><a href="/institutions/">Banks and institutions</a></li><li><a href="/farmers/">Farmers and FPOs</a></li><li><a href="/processors/">Processors and exporters</a></li><li><a href="/energy/">Energy and biofuel</a></li></ul></div>
+      <div><h5>VGreen</h5><ul><li><a href="./index.html">How it works</a></li><li><a href="/hubs/">The hubs</a></li><li><a href="/story/">Company story</a></li><li><a href="/notices/">Notices</a></li></ul></div>
+      <div><h5>Contact</h5><ul><li><a href="mailto:partner@vgreen.com.pk">partner@vgreen.com.pk</a></li><li><a href="mailto:kisan@vgreen.com.pk">kisan@vgreen.com.pk</a></li><li>+92 300 5003041</li></ul></div>
+    </div>
+    <div class="foot-base"><span>© 2026 Vital Green (Private) Limited · Pakistan</span></div>
+  </div>
+</footer>
+
+<script>
+/* ===== The 7 steps inside a hub (approved text from the current Hubs page) ===== */
+const STEPS=[
+ {t:'Intake',d:'The farmer group delivers to the hub gate. Every lot is recorded against a farmer, a field and a date. These form the first line of the lot’s record.',who:'Farmer group · hub clerk'},
+ {t:'Weigh & record',d:'The hub clerk weighs the crop in front of the farmer and enters it into the ledger and into CropSight, VGreen’s field record system. The recorded weight is visible to the farmer at the moment of weighing.',who:'Hub clerk · farmer'},
+ {t:'Grade & sort',d:'The grading team sorts the crop to the buyer’s specification for size, colour, damage and moisture. The farmer sees the rejected part of the crop at the hub.',who:'Grading team'},
+ {t:'Dry / process',d:'Hub operators dry the crop on clean racks, or blanch, cure or extract it, as the crop’s value chain requires. Value that was lost at this stage before the hub existed is now kept at the hub.',who:'Hub operators'},
+ {t:'Sample',d:'Lots are sampled and sent to an outside laboratory. VGreen plans routine testing at the hub as the next step.',who:'Hub team · outside laboratory'},
+ {t:'Pack & trace',d:'Hub operators pack the crop to specification and label it with the lot code that leads back to the field. Any bag can be traced to the farmer who supplied it.',who:'Hub operators'},
+ {t:'Deliver & settle',d:'The crop is loaded for delivery under the contract. The farmer was paid when the crop arrived at the hub gate and was weighed. That first payment is the agreed price, less the input costs and the advisory fee. Where farmers own the hub, they share the hub’s surplus by a formula they agreed among themselves, based on membership and each farmer’s ownership stake. Where farmers run the hub, each farmer receives a share of the value added, in proportion to the volume that farmer sold to the hub.',who:'Hub in-charge'}
+];
+const ring=document.getElementById('ring'), C=280, R=200;
+let rh=`<defs><radialGradient id="ringZone" cx=".5" cy=".5" r=".5"><stop offset=".62" stop-color="#FFF4E6" stop-opacity="0"/><stop offset=".7" stop-color="#FFF4E6"/><stop offset=".85" stop-color="#FBE3CC"/><stop offset="1" stop-color="#FFF4E6"/></radialGradient></defs>`;
+rh+=`<circle cx="${C}" cy="${C}" r="236" fill="url(#ringZone)"/><circle cx="${C}" cy="${C}" r="236" fill="none" stroke="#C86D2D" stroke-width="2" stroke-dasharray="10 8" opacity=".75"/><circle cx="${C}" cy="${C}" r="164" fill="none" stroke="#C86D2D" stroke-width="2" stroke-dasharray="10 8" opacity=".45"/>`;
+rh+=`<circle cx="${C}" cy="${C}" r="${R}" fill="none" stroke="#E9C9A6" stroke-width="10" stroke-dasharray="30 18" stroke-linecap="round"/>`;
+rh+=`<path id="prog" fill="none" stroke="#C86D2D" stroke-width="7" stroke-linecap="round"/><g id="ringDots"></g>`;
+rh+=`<g transform="translate(${C} ${C})"><circle r="92" fill="#1B4332"/><path d="M-40 -6 0 -38l40 32M-32 -10v44h64v-44" fill="none" stroke="#E9B48A" stroke-width="3" stroke-linejoin="round"/><rect x="-10" y="12" width="20" height="22" fill="none" stroke="#E9B48A" stroke-width="3"/><text y="62" text-anchor="middle" font-family="Newsreader" font-size="20" fill="#F7F5F0">The hub</text></g>`;
+const pos=STEPS.map((s,i)=>{const a=-Math.PI/2+i*2*Math.PI/7;return [C+R*Math.cos(a),C+R*Math.sin(a),a]});
+/* labels sit outside the outer dashed edge of the band, so the moving crop never runs under them (review M4, 3 Dec 2026) */
+const LBL=[[280,24,'middle'],[492,166,'start'],[522,335,'start'],[384,540,'middle'],[176,540,'middle'],[38,335,'end'],[68,166,'end']];
+STEPS.forEach((s,i)=>{const [x,y,a]=pos[i];
+  const [tx,tyy,anchor]=LBL[i];
+  rh+=`<g class="rnode" tabindex="0" role="tab" aria-label="Step ${i+1}: ${s.t}" data-i="${i}"><rect class="b" x="${x-38}" y="${y-38}" width="76" height="76" rx="18"/><svg class="ic" x="${x-21}" y="${y-21}" width="42" height="42" viewBox="0 0 48 48"><use href="#h${i+1}"/></svg><text class="k" x="${tx}" y="${tyy-16}" text-anchor="${anchor}">STEP ${i+1}</text><text x="${tx}" y="${tyy}" text-anchor="${anchor}">${s.t.replace('&','&amp;')}</text></g>`;
+});
+ring.innerHTML=rh;
+const prog=document.getElementById('prog'), sp=document.querySelector('.spanel');
+let cur=0;
+function arc(i){if(i===0){prog.setAttribute('d','');return}const a0=-Math.PI/2,a1=a0+i*2*Math.PI/7;const large=(a1-a0)>Math.PI?1:0;prog.setAttribute('d',`M${C+R*Math.cos(a0)} ${C+R*Math.sin(a0)} A${R} ${R} 0 ${large} 1 ${C+R*Math.cos(a1)} ${C+R*Math.sin(a1)}`)}
+function show(i){cur=i;const s=STEPS[i];
+  ring.querySelectorAll('.rnode').forEach((n,j)=>{n.classList.toggle('on',j===i);n.classList.toggle('done',j<i);n.setAttribute('aria-selected',j===i)});
+  arc(i);
+  sp.querySelector('.k').textContent='Step '+(i+1)+' of 7';
+  sp.querySelector('h3').textContent=s.t;
+  sp.querySelector('.d').textContent=s.d;
+  sp.querySelector('.who span').textContent=s.who;
+  sp.querySelector('.flag').innerHTML=s.flag?`<p style="margin-top:14px"><span class="draft">${s.flag}</span></p>`:'';
+  sp.querySelector('.count').textContent=(i+1)+' / 7';
+}
+ring.addEventListener('click',e=>{const n=e.target.closest('.rnode');if(n)show(+n.dataset.i)});
+ring.addEventListener('keydown',e=>{const n=e.target.closest('.rnode');if(!n)return;if(e.key==='Enter'||e.key===' '){e.preventDefault();show(+n.dataset.i)}if(e.key==='ArrowRight'){show((cur+1)%7);ring.querySelectorAll('.rnode')[cur].focus()}if(e.key==='ArrowLeft'){show((cur+6)%7);ring.querySelectorAll('.rnode')[cur].focus()}});
+sp.querySelector('.prev').onclick=()=>show((cur+6)%7);
+sp.querySelector('.next').onclick=()=>show((cur+1)%7);
+show(0);
+
+/* ===== Stage toggle (contracts) ===== */
+document.querySelectorAll('.toggle button').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('.toggle button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  document.getElementById('st1').hidden=b.dataset.s!=='1';document.getElementById('st2').hidden=b.dataset.s!=='2';
+}));
+
+/* ===== Structure tiers (approved text from the current How it works page) ===== */
+const TIERS=[
+ {n:'1 farmer',sub:'not lendable',p:'A farm on its own has not worked as a reliable economic unit. What it can deliver changes from season to season. A buyer or a lender therefore has little to assess.',lvl:1},
+ {n:'A group',sub:'8 to 10 farmers',p:'A group is small enough for every member to know who delivered and who did not. Individual commitment is first tested here. The foundation of governance is laid here too.',lvl:2},
+ {n:'A village',sub:'4 to 5 groups',p:'Decisions on 1 crop begin to be taken as a unit, covering how it is produced as well as how it is sold.',lvl:3},
+ {n:'A cluster',sub:'4 to 5 villages',p:'A cluster has enough volume and consistent quality for a processor to contract against. It also gives the farmer the standing to sign that contract as a partner who adds value.',lvl:4},
+ {n:'Each hub serves several clusters',sub:'where value is created and loss is removed',p:'The hub is a processing and quality centre, a traceability centre and a contract-management centre. It is being built so that the clusters it serves own it together. It is the reason the groups stay together.',lvl:5,
+  extra:'Ownership differs from hub to hub: VGreen-built and now majority-owned by farmers, VGreen-built on land the farmers contributed as equity, farmer-pooled with VGreen operating by invitation, and 1 farmer’s own enterprise. All 4 perform the same function.'},
+ {n:'District hub',sub:'owned by the hubs beneath it',p:'The hubs in a district join and reach the scale a larger processor contracts against. This is the direction the structure is built to take. This tier is planned.',future:1,lvl:5},
+ {n:'Provincial layer',sub:'owned by the district hubs',p:'The district hubs in a province join as a layer of governance. Each province is represented on its own terms, so no single province is the centre. This tier is planned.',future:1,lvl:5},
+ {n:'National farmer marketing company',sub:'owned by the provincial farmer bodies beneath it',p:'It sells at national scale for the tiers that own it. This is the aim VGreen is working towards.',future:1,aim:1,lvl:5}
+];
+const tiers=document.getElementById('tiers');
+TIERS.forEach((t,i)=>{
+  if(i===5)tiers.insertAdjacentHTML('beforeend','<li class="divider" aria-hidden="true">Being built towards</li>');
+  tiers.insertAdjacentHTML('beforeend',`<li class="tier${t.future?' future':''}${t.aim?' aim':''}" tabindex="0" data-l="${t.lvl}" data-i="${i}"><span class="lv">${i+1}</span><div><h4>${t.n}</h4><div class="sub">${t.sub}</div><p>${t.p}</p>${t.extra?`<p style="margin-top:8px">${t.extra}</p>`:''}</div></li>`);
+});
+tiers.insertAdjacentHTML('afterbegin','<li class="divider" aria-hidden="true">Today</li>');
+
+/* nested drawing */
+const ns=document.getElementById('nestsvg');
+function nest(level){
+  const cx=260,cy=260;let h='';
+  const V=4,G=4,F=9; // drawn to the design rule (4 villages, 4 groups, 9 farmers)
+  const vR=128,gR=44,fR=13;
+  h+=`<defs><radialGradient id="nZone" cx=".5" cy=".5" r=".5"><stop offset=".55" stop-color="#FFF4E6"/><stop offset=".9" stop-color="#FBE3CC"/><stop offset="1" stop-color="#F6D3B2"/></radialGradient><linearGradient id="nFarm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#52B788"/><stop offset="1" stop-color="#2D6A4F"/></linearGradient></defs>`;
+  if(level<2){
+    h+=`<g transform="translate(${cx} ${cy}) scale(1.45)"><g class="mo-pop" style="--mo-dl:.15s"><circle r="96" fill="url(#nFarm)"/><path d="M-62 46q62-24 124 0M-50 66q50-18 100 0" fill="none" stroke="#B7E4C7" stroke-width="4" stroke-linecap="round" opacity=".7"/><circle cy="-26" r="22" fill="none" stroke="#fff" stroke-width="6"/><path d="M-40 34c0-24 18-40 40-40s40 16 40 40" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/></g></g>`;
+  } else {
+    const v0a=Math.PI/4, v0x=cx+Math.cos(v0a)*vR, v0y=cy+Math.sin(v0a)*vR;
+    let fx0=cx,fy0=cy,sc=1;
+    if(level===2){fx0=v0x+gR;fy0=v0y;sc=6.2}
+    if(level===3){fx0=v0x;fy0=v0y;sc=2.45}
+    const sw=w=>(w/sc).toFixed(2);
+    h+=`<g transform="translate(${cx} ${cy}) scale(${sc}) translate(${-fx0} ${-fy0})">`;
+    if(level>=5) h+=`<circle class="mo-fade" style="--mo-dl:1.9s" cx="${cx}" cy="${cy}" r="248" fill="url(#nZone)" stroke="#C86D2D" stroke-width="2.4" stroke-dasharray="10 8"/>`;
+    if(level>=4) h+=`<circle class="mo-draw" style="--mo-len:1396;--mo-dl:1.5s" cx="${cx}" cy="${cy}" r="222" fill="rgba(82,183,136,.14)" stroke="#1B4332" stroke-width="2.2"/>`;
+    for(let v=0;v<(level>=4?V:1);v++){const va=v*Math.PI/2+Math.PI/4;const vx=cx+Math.cos(va)*vR,vy=cy+Math.sin(va)*vR;
+      if(level>=3) h+=`<circle class="mo-draw" style="--mo-len:579;--mo-dl:${(1.2+v*0.08).toFixed(2)}s" cx="${vx}" cy="${vy}" r="92" fill="#FFFFFF" stroke="#2D6A4F" stroke-width="${sw(2)}"/>`;
+      for(let g=0;g<(level>=3?G:1);g++){const ga=g*Math.PI/2;const gx=vx+Math.cos(ga)*gR,gy=vy+Math.sin(ga)*gR;
+        const md=`--mo-dl:${(0.1+(v*G+g)*0.07).toFixed(2)}s`; // motion: farmers appear group by group
+        h+=`<circle class="mo-pop" style="${md}" cx="${gx}" cy="${gy}" r="${fR*2.6}" fill="#D8F3DC" stroke="#52B788" stroke-width="${sw(1.6)}"/>`;
+        for(let f=0;f<F;f++){
+          const fa=f*2*Math.PI/8, fr=f===0?0:fR*1.65;
+          h+=`<circle class="mo-pop" style="${md}" cx="${gx+Math.cos(fa)*fr}" cy="${gy+Math.sin(fa)*fr}" r="4.6" fill="${level===2?'url(#nFarm)':'#2D6A4F'}"/>`;
+        }
+      }
+    }
+    h+=`<g id="nestDots"></g>`;
+    if(level>=5) h+=`<g transform="translate(${cx} ${cy})"><g class="mo-pop" style="--mo-dl:2.2s"><g style="filter:drop-shadow(0 6px 10px rgba(27,67,50,.35))"><rect x="-38" y="-38" width="76" height="76" rx="18" fill="#1B4332"/></g><path d="M-19 -2 0 -18l19 16M-15 -4v22h30v-22" fill="none" stroke="#E9B48A" stroke-width="2.8" stroke-linejoin="round"/></g></g>`;
+    h+=`</g>`;
+  }
+  const label=['','1 farmer','A group of 8 to 10 farmers','A village of 4 to 5 groups','A cluster of 4 to 5 villages','A hub serving its clusters'][Math.min(level,5)];
+  h+=`<text x="${cx}" y="544" text-anchor="middle" font-family="Newsreader" font-size="22" fill="#1B4332">${label}</text>`;
+  ns.innerHTML=h; ns.dataset.lvl=level;
+}
+function selTier(i){const t=TIERS[i];tiers.querySelectorAll('.tier').forEach(x=>x.classList.toggle('on',+x.dataset.i===i));nest(t.lvl)}
+tiers.addEventListener('click',e=>{const li=e.target.closest('.tier');if(li)selTier(+li.dataset.i)});
+tiers.addEventListener('keydown',e=>{const li=e.target.closest('.tier');if(li&&(e.key==='Enter'||e.key===' ')){e.preventDefault();selTier(+li.dataset.i)}});
+selTier(4);
+</script>
+<script>
+/* ===== Motion: tags for the drawings built by the scripts above (runs before the motion engine) ===== */
+(function(){
+  const NS='http://www.w3.org/2000/svg';
+  // 7 steps ring: an orange arc travels once round the 7 steps; the ring then rests on step 1 as drawn
+  const ring=document.getElementById('ring'), prog=document.getElementById('prog');
+  if(ring&&prog){const t=document.createElementNS(NS,'path');
+    [['d','M280 80 A200 200 0 0 1 280 480 A200 200 0 0 1 280 80'],['class','mo-tour'],['fill','none'],['stroke','#C86D2D'],['stroke-width','7'],['stroke-linecap','round'],['aria-hidden','true']].forEach(([k,v])=>t.setAttribute(k,v));
+    ring.insertBefore(t,prog);}
+  // structure circles: when a tier is chosen the drawing is rebuilt; play its build again (farmers, rings, hub)
+  const ns=document.getElementById('nestsvg'), tiers=document.getElementById('tiers');
+  if(ns&&tiers){
+    const replay=()=>{if(!ns.classList.contains('mo-in'))return;ns.classList.remove('mo-in');ns.getBoundingClientRect();
+      requestAnimationFrame(()=>requestAnimationFrame(()=>ns.classList.add('mo-in')));};
+    tiers.addEventListener('click',e=>{if(e.target.closest('.tier'))replay()});
+    tiers.addEventListener('keydown',e=>{if(e.target.closest('.tier')&&(e.key==='Enter'||e.key===' '))replay()});}
+})();
+</script>
+<script>
+/* ===== Page 2 diagrams: crop, money and steps that move (play only while visible, pause off screen) ===== */
+(function(){const NS='http://www.w3.org/2000/svg';
+ const mk=(tag,a,parent)=>{const e=document.createElementNS(NS,tag);for(const k in a)e.setAttribute(k,a[k]);if(parent)parent.appendChild(e);return e;};
+ // a scene: runs tick(dt) on each frame while its svg is on screen
+ function scene(el,tick,delay){if(!el)return;let vis=false,run=false,raf=0,last=0;
+  function frame(ts){if(!run)return;const dt=Math.min(0.05,(ts-(last||ts))/1000);last=ts;tick(dt);raf=requestAnimationFrame(frame);}
+  function play(){if(run)return;setTimeout(()=>{if(vis&&!run){run=true;last=0;raf=requestAnimationFrame(frame)}},delay==null?900:delay);}
+  function pause(){run=false;cancelAnimationFrame(raf);}
+  new IntersectionObserver(es=>es.forEach(e=>(vis=e.isIntersecting)?play():pause()),{threshold:0.1}).observe(el);}
+ // a lane: dots that travel along a path, at most max at a time
+ function lane(path,layer,o){const P=[];let acc=o.every*0.8,L=0;
+  return function(dt){if(!path||!layer)return;if(!L){try{L=path.getTotalLength()}catch(e){}if(!L)return;}
+   acc+=dt;if(acc>o.every&&P.length<o.max){acc=0;const c=o.shape==='coin'?mk('g',{},layer):mk('circle',{r:o.r||7,fill:o.fill||'#E08A2E',stroke:o.stroke||'#FFF4E0','stroke-width':1.6},layer);
+    if(o.shape==='coin'){mk('circle',{r:7,fill:'#E9B48A',stroke:'#C86D2D','stroke-width':2},c);mk('path',{d:'M0-3.5v7',stroke:'#C86D2D','stroke-width':1.8,'stroke-linecap':'round'},c);}
+    P.push({c,u:0});}
+   for(let i=P.length-1;i>=0;i--){const p=P[i];p.u+=dt/o.dur;if(p.u>=1){p.c.remove();P.splice(i,1);continue;}
+    const pt=path.getPointAtLength((o.rev?1-p.u:p.u)*L);
+    if(o.shape==='coin')p.c.setAttribute('transform',`translate(${pt.x.toFixed(1)} ${pt.y.toFixed(1)})`);else{p.c.setAttribute('cx',pt.x.toFixed(1));p.c.setAttribute('cy',pt.y.toFixed(1));}
+    p.c.setAttribute('opacity',Math.min(1,p.u*7,(1-p.u)*7).toFixed(2));
+    if(o.color)o.color(p,pt);}};}
+ const all=fs=>dt=>fs.forEach(f=>f(dt));
+
+ // hero: crop travels from the field to the hub, and crates leave the hub for the buyer
+ const hero=document.querySelector('.hero-art svg'), hd=document.getElementById('heroDots');
+ scene(hero,all([lane(document.getElementById('heroP1'),hd,{every:1.5,max:5,dur:5.5}),lane(document.getElementById('heroP2'),hd,{every:2.2,max:2,dur:2.6,r:6,fill:'#C86D2D'})]),1400);
+
+ // production-led: a crop rides the boom and bust; in the troughs it turns to the loss colour
+ const wv=document.getElementById('waveP');
+ scene(wv&&wv.ownerSVGElement,lane(wv,document.getElementById('waveDots'),{every:2.4,max:3,dur:7,r:7,color:(p,pt)=>p.c.setAttribute('fill',pt.y>100?'#B5543A':'#E08A2E')}),1800);
+ // market-led: crops move steadily along the planned line
+ const sd=document.getElementById('steadyP');
+ scene(sd&&sd.ownerSVGElement,lane(sd,document.getElementById('steadyDots'),{every:2.0,max:4,dur:7,r:6.5,fill:'#E9B48A',stroke:'#1B4332'}),1900);
+
+ // 7 steps ring: the crop goes round the hub, from intake (step 1) to delivery (step 7)
+ const ring=document.getElementById('ring'), rd=document.getElementById('ringDots');
+ if(ring&&rd){const rp=mk('path',{d:'M280 80 A200 200 0 1 1 '+(280+200*Math.cos(-Math.PI/2+6*2*Math.PI/7)).toFixed(1)+' '+(280+200*Math.sin(-Math.PI/2+6*2*Math.PI/7)).toFixed(1),fill:'none',stroke:'none'});rd.appendChild(rp);
+  scene(ring,lane(rp,rd,{every:1.7,max:7,dur:12,r:7.5}),1200);}
+
+ // the 2 contracts: money moves along the orange arrows, the crop moves up the chain to the buyer
+ document.querySelectorAll('.flowbox svg').forEach(svg=>{const lay=svg.querySelector('.clay');if(!lay)return;const fs=[];
+  svg.querySelectorAll('.cmoney').forEach(m=>fs.push(lane(m,lay,{every:2.6,max:2,dur:3.2,shape:'coin'})));
+  const tr=svg.querySelector('.ctrack'); if(tr)fs.push(lane(tr,lay,{every:1.4,max:7,dur:svg.classList.contains('wide')?8:6}));
+  scene(svg,all(fs),1600);});
+
+ // spirit: the hub's surplus is shared out to the farmers who own and run it
+ const sp=document.querySelector('.spirit-art'), sl=document.getElementById('spDots');
+ if(sp&&sl){const heads=[[78,112],[110,106],[142,112]];const P=[];let acc=0,k=0;
+  scene(sp,dt=>{acc+=dt;if(acc>1.3&&P.length<3){acc=0;const h=heads[k++%3];P.push({c:mk('circle',{r:4.5,fill:'#E08A2E',stroke:'#FFF4E0','stroke-width':1.2},sl),h,u:0});}
+   for(let i=P.length-1;i>=0;i--){const p=P[i];p.u+=dt/1.8;if(p.u>=1){p.c.remove();P.splice(i,1);continue;}
+    const e=p.u*p.u*(3-2*p.u);p.c.setAttribute('cx',(110+(p.h[0]-110)*e).toFixed(1));p.c.setAttribute('cy',(72+(p.h[1]-16-72)*e).toFixed(1));p.c.setAttribute('opacity',Math.min(1,(1-p.u)*5).toFixed(2));}},1000);}
+
+ // structure: crop from the groups in every village comes in to the hub
+ const nsv=document.getElementById('nestsvg');
+ if(nsv){const P=[];let acc=0;
+  scene(nsv,dt=>{const lay=document.getElementById('nestDots');if(!lay||+nsv.dataset.lvl<5){P.length=0;return;}
+   acc+=dt;if(acc>0.9&&P.length<8){acc=0;const v=Math.floor(Math.random()*4),g=Math.floor(Math.random()*4);const va=v*Math.PI/2+Math.PI/4,ga=g*Math.PI/2;
+    const x0=260+Math.cos(va)*128+Math.cos(ga)*44,y0=260+Math.sin(va)*128+Math.sin(ga)*44;P.push({c:mk('circle',{r:6,fill:'#E08A2E',stroke:'#FFF4E0','stroke-width':1.6},lay),x0,y0,u:0});}
+   for(let i=P.length-1;i>=0;i--){const p=P[i];if(!p.c.isConnected){P.splice(i,1);continue;}p.u+=dt/3.2;if(p.u>=1){p.c.remove();P.splice(i,1);continue;}
+    const e=p.u;p.c.setAttribute('cx',(p.x0+(260-p.x0)*e).toFixed(1));p.c.setAttribute('cy',(p.y0+(260-p.y0)*e).toFixed(1));p.c.setAttribute('opacity',Math.min(1,p.u*6,(1-p.u)*4).toFixed(2));}},2400);}
+})();
+</script>
+<script>
+/* ===== VGreen motion engine (shared by every page; inline copy in each page) =====
+   Plays only when a scene is on screen; pauses when it leaves. Gentle motion plays even when the
+   device asks for reduced motion (Tahir, 2 Dec 2026): draw-ins once, slow flows, nothing fast or flashing.
+
+   Mark-up API (add to existing SVG or HTML):
+     data-mo-scene                 on the svg or container that is watched (10% visible)
+     class="mo-draw"               a path/line/rect/circle stroke draws itself in
+     class="mo-pop"                an element scales in
+     class="mo-fade"               an element fades and rises in
+     data-mo-delay="0.4"           delay in seconds (on any of the above)
+     data-mo-stagger="0.08"        on a scene or group: children with mo-pop/mo-fade/mo-draw get i*stagger extra delay
+     class="mo-flow"               dashed stroke flows continuously while visible
+     class="mo-sway"               sways gently while visible (grass, trees)
+     class="mo-pulse"              pulses gently while visible
+     data-mo-count="10200"         HTML text counts up once from 0 (keeps the separators of the final text)
+     data-mo-travel="#pathId"      an svg element (circle/g) travels along the path while visible;
+                                   data-mo-dur="6" seconds per trip, data-mo-offset="0.5" start share
+     data-mo-seq="0.5"             on a container: its direct children get class mo-lit one after another, once
+*/
+(function(){
+  const css=`
+  [data-mo-scene] .mo-draw{stroke-dasharray:var(--mo-len);stroke-dashoffset:var(--mo-len);transition:stroke-dashoffset var(--mo-d,1.3s) ease var(--mo-dl,0s)}
+  [data-mo-scene].mo-in .mo-draw{stroke-dashoffset:0}
+  [data-mo-scene] .mo-pop{transform:scale(0);transform-box:fill-box;transform-origin:center;transition:transform .55s cubic-bezier(.3,1.55,.5,1) var(--mo-dl,0s)}
+  [data-mo-scene].mo-in .mo-pop{transform:scale(1)}
+  [data-mo-scene] .mo-fade{opacity:0;transform:translateY(10px);transition:opacity .6s ease var(--mo-dl,0s),transform .6s ease var(--mo-dl,0s)}
+  [data-mo-scene].mo-in .mo-fade{opacity:1;transform:none}
+  @keyframes moflow{to{stroke-dashoffset:-28}}
+  .mo-flow{animation:moflow 1.8s linear infinite;animation-play-state:paused}
+  .mo-play .mo-flow,.mo-play.mo-flow{animation-play-state:running}
+  @keyframes mosway{0%,100%{transform:rotate(-2.2deg)}50%{transform:rotate(2.2deg)}}
+  .mo-sway{transform-box:fill-box;transform-origin:50% 100%;animation:mosway 4.5s ease-in-out infinite;animation-play-state:paused}
+  .mo-play .mo-sway{animation-play-state:running}
+  @keyframes mopulse{0%,100%{opacity:1}50%{opacity:.45}}
+  .mo-pulse{animation:mopulse 2.4s ease-in-out infinite;animation-play-state:paused}
+  .mo-play .mo-pulse,.mo-play.mo-pulse{animation-play-state:running}
+  [data-mo-seq]>*{transition:opacity .5s ease,transform .5s ease}
+  [data-mo-seq].mo-armed>*:not(.mo-lit){opacity:.28}
+  [data-mo-seq]>.mo-lit{opacity:1}
+  `;
+  const st=document.createElement('style'); st.textContent=css; document.head.appendChild(st);
+
+  function prep(scene){
+    // stroke lengths for draw-ins
+    scene.querySelectorAll('.mo-draw').forEach(el=>{let L=0;try{L=el.getTotalLength()}catch(e){} if(!L){const b=el.getBBox?el.getBBox():{width:200,height:0};L=2*(b.width+b.height)||300}
+      el.style.setProperty('--mo-len',Math.ceil(L)+1);});
+    // delays and staggers
+    const stag=[...scene.querySelectorAll('[data-mo-stagger]')]; if(scene.hasAttribute('data-mo-stagger'))stag.unshift(scene);
+    stag.forEach(g=>{const s=parseFloat(g.dataset.moStagger)||0;[...g.children].filter(c=>c.matches('.mo-pop,.mo-fade,.mo-draw')).forEach((c,i)=>{const base=parseFloat(c.dataset.moDelay||g.dataset.moDelay||0);c.style.setProperty('--mo-dl',(base+i*s)+'s')})});
+    scene.querySelectorAll('[data-mo-delay]').forEach(el=>{if(!el.style.getPropertyValue('--mo-dl'))el.style.setProperty('--mo-dl',el.dataset.moDelay+'s')});
+    // sequences start dimmed
+    scene.querySelectorAll('[data-mo-seq]').forEach(s=>s.classList.add('mo-armed'));
+    if(scene.hasAttribute('data-mo-seq'))scene.classList.add('mo-armed');
+  }
+  function counts(scene){
+    scene.querySelectorAll('[data-mo-count]').forEach(el=>{if(el.dataset.moDone)return;el.dataset.moDone=1;
+      const fin=el.textContent, n=parseFloat(el.dataset.moCount), t0=performance.now(), D=1400;
+      (function tick(t){const k=Math.min(1,(t-t0)/D), e=1-Math.pow(1-k,3), v=Math.round(n*e);
+        el.textContent=k<1?v.toLocaleString('en-US'):fin; if(k<1)requestAnimationFrame(tick)})(t0);});
+  }
+  function seqs(scene){
+    const list=[...scene.querySelectorAll('[data-mo-seq]')]; if(scene.hasAttribute('data-mo-seq'))list.unshift(scene);
+    list.forEach(s=>{if(s.dataset.moDone)return;s.dataset.moDone=1;const step=parseFloat(s.dataset.moSeq)||0.5;
+      [...s.children].forEach((c,i)=>setTimeout(()=>c.classList.add('mo-lit'),(0.3+i*step)*1000));});
+  }
+  // travellers
+  const T=[];
+  function travellers(scene){
+    scene.querySelectorAll('[data-mo-travel]').forEach(el=>{const p=document.querySelector(el.dataset.moTravel); if(!p||!p.getTotalLength)return;
+      T.push({el,p,scene,L:p.getTotalLength(),dur:parseFloat(el.dataset.moDur)||6,u:parseFloat(el.dataset.moOffset)||0});});
+  }
+  let last=0;
+  function frame(ts){const dt=Math.min(0.05,(ts-(last||ts))/1000);last=ts;
+    T.forEach(t=>{if(!t.scene.classList.contains('mo-play'))return;t.u=(t.u+dt/t.dur)%1;const pt=t.p.getPointAtLength(t.u*t.L);
+      t.el.setAttribute('transform',`translate(${pt.x.toFixed(1)} ${pt.y.toFixed(1)})`);
+      const fade=Math.min(1,t.u*8,(1-t.u)*8); t.el.style.opacity=fade.toFixed(2);});
+    requestAnimationFrame(frame);}
+  requestAnimationFrame(frame);
+
+  const io=new IntersectionObserver(es=>es.forEach(e=>{const s=e.target;
+    if(e.isIntersecting){s.classList.add('mo-in','mo-play');counts(s);seqs(s);}
+    else s.classList.remove('mo-play');}),{threshold:0.1});
+  const st2=document.createElement('style');st2.textContent='[data-mo-scene].mo-noanim,[data-mo-scene].mo-noanim *{transition:none!important}';document.head.appendChild(st2);
+  // start states are set with transitions off, then watching starts 2 frames later, so the first play is never cancelled (review M1)
+  function init(){const fresh=[];document.querySelectorAll('[data-mo-scene]').forEach(s=>{if(s.dataset.moReady)return;s.dataset.moReady=1;s.classList.add('mo-noanim');prep(s);travellers(s);fresh.push(s);});
+    if(!fresh.length)return;void document.body.offsetHeight;requestAnimationFrame(()=>requestAnimationFrame(()=>fresh.forEach(s=>{s.classList.remove('mo-noanim');io.observe(s);})));}
+  window.VGMotion={init};
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
+})();
+</script>
+</body>
 </html>

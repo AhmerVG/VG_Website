@@ -1,57 +1,1008 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Farmers &amp; Farms · VGreen</title>
-    <meta name="description" content="Crops grown against a confirmed buyer. Price, grades and delivery calendar agreed before sowing, inputs and working capital carried through the season, settled at sale." />
-    <meta name="theme-color" content="#06110B" />
-    <link rel="canonical" href="https://vgreen.com.pk/farmers/" />
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Farmers · VGreen</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<meta name="description" content="Crops are grown for a buyer agreed before sowing. This page shows how the season is funded, what a turmeric farmer's family earns from the hub, what a hub provides and 4 ways to join. It also covers professional farm management for large holdings.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green:#1B4332; --green-2:#2D6A4F; --green-soft:#DCE5DC;
+  --canvas:#F7F5F0; --sand:#EDE8DF; --sand-2:#E2DACB;
+  --terra:#C86D2D; --terra-ink:#9E4F18; --terra-soft:#F6E4D6;
+  --ink:#1E2420; --ink-2:#4A524C; --line:#CFC6B5;
+  --serif:"Newsreader", Georgia, serif; --sans:"Source Sans 3","Segoe UI",system-ui,sans-serif;
+  --max:1240px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--canvas);color:var(--ink);font-family:var(--sans);font-size:18px;line-height:1.55;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 32px}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:500;letter-spacing:-.01em;margin:0;color:var(--green)}
+h1{font-size:clamp(40px,5.2vw,68px);line-height:1.05}
+h2{font-size:clamp(30px,3.6vw,46px);line-height:1.1}
+p{margin:0}
+.eyebrow{font-weight:700;font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:var(--terra-ink);display:flex;align-items:center;gap:10px;margin-bottom:18px}
+.eyebrow::before{content:"";width:28px;height:2px;background:var(--terra)}
+.lede{font-size:20px;color:var(--ink-2);max-width:62ch}
+section{padding:60px 0}
+.sand{background:var(--sand)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:18px;line-height:1;padding:16px 22px;border-radius:999px;text-decoration:none;border:2px solid transparent;cursor:pointer}
+.btn svg{width:18px;height:18px}
+.btn-terra{background:var(--terra);color:#fff}.btn-terra:hover{background:var(--terra-ink)}
+.btn-green{background:var(--green);color:var(--canvas)}
+:focus-visible{outline:3px solid var(--terra);outline-offset:3px}
+.draft{font-size:13px;font-weight:600;color:var(--terra-ink);background:var(--terra-soft);border:1px dashed var(--terra);padding:2px 8px;border-radius:6px;display:inline-block;line-height:1.35}
+.note{font-size:14px;color:var(--ink-2)}
 
-    <!-- Social preview. og:image must be an absolute URL: scrapers fetch it from the public web,
-         so a relative path or a data URI shows nothing. og.png sits at the site root. If the site
-         ever moves off vgreen.com.pk, change SITE in pages.mjs and rebuild. -->
-    <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="VGreen" />
-    <meta property="og:url" content="https://vgreen.com.pk/farmers/" />
-    <meta property="og:title" content="Farmers &amp; Farms · VGreen" />
-    <meta property="og:description" content="Crops grown against a confirmed buyer. Price, grades and delivery calendar agreed before sowing, inputs and working capital carried through the season, settled at sale." />
-    <meta property="og:image" content="https://vgreen.com.pk/og.png" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="VGreen. The buyer is secured before the crop is sown." />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Farmers &amp; Farms · VGreen" />
-    <meta name="twitter:description" content="Crops grown against a confirmed buyer. Price, grades and delivery calendar agreed before sowing, inputs and working capital carried through the season, settled at sale." />
-    <meta name="twitter:image" content="https://vgreen.com.pk/og.png" />
+header{position:sticky;top:0;z-index:20;background:rgba(247,245,240,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--sand-2)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:76px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--serif);font-size:28px;font-weight:600;color:var(--green)}
+.logo svg{width:34px;height:34px}
+.nav ul{list-style:none;display:flex;gap:28px;margin:0;padding:0}
+.nav ul a{text-decoration:none;font-weight:600;font-size:16px}
+.nav ul a[aria-current]{color:var(--terra-ink);box-shadow:inset 0 -2px 0 var(--terra)}
+.nav .btn{font-size:16px;padding:12px 18px}
+.menu-btn{display:none;background:none;border:0;padding:8px;color:var(--green)}
+.menu-btn svg{width:28px;height:28px}
 
-    <link rel="icon" href="/favicon.png" />
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <!-- Fonts are loaded WITHOUT blocking rendering (9 Sep 2026, after an independent audit).
-         A render-blocking stylesheet on a third-party server means a slow response from Google
-         holds the whole page blank: measured at 3.4s blank for a 3s response and 10.4s for a
-         10s one, with the site fully downloaded and idle behind it. That is a real risk on
-         Pakistani networks where fonts.googleapis.com is throttled rather than cleanly blocked.
-         media="print" makes the browser fetch it at low priority without waiting for it; onload
-         switches it to "all" so it applies the moment it arrives. The page paints immediately in
-         the fallback faces and swaps when the real ones land. <noscript> keeps it working with
-         JavaScript disabled. Do not put this back to a plain blocking stylesheet link. -->
-    <link rel="stylesheet" media="print" onload="this.media='all';this.onload=null" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" />
-    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" /></noscript>
-    <script type="module" crossorigin src="/assets/vendor-Bfx28lbG.js"></script>
-    <script type="module" crossorigin src="/assets/main-2j7AS1sN.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/main-Cz7I9d4h.css">
-  </head>
-  <body>
-    <!-- Old #/hash links (the site used hash routing until 9 Sep 2026) are redirected to the
-         real address before anything else runs, so bookmarks and links already shared do not
-         all land on the homepage. Safe to remove once those links have aged out. -->
-    <script>if('scrollRestoration' in history){history.scrollRestoration='manual'}</script>
-    <script>(function(){var h=location.hash;if(h.indexOf('#/')!==0){return}var t=h.slice(1);if(t.length>1&&t.charAt(t.length-1)==='/'){t=t.slice(0,-1)}var m={'/':'/','/farmers':'/farmers/','/farmers/small':'/farmers/','/farmers/large':'/farmers/large/','/hubs':'/hubs/','/processors':'/processors/','/exporters':'/exporters/','/model':'/overview/','/overview':'/overview/','/institutions':'/institutions/','/energy':'/energy/','/story':'/story/','/notices':'/notices/'};var d=m[t]||'/';if(d!==location.pathname){location.replace(d)}else{history.replaceState({},'',d)}})()</script>
-    <!-- The block inside #root is static text for crawlers and link previews. React clears it
-         when the app mounts, so no visitor sees it. Keep it true to what the page says. -->
-    <div id="root"><div style="max-width:70ch;margin:0 auto;padding:48px 20px;font-family:system-ui,sans-serif;color:#EEF3EC;background:#06110B"><h1>Crops grown against a confirmed buyer.</h1><p>For smallholder farmers and for large holdings. The buyer commits before the season starts, so price, grades and the delivery calendar are agreed before sowing, with escalation passed through as the contract states. Inputs, working capital, technology and advisory are carried through the season and settled at sale, with every deduction disclosed.</p><nav aria-label="VGreen pages"><a href="/" style="color:#7FE3A8;margin-right:14px">VGreen</a><a href="/overview/" style="color:#7FE3A8;margin-right:14px">How it works</a><a href="/hubs/" style="color:#7FE3A8;margin-right:14px">The Hubs</a><a href="/processors/" style="color:#7FE3A8;margin-right:14px">Food Processors</a><a href="/exporters/" style="color:#7FE3A8;margin-right:14px">Exporters</a><a href="/institutions/" style="color:#7FE3A8;margin-right:14px">For Institutions</a><a href="/energy/" style="color:#7FE3A8;margin-right:14px">Energy &amp; Biofuel</a><a href="/story/" style="color:#7FE3A8;margin-right:14px">Company Background</a><a href="/notices/" style="color:#7FE3A8;margin-right:14px">Notices</a></nav></div></div>
-  </body>
+/* Hero */
+.hero{padding:48px 0 64px}
+.hero-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:56px;align-items:center}
+.hero h1 em{font-style:normal;color:var(--terra-ink)}
+.hero .lede{margin-top:22px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.switch{display:inline-flex;position:relative;background:var(--sand);border:1px solid var(--sand-2);border-radius:999px;padding:5px;margin-bottom:26px}
+.switch a{position:relative;z-index:1;padding:11px 22px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;color:var(--green);white-space:nowrap}
+.switch a[aria-current=page]{background:var(--green);color:var(--canvas)}
+.switch a:focus-visible{outline:3px solid var(--terra)}
+.land{border-radius:22px;overflow:hidden;background:#EFE5D3}
+.land svg{width:100%;height:auto;display:block}
+.land .lg{display:none}
+body.large .land .sm{display:none}body.large .land .lg{display:block}
+.btn-ghost{border-color:var(--green);color:var(--green)}
+.sec-head{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:end;margin-bottom:36px}
+.sec-head p{color:var(--ink-2)}
+.path-large{display:none}
+body.large .path-small{display:none}
+body.large .path-large{display:block}
+.draft{margin-left:6px}
+
+/* Toggle pills (lenses, modes) */
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.pills button{all:unset;cursor:pointer;padding:11px 20px;border-radius:999px;border:1.5px solid var(--sand-2);background:var(--canvas);font-weight:700;font-size:16px;color:var(--green)}
+.pills button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:var(--canvas)}
+.pills button:focus-visible{outline:3px solid var(--terra)}
+
+/* Mandi vs hub */
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:18px}
+.cmp div{border-radius:18px;padding:24px;border:1.5px solid}
+.cmp .m{border-color:var(--terra);background:var(--terra-soft)}
+.cmp .v{border-color:var(--green-2);background:var(--green-soft)}
+.cmp h4{font-family:var(--sans);font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin:0 0 8px}
+.cmp .m h4{color:var(--terra-ink)}.cmp .v h4{color:var(--green)}
+.cmp p{font-size:19px}
+.take{font-family:var(--serif);font-size:24px;line-height:1.35;color:var(--green);margin-top:20px;max-width:60ch}
+
+/* Funding loop */
+.loop{display:grid;grid-template-columns:400px 1fr;gap:40px;align-items:center}
+.loop svg{width:100%;max-width:400px;height:auto;display:block;margin:0 auto}
+.loop .stn{cursor:pointer}
+.loop .stn circle.b{fill:var(--canvas);stroke:var(--sand-2);stroke-width:2;transition:fill .15s}
+.loop .stn text{font-family:var(--serif);font-size:18px;fill:var(--green)}
+.loop .stn.on circle.b{fill:var(--terra);stroke:var(--terra)}
+.loop .stn.on text{fill:#fff}
+.loop .stn:focus-visible circle.b{stroke:var(--ink);stroke-width:3}
+.lpanel{background:var(--canvas);border:1px solid var(--sand-2);border-radius:20px;padding:28px}
+.lpanel .k{font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--terra-ink);display:flex;align-items:center;gap:8px}
+.lpanel .k svg{width:16px;height:16px}
+.lpanel h3{font-size:28px;margin-top:6px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.lpanel h3 svg{width:24px;height:24px;color:var(--terra)}
+.lpanel p.d{font-size:19px;margin-top:10px}
+.lnav{display:flex;align-items:center;gap:10px;margin-top:18px}
+.lnav button{all:unset;cursor:pointer;width:44px;height:44px;border-radius:50%;border:1.5px solid var(--sand-2);display:grid;place-items:center;color:var(--green);background:var(--canvas)}
+.lnav button:focus-visible{outline:3px solid var(--terra)}
+.lnav svg{width:20px;height:20px}
+.lnav span{font-size:15px;color:var(--ink-2)}
+.lfoot{font-size:15px;color:var(--ink-2);margin-top:18px;padding-top:16px;border-top:1px solid var(--sand-2)}
+
+/* Worked example */
+.we{display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:start}
+.wbox{background:var(--canvas);border:1px solid var(--sand-2);border-radius:20px;padding:26px}
+.wbox .top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline}
+.wbox .top b{font-family:var(--serif);font-weight:500;font-size:24px;color:var(--green)}
+.tag{font-size:13px;font-weight:700;color:var(--terra-ink);background:var(--terra-soft);border-radius:999px;padding:4px 12px}
+.wbox p.i{color:var(--ink-2);margin-top:10px;font-size:17px}
+.wt{width:100%;border-collapse:collapse;margin-top:18px;font-size:16px}
+.wt th{text-align:left;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);padding:8px 10px;border-bottom:1.5px solid var(--sand-2)}
+.wt th.n,.wt td.n{text-align:right;white-space:nowrap}
+.wt td{padding:9px 10px;border-bottom:1px solid var(--sand)}
+.wt td.minus{color:var(--terra-ink)}
+.wt tr.sub td{font-weight:700;background:var(--sand);border-bottom:0}
+.wt tr.pay2 td{font-weight:700;background:#F5EBCF;border-bottom:0}
+.wt tr.gap td{padding:5px;border:0}
+.wt tr.total td{font-weight:700;font-size:18px;background:var(--green);color:#fff;border:0}
+.wt tr.sub td:first-child,.wt tr.pay2 td:first-child,.wt tr.total td:first-child{border-radius:10px 0 0 10px}
+.wt tr.sub td:last-child,.wt tr.pay2 td:last-child,.wt tr.total td:last-child{border-radius:0 10px 10px 0}
+.wbox p.f{font-size:15px;color:var(--ink-2);margin-top:14px}
+.tl2{display:grid;gap:14px}
+.tl2 .c{background:var(--canvas);border:1px solid var(--sand-2);border-radius:18px;padding:22px}
+.tl2 .c h4{font-family:var(--sans);font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--green-2);margin:0 0 8px}
+.tl2 .c p{font-size:17px}
+.paytime{display:flex;align-items:center;gap:0;margin:6px 0 4px}
+.paytime svg{width:100%;height:auto}
+.fail{margin-top:20px;background:var(--canvas);border:1px solid var(--sand-2);border-left:5px solid var(--terra);border-radius:16px;padding:22px}
+.fail h4{font-family:var(--sans);font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--terra-ink);margin:0 0 8px}
+.fail p{font-size:17px;color:var(--ink-2);max-width:90ch}
+
+/* Hub provides */
+.ben{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.ben div{background:var(--canvas);border:1px solid var(--sand-2);border-radius:18px;padding:22px}
+.ben svg{width:44px;height:44px;color:var(--green)}
+.ben h3{font-size:22px;margin:10px 0 6px}
+.ben p{font-size:16px;color:var(--ink-2)}
+
+/* Join modes */
+.mode{margin-top:16px;background:var(--canvas);border:1px solid var(--sand-2);border-radius:18px;padding:24px;display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
+.mode h3{font-size:26px}
+.mode p{color:var(--ink-2);margin-top:8px}
+.mode .fit{color:var(--green-2);font-weight:600;margin-top:0}
+.jnote{font-size:16px;color:var(--ink-2);margin-top:16px;max-width:70ch}
+
+/* VAN plans */
+.van{display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:center;background:var(--canvas);border:1px solid var(--sand-2);border-radius:20px;padding:24px}
+.van .disc{font-size:15px;color:var(--ink-2);grid-column:1/-1}
+.btn svg.ext{width:16px;height:16px}
+
+/* Large farm */
+.pers{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.pers button{all:unset;cursor:pointer;box-sizing:border-box;background:var(--canvas);border:1.5px solid var(--sand-2);border-radius:16px;padding:16px}
+.pers button[aria-pressed=true]{border-color:var(--terra);background:var(--terra-soft)}
+.pers button:focus-visible{outline:3px solid var(--terra)}
+.pers svg{width:38px;height:38px;color:var(--green)}
+.pers b{display:block;font-size:16px;color:var(--green);margin-top:8px;line-height:1.3}
+.pers span{display:block;font-size:14px;color:var(--ink-2);margin-top:4px}
+.pdet{margin-top:16px;background:var(--canvas);border:1px solid var(--sand-2);border-radius:20px;padding:24px}
+.pdet .cap{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2)}
+.pdet h3{font-size:26px;margin:6px 0 16px}
+.pains{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pain{display:grid;gap:6px}
+.pain div{border-radius:12px;padding:12px 14px;font-size:16px}
+.pain .w{background:var(--terra-soft);border:1px solid #EBC4A6}
+.pain .a{background:var(--green-soft);border:1px solid #B9CDBB}
+.pain small{display:block;font-size:12px;font-weight:700;letter-spacing:.1em;margin-bottom:3px}
+.pain .w small{color:var(--terra-ink)}.pain .a small{color:var(--green)}
+.tk{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.tk li{background:var(--canvas);border:1px solid var(--sand-2);border-radius:16px;padding:18px}
+.tk .n{font-family:var(--serif);font-size:30px;line-height:1;color:var(--terra)}
+.tk b{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:17px;color:var(--green);margin-top:8px}
+.tk b svg{width:16px;height:16px;color:var(--terra)}
+.tk p{font-size:15px;color:var(--ink-2);margin-top:4px}
+.tiers{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;position:relative}
+.tiers div{background:var(--canvas);border:1px solid var(--sand-2);border-radius:16px;padding:18px;border-top:4px solid var(--green-2)}
+.tiers div:nth-child(1){border-top-color:var(--line)}
+.tiers div:nth-child(2){border-top-color:#9DBB9F}
+.tiers div:nth-child(3){border-top-color:var(--green-2)}
+.tiers div:nth-child(4){border-top-color:var(--green)}
+.tiers small{font-size:13px;font-weight:700;color:var(--ink-2)}
+.tiers b{display:block;font-family:var(--serif);font-weight:500;font-size:24px;color:var(--green);margin:2px 0 6px}
+.tiers p{font-size:15px;color:var(--ink-2)}
+.tnote{font-size:15px;color:var(--ink-2);margin-top:14px}
+.docs{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.doc{background:#FFFDF8;border:1px solid var(--sand-2);border-radius:14px;padding:24px;box-shadow:0 8px 24px rgba(30,36,32,.06)}
+.doc .dh{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:baseline;padding-bottom:12px;margin-bottom:12px;border-bottom:1.5px solid var(--ink)}
+.doc .dh b{font-size:15px;letter-spacing:.04em}
+.doc .dh span{font-size:12px;font-weight:700;letter-spacing:.08em;color:var(--terra-ink)}
+.doc dl{display:grid;grid-template-columns:auto 1fr;gap:9px 18px;margin:0;font-size:15px}
+.doc dt{color:var(--ink-2)}
+.doc dd{margin:0;text-align:right;font-weight:600}
+.doc dd.g{color:var(--green-2)}.doc dd.r{color:var(--terra-ink)}
+.doc .box{display:inline-block;width:11px;height:11px;border:1.5px solid currentColor;border-radius:2px;margin:0 3px 0 8px;vertical-align:-1px}
+.doc .box.on{background:currentColor}
+.doc .src{font-size:12px;font-weight:700;letter-spacing:.06em;color:var(--ink-2);margin-top:14px}
+.lctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+
+/* Contact */
+.contact{background:var(--green);color:var(--canvas);text-align:center;padding:64px 0}
+.contact .eyebrow{justify-content:center;color:#E9B48A}.contact .eyebrow::before{background:#E9B48A}
+.contact h2{color:#fff;font-size:clamp(24px,2.6vw,34px);max-width:36ch;margin:0 auto}
+.contact h2 em{font-style:normal;color:#E9B48A}
+.contact .ctas{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:26px}
+.contact .small{font-size:15px;color:#DCE5DC;margin-top:16px}
+.contact .small a{color:#E9B48A}
+.btn-line{border-color:rgba(247,245,240,.5);color:var(--canvas)}
+
+footer{background:var(--ink);color:#D9D6CE;padding:64px 0 40px}
+.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px}
+footer .logo{color:var(--canvas)}
+footer h5{margin:0 0 12px;font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:#E9B48A}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:16px}
+footer a{text-decoration:none}footer a:hover{text-decoration:underline}
+.foot-base{margin-top:48px;padding-top:20px;border-top:1px solid rgba(255,255,255,.12);font-size:14px;color:#A9A69E;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+
+@media (max-width:1080px){
+  .nav ul{display:none}.menu-btn{display:block}
+  .hero-grid,.sec-head,.loop,.we{grid-template-columns:1fr;gap:28px}
+  .ben{grid-template-columns:1fr 1fr}
+  .pers{grid-template-columns:1fr 1fr}
+  .tk,.tiers{grid-template-columns:1fr 1fr}
+  .foot{grid-template-columns:1fr 1fr}
+}
+@media (max-width:720px){
+  body{font-size:17px}
+  .wrap{padding:0 16px}
+  section{padding:40px 0}
+  .nav{height:64px}.nav .btn{display:none}
+  .hero{padding:24px 0 48px}
+  .lede{font-size:18px}
+  .switch a{padding:10px 16px;font-size:15px}
+  .cmp{grid-template-columns:1fr;gap:10px}
+  .cmp div{padding:18px}.cmp p{font-size:17px}
+  .take{font-size:20px}
+  .loop svg{max-width:300px}
+  .lpanel{padding:20px}.lpanel h3{font-size:24px}.lpanel p.d{font-size:17px}
+  .wbox{padding:16px}
+  .paytime{display:none}
+  .wt{font-size:14px}.wt td,.wt th{padding:7px 6px}
+  .wt tr.total td{font-size:15px}
+  .ben{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin:0 -16px;padding:0 16px 8px;scrollbar-width:none}
+  .ben div{flex:0 0 80%;scroll-snap-align:center}
+  .pills{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:0 16px}
+  .pills button{flex:0 0 auto;padding:10px 16px}
+  .mode{grid-template-columns:1fr;gap:6px;padding:20px}
+  .van{grid-template-columns:1fr}
+  .pers{display:flex;overflow-x:auto;gap:10px;margin:0 -16px;padding:0 16px 6px;scrollbar-width:none}
+  .pers button{flex:0 0 66%}
+  .pains{grid-template-columns:1fr}
+  .tk{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;margin:0 -16px;padding:0 16px 8px;scrollbar-width:none}
+  .tk li{flex:0 0 70%;scroll-snap-align:center}
+  .tiers{grid-template-columns:1fr}
+  .docs{grid-template-columns:1fr}
+  .doc{padding:18px}
+  .foot{grid-template-columns:1fr;gap:28px}
+}
+
+/* Real VGreen logo (embedded) */
+.logo img{display:block;height:44px;width:auto}
+footer .logo{display:inline-flex;background:#F7F5F0;border-radius:12px;padding:8px 14px}
+footer .logo img{height:36px}
+@media (max-width:720px){header .logo img{height:36px}}
+
+/* Motion: water in the large-farm channel shows only while the scene plays */
+.water{opacity:0;transition:opacity .8s ease!important}
+.mo-play .water{opacity:.9}
+
+
+/* ===== Diagram standard (2 Dec 2026): coloured icon boxes as on the Story page gap diagram ===== */
+.vgv .vb{fill:#FFFBF5;stroke:#E2B78E;stroke-width:2;stroke-dasharray:6 5;transition:fill .45s ease,stroke .45s ease!important}
+.vgv .vi{fill:none;stroke:#D29B6A;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;transition:stroke .45s ease!important}
+.vgv .vi text{fill:#D29B6A;transition:fill .45s ease!important}
+.vgv .vl{fill:#8A5A33;font-weight:700;font-family:'Source Sans 3',sans-serif;transition:fill .45s ease!important}
+.vgv .vs.on .vb,.vgv .vs.lit .vb{fill:#C86D2D;stroke:#C86D2D;stroke-dasharray:none}
+.vgv .vs.on .vi,.vgv .vs.lit .vi{stroke:#FFFFFF}
+.vgv .vs.on .vi text,.vgv .vs.lit .vi text{fill:#FFFFFF}
+.vgv .vs.on .vl,.vgv .vs.lit .vl{fill:#9E4F18}
+.vgv .vs.on,.vgv .vs.lit{filter:drop-shadow(0 6px 12px rgba(200,109,45,.35))}
+.vgv .vs.kept .vb{fill:#FFF1E2;stroke:#C86D2D;stroke-dasharray:none}
+.vgv .vs.kept .vi{stroke:#C86D2D}
+@keyframes vgdrift{to{stroke-dashoffset:-36}}
+.vgv .drift{animation:vgdrift 4s linear infinite;animation-play-state:paused}
+.vgv.mo-play .drift{animation-play-state:running}
+@keyframes vgflow{to{stroke-dashoffset:-32}}
+.vgv .flow{animation:vgflow 2.4s linear infinite;animation-play-state:paused}
+.vgv.mo-play .flow{animation-play-state:running}
+@keyframes vgbreath{0%,100%{opacity:1}50%{opacity:.55}}
+.vgv .breath{animation:vgbreath 3s ease-in-out infinite;animation-play-state:paused}
+.vgv.mo-play .breath{animation-play-state:running}
+
+/* season funding loop: icon boxes on a ring, the chosen step filled orange */
+.loop .stn .b{fill:#FFFBF5;stroke:#E2B78E;stroke-width:2;stroke-dasharray:6 5;transition:fill .45s ease,stroke .45s ease!important}
+.loop .stn .si{fill:none;stroke:#D29B6A;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;transition:stroke .45s ease!important}
+.loop .stn .nb{fill:#1B4332;stroke:#F7F5F0;stroke-width:2}
+.loop .stn text{font-family:var(--sans);font-size:13px;font-weight:700;fill:#FFFFFF}
+.loop .stn:hover .b{stroke:#C86D2D}
+.loop .stn.on .b{fill:#C86D2D;stroke:#C86D2D;stroke-dasharray:none}
+.loop .stn.on .si{stroke:#FFFFFF}
+.loop .stn.on .nb{fill:#9E4F18}
+.loop .stn.on text{fill:#FFFFFF}
+.loop .stn.on{filter:drop-shadow(0 6px 12px rgba(200,109,45,.35))}
+.loop .stn:focus-visible .b{stroke:var(--ink);stroke-width:3;stroke-dasharray:none}
+.lpanel h3{display:block}.lpanel h3 svg{display:inline-block;vertical-align:-2px;margin:0 6px;width:24px;height:24px}
+/* payment drawing: the crop passes the hub's work and becomes the second payment */
+.paytime .pt{display:none}
+.paytime .pay0,.paytime .pay1{transition:filter .5s ease!important}
+.paytime .glow{filter:drop-shadow(0 6px 14px rgba(27,67,50,.45))}
+@media (max-width:720px){.paytime{display:block;margin:10px 0 6px}.paytime .pw{display:none}.paytime .pt{display:block;max-width:360px;margin:0 auto}}
+
+
+/* ===== Fixes after the independent review (3 Dec 2026) ===== */
+/* M6: worked example, no empty right column */
+.we{display:block}
+.we-in{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start;margin-top:4px}
+.we-l .paytime{margin-top:18px}
+.we-r .wt{margin-top:10px}
+.we-l p.f{margin-top:18px}
+.we-foot{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px;align-items:stretch}
+.we-foot .tl2{display:block}
+.we-foot .tl2 .c{height:100%;box-sizing:border-box}
+.we-foot .fail{margin-top:0}
+/* M12: what a hub provides, icons in filled boxes */
+.ben svg{width:58px;height:58px;padding:10px;box-sizing:border-box;border-radius:15px;background:#1B4332;color:#E9B48A;box-shadow:0 4px 10px rgba(27,67,50,.18)}
+.ben svg [stroke="#C86D2D"]{stroke:#F2A65A}
+.ben svg [fill="#C86D2D"]{fill:#F2A65A}
+.ben h3{margin-top:14px}
+/* M12: ownership situations, icon boxes on 1 line, titles aligned */
+.pers button{display:flex;flex-direction:column;justify-content:flex-start;align-items:flex-start}
+.pers svg{width:52px;height:52px;padding:9px;box-sizing:border-box;border-radius:14px;background:#1B4332;color:#E9B48A;flex:0 0 auto;transition:background .3s ease,color .3s ease!important}
+.pers button[aria-pressed=true] svg{background:#C86D2D;color:#FFFFFF;box-shadow:0 6px 12px rgba(200,109,45,.35)}
+.pers b{margin-top:12px}
+/* M12: process steps and tiers, icon boxes */
+.tk li{display:grid;grid-template-columns:auto 1fr;column-gap:12px;align-items:center;align-content:start}
+.tk li b,.tk li p{grid-column:1/-1}
+.tk .tki,.tiers .tri{width:46px;height:46px;border-radius:13px;background:#1B4332;display:grid;place-items:center;box-shadow:0 4px 10px rgba(27,67,50,.18)}
+.tk .tki svg,.tiers .tri svg{width:28px;height:28px;fill:none;stroke:#E9B48A;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.tk .n{font-size:26px}
+.tk b{margin-top:12px}
+.tiers div{display:grid;grid-template-columns:auto 1fr;column-gap:12px;align-items:center;align-content:start}
+.tiers div b,.tiers div p{grid-column:1/-1}
+.tiers b{margin-top:10px}
+@media (max-width:1080px){.we-in,.we-foot{grid-template-columns:1fr}.we-in{gap:8px}}
+/* Final fixes (3 Dec 2026), Minor 3: each card's width follows the length of its text, so the cards in a row end level without tall empty bottoms */
+@media (min-width:1081px){
+  .ben{grid-template-columns:repeat(12,1fr)}
+  .ben>div:nth-child(1){grid-column:span 4}.ben>div:nth-child(2){grid-column:span 3}.ben>div:nth-child(3){grid-column:span 5}
+  .ben>div:nth-child(4){grid-column:span 3}.ben>div:nth-child(5){grid-column:span 4}.ben>div:nth-child(6){grid-column:span 5}
+}
+/* Minor 13: the note under "Ways to join" runs the full width */
+.jnote{max-width:none}
+/* Minor 8: on a phone each report row stacks, label above value, so values do not wrap into narrow columns */
+@media (max-width:720px){.doc dl{grid-template-columns:1fr;gap:2px}.doc dd{text-align:left;margin-bottom:10px}.doc dd:last-child{margin-bottom:0}}
+/* Minor 5: season-loop step numbers at least 11 px on a phone */
+@media (max-width:720px){.loop .stn .nb{r:13.5px}.loop .stn text{font-size:15.5px;transform:translateY(1px)}}
+@media (max-width:720px){
+  .ben{display:grid;grid-template-columns:1fr;overflow:visible;margin:0;padding:0;gap:12px}
+  .ben div{display:grid;grid-template-columns:52px 1fr;column-gap:14px;align-items:center;scroll-snap-align:none}
+  .ben div p{grid-column:1/-1;margin-top:8px}
+  .ben svg{width:52px;height:52px}
+  .ben h3{margin:0;font-size:20px}
+  .pers svg{width:46px;height:46px}
+}
+
+/* Motion: the page rule above (prefers-reduced-motion: transition:none!important) would stop the engine on devices that ask for reduced motion. Owner ruling: motion plays anyway, so the engine transitions are restated here with !important. */
+[data-mo-scene] .mo-draw{transition:stroke-dashoffset var(--mo-d,1.3s) ease var(--mo-dl,0s)!important}
+[data-mo-scene] .mo-pop{transition:transform .55s cubic-bezier(.3,1.55,.5,1) var(--mo-dl,0s)!important}
+[data-mo-scene] .mo-fade{transition:opacity .6s ease var(--mo-dl,0s),transform .6s ease var(--mo-dl,0s)!important}
+[data-mo-seq]>*{transition:opacity .5s ease,transform .5s ease!important}
+#cmpT:empty{display:none}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4m0 0h11l-2 4 2 4H5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="M20 12H5m6-6-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+    <symbol id="i-ext" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </defs>
+</svg>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="/" aria-label="VGreen home"><img src="data:image/png;base64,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" alt="VGreen" width="123" height="44"></a>
+    <ul>
+      <li><a href="/overview/">How it works</a></li>
+      <li><a href="/hubs/">The hubs</a></li>
+      <li><a href="#" aria-current="page">Farmers</a></li>
+      <li><a href="/processors/">Buyers</a></li>
+      <li><a href="/institutions/">Institutions</a></li>
+      <li><a href="/story/">Story</a></li>
+    </ul>
+    <a class="btn btn-green" href="/#partner">Partner with us</a>
+    <button class="menu-btn" aria-label="Open menu"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+</header>
+
+<main>
+
+<!-- ========== HERO + PATH SWITCH ========== -->
+<section class="hero" aria-labelledby="h1">
+  <div class="wrap hero-grid">
+    <div>
+      <nav class="switch" aria-label="Choose a farm path">
+        <a href="#small" data-path="small" aria-current="page">Smallholder farms</a>
+        <a href="#large" data-path="large">Large farms</a>
+      </nav>
+      <div class="path-small">
+        <h1 id="h1">Crops grown for a buyer <em>agreed before sowing</em>.</h1>
+        <p class="lede">A crop lasts 1 season. The value chain behind your crop is built so that farmers can own and run it. The hubs are moving in this direction, under several forms of farmer ownership.</p>
+        <div class="ctas">
+          <a class="btn btn-terra" href="mailto:kisan@vgreen.com.pk?subject=Joining%20a%20hub">Talk to your nearest hub <svg><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-ghost" href="tel:+923005003041">+92 300 5003041</a>
+        </div>
+      </div>
+      <div class="path-large">
+        <h1 class="h1l">Professional <em>farm management</em> for large holdings.</h1>
+        <p class="lede">Find your situation below. Each of the 4 shows the problems owners face and what VGreen does about them.</p>
+        <div class="ctas">
+          <a class="btn btn-terra" href="mailto:kisan@vgreen.com.pk?subject=Large%20farm%20management%20enquiry">Discuss your farm <svg><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-ghost" href="tel:+923005003041">+92 300 5003041</a>
+        </div>
+      </div>
+    </div>
+    <div class="land">
+      <!-- Smallholder: many small uneven plots, all one crop, a footpath, homes and the hub -->
+      <svg class="sm vgv" data-mo-scene viewBox="0 0 640 440" role="img" aria-label="A bird's-eye view of many small, uneven plots, all growing turmeric, with a footpath, a few village homes and a hub at the edge.">
+        <defs>
+          <pattern id="tur" width="14" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(-8)"><rect width="14" height="10" fill="#B88A2E"/><path d="M0 5H14" stroke="#E9C46A" stroke-width="1.6"/><path d="M3 5l1-3M7 5l1-3M11 5l1-3" stroke="#6E8B3D" stroke-width="1.3"/></pattern>
+          <pattern id="tur2" width="14" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(12)"><rect width="14" height="10" fill="#A97F2A"/><path d="M0 5H14" stroke="#E9C46A" stroke-width="1.6"/><path d="M3 5l1-3M7 5l1-3M11 5l1-3" stroke="#5E7E35" stroke-width="1.3"/></pattern>
+        </defs>
+        <rect width="640" height="440" fill="#E9DCC3"/>
+        <g stroke="#E9DCC3" stroke-width="6" stroke-linejoin="round" data-mo-stagger="0.05">
+          <path class="mo-pop" d="M20 20h120l10 90-130 10z" fill="url(#tur)"/><path class="mo-pop" d="M150 20h90l-6 70-74 18z" fill="url(#tur2)"/>
+          <path class="mo-pop" d="M240 20h110l6 60-118 14z" fill="url(#tur)"/><path class="mo-pop" d="M360 20h100l-10 84-84-6z" fill="url(#tur2)"/>
+          <path class="mo-pop" d="M20 128l130-12 6 96-136 10z" fill="url(#tur2)"/><path class="mo-pop" d="M160 112l78-18 10 104-82 12z" fill="url(#tur)"/>
+          <path class="mo-pop" d="M252 98l112-12 4 98-112 12z" fill="url(#tur2)"/><path class="mo-pop" d="M372 106l84 6-6 88-74-4z" fill="url(#tur)"/>
+          <path class="mo-pop" d="M20 240l140-12 4 90-144 12z" fill="url(#tur)"/><path class="mo-pop" d="M172 222l90-12 6 104-92 6z" fill="url(#tur2)"/>
+          <path class="mo-pop" d="M276 212l110-8-4 104-104 8z" fill="url(#tur)"/><path class="mo-pop" d="M20 344l146-12 10 96H20z" fill="url(#tur2)"/>
+          <path class="mo-pop" d="M184 330l96-6 4 104H186z" fill="url(#tur)"/><path class="mo-pop" d="M294 318l92-6 2 116h-90z" fill="url(#tur2)"/>
+        </g>
+        <path d="M0 236C120 226 220 216 300 206S420 196 470 190" fill="none" stroke="#D8C6A3" stroke-width="10" stroke-linecap="round"/>
+        <path d="M470 0V440" stroke="#D8C6A3" stroke-width="14"/>
+        <!-- homes -->
+        <g transform="translate(526 66)"><g class="mo-pop" data-mo-delay="0.6"><rect x="-22" y="-22" width="44" height="44" rx="11" fill="#1B4332"/><g fill="none" stroke="#E9B48A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" transform="scale(.95)"><path d="M-15-1L0-13 15-1M-11-3v15h22v-15"/><path d="M-4 12v-7h8v7"/></g></g></g><g transform="translate(596 156)"><g class="mo-pop" data-mo-delay="0.7"><rect x="-22" y="-22" width="44" height="44" rx="11" fill="#1B4332"/><g fill="none" stroke="#E9B48A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" transform="scale(.95)"><path d="M-15-1L0-13 15-1M-11-3v15h22v-15"/><path d="M-4 12v-7h8v7"/></g></g></g><g transform="translate(428 394)"><g class="mo-pop" data-mo-delay="0.8"><rect x="-22" y="-22" width="44" height="44" rx="11" fill="#1B4332"/><g fill="none" stroke="#E9B48A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" transform="scale(.95)"><path d="M-15-1L0-13 15-1M-11-3v15h22v-15"/><path d="M-4 12v-7h8v7"/></g></g></g>
+        <path id="moFootA" class="flow" d="M30 238C120 226 220 216 300 206S420 196 470 190C470 240 472 282 512 296" fill="none" stroke="#C86D2D" stroke-width="3.5" stroke-dasharray="2 10" stroke-linecap="round"/><path id="moFootB" class="flow" d="M330 284C380 280 440 292 512 300" fill="none" stroke="#C86D2D" stroke-width="3.5" stroke-dasharray="2 10" stroke-linecap="round"/><path id="moFootC" class="flow" d="M200 330C300 322 420 330 512 306" fill="none" stroke="#C86D2D" stroke-width="3.5" stroke-dasharray="2 10" stroke-linecap="round"/>
+        <!-- motion: crop from many plots walks the paths to the hub (hidden until the motion engine moves it) -->
+        <g aria-hidden="true" fill="#E08A2E" stroke="#FFF4E0" stroke-width="1.6"><circle r="6.5" opacity="0" data-mo-travel="#moFootA" data-mo-dur="7" data-mo-offset="0"/><circle r="6.5" opacity="0" data-mo-travel="#moFootA" data-mo-dur="7" data-mo-offset="0.5"/><circle r="6.5" opacity="0" data-mo-travel="#moFootB" data-mo-dur="4.5" data-mo-offset="0.2"/><circle r="6.5" opacity="0" data-mo-travel="#moFootB" data-mo-dur="4.5" data-mo-offset="0.7"/><circle r="6.5" opacity="0" data-mo-travel="#moFootC" data-mo-dur="5.5" data-mo-offset="0.4"/><circle r="6.5" opacity="0" data-mo-travel="#moFootC" data-mo-dur="5.5" data-mo-offset="0.9"/></g>
+        <!-- hub at the edge: the orange zone where the crop arrives, dried and graded -->
+        <defs><linearGradient id="smHub" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF4E6"/><stop offset=".5" stop-color="#FBE3CC"/><stop offset="1" stop-color="#FFF4E6"/></linearGradient></defs>
+        <rect class="drift" x="488" y="222" width="140" height="204" rx="18" fill="url(#smHub)" stroke="#C86D2D" stroke-width="2.2" stroke-dasharray="10 8"/>
+<g transform="translate(558 296)"><g class="vs mo-pop on"><rect class="vb" x="-42.0" y="-42.0" width="84" height="84" rx="18"/><g class="vi" transform="scale(1.5)"><path d="M-15 12V-2L0-12L15-2V12ZM-6 12V2H6V12"/></g></g></g>
+<g transform="translate(528 386)"><g class="vs mo-pop " data-i="0"><rect class="vb" x="-23.0" y="-23.0" width="46" height="46" rx="10"/><g class="vi" transform="scale(0.8)"><path d="M-14-6v20M14-6v20M-14 0h28M-14 8h28"/><path d="M-9-14q2.5-4 5 0t5 0t5 0"/></g></g></g><g transform="translate(588 386)"><g class="vs mo-pop " data-i="1"><rect class="vb" x="-23.0" y="-23.0" width="46" height="46" rx="10"/><g class="vi" transform="scale(0.8)"><circle cx="-9" cy="-9" r="5"/><circle cx="3" cy="-10" r="4"/><circle cx="12" cy="-10" r="2.6"/><path d="M-16 0h32l-5 13h-22z"/></g></g></g>
+        <g fill="#1B4332"><circle cx="210" cy="164" r="5"/><path d="M204 184q0-13 6-14q6 1 6 14z"/><circle cx="330" cy="262" r="5"/><path d="M324 282q0-13 6-14q6 1 6 14z"/><circle cx="96" cy="300" r="5"/><path d="M90 320q0-13 6-14q6 1 6 14z"/></g>
+      </svg>
+      <!-- Large farm: a few big blocks, each a different crop, a farmhouse, a tube-well and a metalled road -->
+      <svg class="lg vgv" data-mo-scene viewBox="0 0 640 440" role="img" aria-label="A bird's-eye view of a large farm: a few big square blocks, each in a different crop, with a farmhouse, a tube-well and a metalled road.">
+        <defs>
+          <pattern id="mz" width="16" height="12" patternUnits="userSpaceOnUse"><rect width="16" height="12" fill="#5E8C5A"/><path d="M2 6q3-4 6 0t6 0" fill="none" stroke="#A8CF8E" stroke-width="1.6"/></pattern>
+          <pattern id="ch" width="16" height="16" patternUnits="userSpaceOnUse"><rect width="16" height="16" fill="#6E7F4A"/><circle cx="4" cy="4" r="2" fill="#D9482B"/><circle cx="12" cy="11" r="2" fill="#E0662F"/></pattern>
+          <pattern id="cn" width="12" height="18" patternUnits="userSpaceOnUse"><rect width="12" height="18" fill="#3F7650"/><path d="M3 18V4M9 18V2" stroke="#9FD39A" stroke-width="1.6"/></pattern>
+          <pattern id="tr" width="14" height="10" patternUnits="userSpaceOnUse"><rect width="14" height="10" fill="#B88A2E"/><path d="M0 5H14" stroke="#E9C46A" stroke-width="1.6"/></pattern>
+        </defs>
+        <rect width="640" height="440" fill="#E9DCC3"/>
+        <g data-mo-stagger="0.12"><rect class="mo-pop" x="20" y="20" width="250" height="180" rx="10" fill="url(#mz)"/>
+        <rect class="mo-pop" x="290" y="20" width="200" height="180" rx="10" fill="url(#ch)"/>
+        <rect class="mo-pop" x="20" y="230" width="250" height="190" rx="10" fill="url(#cn)"/>
+        <rect class="mo-pop" x="290" y="230" width="200" height="190" rx="10" fill="url(#tr)"/></g>
+        <path d="M0 215H640" stroke="#8C8577" stroke-width="16"/><path d="M0 215H640" stroke="#F7F5F0" stroke-width="2" stroke-dasharray="14 12"/>
+        <path d="M280 0V440" stroke="#D8C6A3" stroke-width="10"/>
+        <!-- water channels from the tube-well to the blocks -->
+        <path d="M528 318V226H284V420M284 226V24" fill="none" stroke="#3E8FB0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path class="water mo-flow" aria-hidden="true" d="M528 318V226H284V420" fill="none" stroke="#CFEAF5" stroke-width="2" stroke-dasharray="6 22" stroke-linecap="round"/>
+        <path class="water mo-flow" aria-hidden="true" d="M284 226V24" fill="none" stroke="#CFEAF5" stroke-width="2" stroke-dasharray="6 22" stroke-linecap="round"/>
+        <!-- farmhouse and tube-well as icon blocks -->
+        <g transform="translate(568 104)"><g class="mo-pop" data-mo-delay="0.6"><rect x="-46.0" y="-46.0" width="92" height="92" rx="20" fill="#1B4332"/><g fill="none" stroke="#E9B48A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" transform="scale(1.9)"><path d="M-15-1L0-13 15-1M-11-3v15h22v-15"/><path d="M-4 12v-7h8v7"/></g></g></g>
+        <g transform="translate(568 330)"><g class="mo-pop" data-mo-delay="0.7"><rect x="-40.0" y="-40.0" width="80" height="80" rx="18" fill="#1B4332"/><g fill="none" stroke="#E9B48A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" transform="scale(1.5)"><path d="M-10 14V-2h20v16M0-2v-11"/><circle cx="0" cy="-13" r="3"/><path d="M10 8h8"/></g></g></g>
+        <!-- a tractor works along the metalled road -->
+        <path id="moRoad" d="M-30 215H670" fill="none" stroke="none"/>
+        <g aria-hidden="true" opacity="0" data-mo-travel="#moRoad" data-mo-dur="16"><rect x="-20" y="-11" width="40" height="22" rx="6" fill="#C86D2D"/><g fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" transform="scale(.62)"><circle cx="-7" cy="7" r="7"/><circle cx="10" cy="10" r="4"/><path d="M-12 0V-10h9l3 8h10v8"/></g></g>
+        
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SMALLHOLDER PATH ===================== -->
+<div class="path-small" id="small">
+
+<section class="sand" aria-labelledby="h-pat">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="eyebrow">The pattern</div><h2 id="h-pat">The mandi route and the hub route compared.</h2></div>
+      <p>The crop, the season and the farmer are identical in both cases. The difference is what is arranged before sowing.</p>
+    </div>
+    <div class="pills" role="group" aria-label="Compare by" id="lensBtns"></div>
+    <div class="cmp" aria-live="polite"><div class="m"><h4>The mandi farmer</h4><p id="cmpM"></p></div><div class="v"><h4>The hub farmer</h4><p id="cmpV"></p></div></div>
+    <p class="take" id="cmpT"></p>
+  </div>
+</section>
+
+<section aria-labelledby="h-loop">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="eyebrow">How the season is funded</div><h2 id="h-loop">The season funding loop, step by step.</h2></div>
+      <p>The 7 steps below repeat each season. They show how the season's costs are paid before the harvest is sold.</p>
+    </div>
+    <div class="loop">
+      <svg viewBox="0 0 400 400" id="loopSvg" class="vgv" data-mo-scene role="group" aria-label="Season funding loop: select a step">
+        <defs><linearGradient id="lpG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#52B788"/><stop offset="1" stop-color="#2D6A4F"/></linearGradient></defs>
+        <circle cx="200" cy="200" r="150" fill="none" stroke="#E9C9A6" stroke-width="9" stroke-dasharray="26 14" stroke-linecap="round"/>
+        <circle class="mo-pop" cx="200" cy="200" r="78" fill="url(#lpG)"/>
+        <g transform="translate(200 166) scale(1.1)"><g class="mo-pop" data-mo-delay="0.2" fill="none" stroke="#D8F3DC" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M0 12V-6m0 6c-8 0-12-6-12-12 8 0 12 5 12 12zm0-4c8 0 12-6 12-12-8 0-12 5-12 12z"/></g></g>
+        <path id="loopRing" d="M200 50A150 150 0 1 1 200 350A150 150 0 1 1 200 50" fill="none" stroke="none"/>
+        <path id="loopArc" fill="none" stroke="#C86D2D" stroke-width="7" stroke-linecap="round"/>
+        <g aria-hidden="true" fill="#E9B44C" stroke="#9E4F18" stroke-width="1.4"><circle r="7" opacity="0" data-mo-travel="#loopRing" data-mo-dur="16"/><circle r="7" opacity="0" data-mo-travel="#loopRing" data-mo-dur="16" data-mo-offset="0.5"/></g>
+        <g id="stns"></g>
+        <text x="200" y="208" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="15" letter-spacing="2" fill="#FFFFFF">SEASON</text>
+        <text x="200" y="228" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="15" letter-spacing="2" fill="#FFFFFF">LOOP</text>
+      </svg>
+      <div class="lpanel" aria-live="polite">
+        <div class="k" id="lK"></div>
+        <h3 id="lH"></h3>
+        <p class="d" id="lD"></p>
+        <div class="lnav"><button id="lPrev" aria-label="Previous step"><svg><use href="#i-left"/></svg></button><button id="lNext" aria-label="Next step"><svg><use href="#i-arrow"/></svg></button><span id="lCount"></span></div>
+        <p class="lfoot">Inputs and services are delivered as goods, not cash, through the season. If your crop is grown under contract to a processor, the buyer pays for them. For other crops, the hub pays. The cost is deducted from your first payment at the hub gate, with no interest. Where the buyer funds the season, the inputs are a loan in goods, repaid from the crop.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sand" aria-labelledby="h-we">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="eyebrow">A worked example</div><h2 id="h-we">What a turmeric farmer's family earns from the hub.</h2></div>
+      <p>Farming income, paid in 2 parts, is shown with figures.</p>
+    </div>
+    <div class="we">
+      <div class="wbox">
+        <div class="top"><b>Farming income, paid in 2 parts</b><span class="tag">Example, not a real farmer</span></div>
+        <div class="we-in"><div class="we-l"><p class="i">The example is for 5 acres of turmeric. The hub buys the fresh turmeric at the hub gate and pays in 2 parts. The first payment is made on arrival, at the hub gate, when the crop is weighed. It is the price of Rs 1,900 per maund (1 maund = 40 kg), less the input costs and the advisory fee. The hub then boils, dries, polishes and grades the crop. The second payment comes about 90 days later, after the processed crop is sold. It is the farmer's share of the value added. In this example it is Rs 1,300 per maund. The amount varies with the profit from the processed crop.</p>
+        <div class="paytime" aria-hidden="true">
+          <svg class="pw vgv" viewBox="0 0 600 178" data-mo-scene>
+<path d="M150 86H462" fill="none" stroke="#E9C9A6" stroke-width="8" stroke-dasharray="26 14" stroke-linecap="round"/>
+<text x="78" y="22" text-anchor="middle" font-family="Source Sans 3" font-size="15" font-weight="700" fill="#9E4F18">On arrival</text>
+<text x="527" y="22" text-anchor="middle" font-family="Source Sans 3" font-size="15" font-weight="700" fill="#1B4332">About 90 days later</text>
+<g class="pay0"><rect x="10" y="36" width="136" height="100" rx="20" fill="#C86D2D"/><g fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" transform="translate(78 86) scale(1.7)"><path d="M0-14v28M-14 14h28M-14-8h28M-14-8l-5 10h10zM14-8l-5 10h10z"/></g></g>
+<g class="pay1"><rect x="460" y="36" width="134" height="100" rx="20" fill="#1B4332"/><g fill="none" stroke="#E9B48A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" transform="translate(527 86) scale(1.7)"><circle r="13"/><text x="0" y="5" text-anchor="middle" font-size="13" font-weight="700" fill="#E9B48A" stroke="none" font-family="Source Sans 3">Rs</text></g></g>
+<g transform="translate(192 86)"><g class="vs mo-pop " data-i="0"><rect class="vb" x="-22.0" y="-22.0" width="44" height="44" rx="9"/><g class="vi" transform="scale(0.75)"><path d="M-13-2h26v8a8 8 0 0 1-8 8h-10a8 8 0 0 1-8-8z"/><path d="M-6-7q3-3 0-7M0-7q3-3 0-7M6-7q3-3 0-7"/></g></g></g>
+<g transform="translate(249 86)"><g class="vs mo-pop " data-i="1"><rect class="vb" x="-22.0" y="-22.0" width="44" height="44" rx="9"/><g class="vi" transform="scale(0.75)"><path d="M-14-6v20M14-6v20M-14 0h28M-14 8h28"/><path d="M-9-14q2.5-4 5 0t5 0t5 0"/></g></g></g>
+<g transform="translate(306 86)"><g class="vs mo-pop " data-i="2"><rect class="vb" x="-22.0" y="-22.0" width="44" height="44" rx="9"/><g class="vi" transform="scale(0.75)"><path d="M0-14l3.5 10.5L14 0 3.5 3.5 0 14l-3.5-10.5L-14 0l10.5-3.5z"/></g></g></g>
+<g transform="translate(363 86)"><g class="vs mo-pop " data-i="3"><rect class="vb" x="-22.0" y="-22.0" width="44" height="44" rx="9"/><g class="vi" transform="scale(0.75)"><circle cx="-9" cy="-9" r="5"/><circle cx="3" cy="-10" r="4"/><circle cx="12" cy="-10" r="2.6"/><path d="M-16 0h32l-5 13h-22z"/></g></g></g>
+<g transform="translate(420 86)"><g class="vs mo-pop " data-i="4"><rect class="vb" x="-22.0" y="-22.0" width="44" height="44" rx="9"/><g class="vi" transform="scale(0.75)"><path d="M-14-2L-2-14H12V0L0 12Z"/><circle cx="5" cy="-7" r="2.4"/></g></g></g>
+<g class="payPk"></g>
+<text x="78" y="166" text-anchor="middle" font-family="Newsreader" font-size="18" fill="#1E2420">Rs 1,900 per maund</text>
+<text x="527" y="166" text-anchor="middle" font-family="Newsreader" font-size="18" fill="#1E2420">Rs 1,300 per maund</text>
+<text x="306" y="138" text-anchor="middle" font-family="Source Sans 3" font-size="13.5" fill="#6B4A2E">boiled, dried, polished, graded, sold</text>
+</svg>
+<svg class="pt vgv" viewBox="0 0 340 396" data-mo-scene>
+<path d="M170 112V292" fill="none" stroke="#E9C9A6" stroke-width="8" stroke-dasharray="22 12" stroke-linecap="round"/>
+<g class="payPk"></g>
+<text x="170" y="20" text-anchor="middle" font-family="Source Sans 3" font-size="15" font-weight="700" fill="#9E4F18">On arrival</text>
+<g class="pay0"><rect x="40" y="30" width="260" height="80" rx="18" fill="#C86D2D"/><g fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" transform="translate(86 70) scale(1.3)"><path d="M0-14v28M-14 14h28M-14-8h28M-14-8l-5 10h10zM14-8l-5 10h10z"/></g></g>
+<text x="204" y="77" text-anchor="middle" font-family="Newsreader" font-size="19" fill="#FFFFFF">Rs 1,900 per maund</text>
+<g transform="translate(50 190)"><g class="vs mo-pop " data-i="0"><rect class="vb" x="-22.0" y="-22.0" width="44" height="44" rx="9"/><g class="vi" transform="scale(0.75)"><path d="M-13-2h26v8a8 8 0 0 1-8 8h-10a8 8 0 0 1-8-8z"/><path d="M-6-7q3-3 0-7M0-7q3-3 0-7M6-7q3-3 0-7"/></g></g></g>
+<g transform="translate(110 190)"><g class="vs mo-pop " data-i="1"><rect class="vb" x="-22.0" y="-22.0" width="44" height="44" rx="9"/><g class="vi" transform="scale(0.75)"><path d="M-14-6v20M14-6v20M-14 0h28M-14 8h28"/><path d="M-9-14q2.5-4 5 0t5 0t5 0"/></g></g></g>
+<g transform="translate(170 190)"><g class="vs mo-pop " data-i="2"><rect class="vb" x="-22.0" y="-22.0" width="44" height="44" rx="9"/><g class="vi" transform="scale(0.75)"><path d="M0-14l3.5 10.5L14 0 3.5 3.5 0 14l-3.5-10.5L-14 0l10.5-3.5z"/></g></g></g>
+<g transform="translate(230 190)"><g class="vs mo-pop " data-i="3"><rect class="vb" x="-22.0" y="-22.0" width="44" height="44" rx="9"/><g class="vi" transform="scale(0.75)"><circle cx="-9" cy="-9" r="5"/><circle cx="3" cy="-10" r="4"/><circle cx="12" cy="-10" r="2.6"/><path d="M-16 0h32l-5 13h-22z"/></g></g></g>
+<g transform="translate(290 190)"><g class="vs mo-pop " data-i="4"><rect class="vb" x="-22.0" y="-22.0" width="44" height="44" rx="9"/><g class="vi" transform="scale(0.75)"><path d="M-14-2L-2-14H12V0L0 12Z"/><circle cx="5" cy="-7" r="2.4"/></g></g></g>
+<rect x="52" y="225" width="236" height="22" rx="11" style="fill:var(--canvas)"/><text x="170" y="240" text-anchor="middle" font-family="Source Sans 3" font-size="13.5" fill="#6B4A2E">boiled, dried, polished, graded, sold</text>
+<rect x="88" y="274" width="164" height="23" rx="11.5" style="fill:var(--canvas)"/><text x="170" y="290" text-anchor="middle" font-family="Source Sans 3" font-size="15" font-weight="700" fill="#1B4332">About 90 days later</text>
+<g class="pay1"><rect x="40" y="302" width="260" height="80" rx="18" fill="#1B4332"/><g fill="none" stroke="#E9B48A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" transform="translate(86 342) scale(1.3)"><circle r="13"/><text x="0" y="5" text-anchor="middle" font-size="13" font-weight="700" fill="#E9B48A" stroke="none" font-family="Source Sans 3">Rs</text></g></g>
+<text x="204" y="349" text-anchor="middle" font-family="Newsreader" font-size="19" fill="#FFFFFF">Rs 1,300 per maund</text>
+</svg>
+        </div>
+        <p class="f">1 maund = 40 kg, so 7,500 kg is 187.5 maunds. For turmeric, the hub carries the input costs. The farmer pays nothing in cash. Input costs of Rs 167,000 per acre and the advisory fee are deducted from the first payment. The buyer pays VGreen a separate service fee per kg. This fee is not taken from the farmer.</p>
+        </div><div class="we-r">
+        <table class="wt">
+          <thead><tr><th>Item</th><th class="n">Per acre</th><th class="n">5 acres</th></tr></thead>
+          <tbody>
+            <tr><td>Fresh turmeric sold to the hub</td><td class="n">7,500 kg</td><td class="n">37,500 kg</td></tr>
+            <tr><td>Value of the fresh crop at Rs 1,900 per maund</td><td class="n">Rs 356,250</td><td class="n">Rs 1,781,250</td></tr>
+            <tr><td>Seed, paid by the hub, taken back at sale</td><td class="n minus">less Rs 80,000</td><td class="n minus">less Rs 400,000</td></tr>
+            <tr><td>Nutrition, paid by the hub, taken back at sale</td><td class="n minus">less Rs 75,000</td><td class="n minus">less Rs 375,000</td></tr>
+            <tr><td>Crop protection, paid by the hub, taken back at sale</td><td class="n minus">less Rs 12,000</td><td class="n minus">less Rs 60,000</td></tr>
+            <tr><td>Advisory fee, deducted at the hub, Rs 1 per kg</td><td class="n minus">less Rs 7,500</td><td class="n minus">less Rs 37,500</td></tr>
+            <tr class="sub"><td>First payment, on arrival at the hub gate</td><td class="n">Rs 181,750</td><td class="n">Rs 908,750</td></tr>
+            <tr class="gap"><td colspan="3"></td></tr>
+            <tr class="pay2"><td>Second payment, about 90 days later, Rs 1,300 per maund in this example</td><td class="n">Rs 243,750</td><td class="n">Rs 1,218,750</td></tr>
+            <tr class="gap"><td colspan="3"></td></tr>
+            <tr class="total"><td>Total paid to the farmer</td><td class="n">Rs 425,500</td><td class="n">Rs 2,127,500</td></tr>
+          </tbody>
+        </table>
+        </div></div>
+      </div>
+      <div class="we-foot">
+      <div class="tl2">
+        <div class="c"><h4>Where the second payment comes from</h4><p>The hub keeps a crop-wise profit and loss account. It keeps part of the profit as a buffer. The buffer pays for unexpected cash needs and small loans to hub members. Any unused buffer is the farmers' equity, in proportion to each farmer's ownership stake in the hub. All the rest of the profit is shared among the farmers, in proportion to the volume each sold to the hub.</p></div>
+      </div>
+      <div class="fail"><h4>If the crop fails</h4><p>If your crop is damaged, first-loss cover applies only where a value-chain finance partner has agreed to give it, as in 2025. First-loss cover is a partner's promise to carry the first part of any loss before the lender or anyone else loses money. In 2025, about 300 farmers hit by floods received support with 3 parts: a freeze on loans for damaged crop, first-loss cover, and a waiver of input costs on destroyed crop. In return, both sides made a 3-year commitment: farmers to supply and processors to buy.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="h-ben">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="eyebrow">What a hub provides</div><h2 id="h-ben">What a hub provides to its farmers.</h2></div>
+      <p>The hub is a shared enterprise. Farmers receive more than a sale at a price agreed before sowing.</p>
+    </div>
+    <div class="ben">
+      <div><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 12H42M6 22H42M10 12V40M38 12V40"/><path d="M14 30h20" stroke="#C86D2D" stroke-width="4"/></svg><h3>Graded and dried at the hub</h3><p>Grading and drying that previously took place at the buyer's gate, after the sale, now take place at the hub. Testing is done at an outside laboratory on sampled lots. VGreen plans routine testing at the hub as the next stage.</p></div>
+      <div><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="10" y="6" width="26" height="34" rx="3"/><path d="M16 15h14M16 22h14M16 29h8"/><path d="M30 36c3-6 6-8 10-10" stroke="#C86D2D"/><path d="M28 42l4-4 3 3" stroke="#C86D2D"/></svg><h3>A contract before you sow</h3><p>Buyer, price and quality target are agreed before sowing. The price can rise with costs, as the contract states.</p></div>
+      <div><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 42V20"/><path d="M24 24C14 24 12 14 12 10C20 10 24 16 24 24Z"/><path d="M24 30C34 30 36 20 36 16C28 16 24 22 24 30Z"/><path d="M8 42H40" stroke="#C86D2D"/></svg><h3>Season inputs delivered as goods, not cash</h3><p>The hub pays for your seed, nutrition and protection and takes the cost back from the crop price at sale. Where the buyer funds the crop, the buyer supplies the inputs to you. The season funding loop above shows each step.</p></div>
+      <div><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 20h32v20H8z"/><path d="M14 20v-6a10 10 0 0 1 20 0v6"/><path d="M8 32h32" stroke="#C86D2D"/></svg><h3>A buffer held at the hub</h3><p>The hub is building a small buffer from its own profit, over time. Its size is not fixed. The buffer pays for unexpected cash needs and small loans to hub members.</p></div>
+      <div><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 6v36M10 42h28M8 14h32"/><path d="M14 14L8 28h12zM34 14l-6 14h12z"/><circle cx="24" cy="10" r="3" fill="#C86D2D" stroke="none"/></svg><h3>Fees and margins shown in the contract</h3><p>The advisory fee is deducted at the hub gate when the crop arrives. For turmeric it is Rs 1 per kg. The buyer pays VGreen a separate service fee per kg. The amount differs by crop. Any rise in price with costs is passed through as the contract states.</p></div>
+      <div><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 22L24 8l18 14"/><path d="M10 20v20h28V20"/><circle cx="18" cy="30" r="3"/><circle cx="30" cy="30" r="3"/><path d="M20 40v-3a4 4 0 0 1 8 0v3" stroke="#C86D2D"/></svg><h3>A stake in the hub</h3><p>4 ownership structures run across the 4 hubs as of 2026: VGreen-built and now majority-owned by farmers, VGreen-built on land the farmers contributed as equity, farmer-pooled with VGreen operating by invitation, and 1 farmer's own enterprise. The aim is that farmers own and run the hub. The hubs are moving in this direction. At hubs open to farmer ownership, you can hold an ownership stake and share in the hub's earnings.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sand" aria-labelledby="h-join">
+  <div class="wrap">
+    <div class="eyebrow">Ways to join</div>
+    <h2 id="h-join" style="margin-bottom:28px">4 ways to join a hub.</h2>
+    <div class="pills" role="group" aria-label="Choose a way to join" id="modeBtns"></div>
+    <div class="mode" id="modeBox" aria-live="polite"></div>
+    <p class="jnote">A hub starts with 1 group of 8 to 10 farmers. It grows to serve several clusters of villages, each with several groups. The ways to join depend on how your local hub is organised. You always join through your own group.</p>
+  </div>
+</section>
+
+<section aria-labelledby="h-van">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="eyebrow">Season nutrition planning</div><h2 id="h-van">Nutrition plans for every crop.</h2></div>
+      <p>Vital Agri Nutrients (VAN) publishes a nutrition plan for every crop. Each lists the exact products, doses and timing, stage by stage.</p>
+    </div>
+    <div class="van">
+      <a class="btn btn-green" href="https://www.van.com.pk/crops/index.html" target="_blank" rel="noopener">VAN Crop Plans: nutrition for every crop <svg class="ext"><use href="#i-ext"/></svg></a>
+      <span class="note">Opens van.com.pk · crop-wise nutrition plans</span>
+      <p class="disc">The products named in these plans are made by VAN. Vital Agri Nutrients has provided capital to VGreen since incorporation in 2019. VGreen earns a margin on the inputs it supplies.</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" aria-labelledby="h-ct">
+  <div class="wrap">
+    <div class="eyebrow">Join a hub</div>
+    <h2 id="h-ct">To join, tell us your village, your crop and your <em>farmer group</em>.</h2>
+    <div class="ctas">
+      <a class="btn btn-terra" href="mailto:kisan@vgreen.com.pk?subject=Joining%20a%20hub">Talk to your nearest hub <svg><use href="#i-arrow"/></svg></a>
+      <a class="btn btn-line" href="tel:+923005003041">+92 300 5003041</a>
+    </div>
+    <p class="small">For farmers, groups and farmer organisations (FPOs): <a href="mailto:kisan@vgreen.com.pk">kisan@vgreen.com.pk</a></p>
+  </div>
+</section>
+</div>
+
+<!-- ===================== LARGE FARM PATH ===================== -->
+<div class="path-large" id="large">
+
+<section class="sand" aria-labelledby="h-pers">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="eyebrow">Ownership situations</div><h2 id="h-pers">4 ownership situations VGreen works in.</h2></div>
+      <p>A large farm can sell through the same hubs and processors as groups of smallholders. It is large enough to supply them on its own.</p>
+    </div>
+    <div class="pers" role="group" aria-label="Choose a situation" id="persBtns"></div>
+    <div class="pdet" id="persBox" aria-live="polite"></div>
+  </div>
+</section>
+
+<section aria-labelledby="h-tk">
+  <div class="wrap">
+    <div class="eyebrow">The process</div>
+    <h2 id="h-tk" style="margin-bottom:28px">How working with VGreen begins.</h2>
+    <ol class="tk">
+      <li><span class="tki" aria-hidden="true"><svg viewBox="-20 -20 40 40"><path d="M0 14s-11-9-11-17a11 11 0 0 1 22 0c0 8-11 17-11 17z"/><circle cx="0" cy="-3" r="4"/></svg></span><span class="n">01</span><b>Walk the farm together</b><p>You and VGreen visit the site together to cover the land, its history and your objectives.</p></li>
+      <li><span class="tki" aria-hidden="true"><svg viewBox="-20 -20 40 40"><path d="M-5-14h10M-3-14v9l-9 15a3 3 0 0 0 3 4h18a3 3 0 0 0 3-4l-9-15v-9"/><path d="M-7 6h14"/></svg></span><span class="n">02</span><b>Soil testing and field mapping</b><p>Every field is tested and mapped on CropSight.</p></li>
+      <li><span class="tki" aria-hidden="true"><svg viewBox="-20 -20 40 40"><rect x="-11" y="-14" width="22" height="28" rx="3"/><path d="M-5 8V3M0 8V-2M5 8V1"/></svg></span><span class="n">03</span><b>Baseline report</b><p>The baseline report measures what the land can produce, before any commitment is made.</p></li>
+      <li><span class="tki" aria-hidden="true"><svg viewBox="-20 -20 40 40"><rect x="-13" y="-10" width="26" height="24" rx="3"/><path d="M-13-3h26M-6-14v7M6-14v7M-6 4h4M3 4h4"/></svg></span><span class="n">04</span><b>Season plan, with budget</b><p>Crop, inputs, calendar and cost are agreed before sowing.</p></li>
+      <li><span class="tki" aria-hidden="true"><svg viewBox="-20 -20 40 40"><path d="M0-13l14 7-14 7-14-7z"/><path d="M-14 2l14 7 14-7M-14 9l14 7 14-7"/></svg></span><span class="n">05</span><b>You choose the tier</b><p>You choose how much of the farm's work VGreen takes on. The 4 tiers are set out below.</p></li>
+      <li><span class="tki" aria-hidden="true"><svg viewBox="-20 -20 40 40"><path d="M0 13V-5m0 6c-8 0-12-6-12-12 8 0 12 5 12 12zm0-4c8 0 12-6 12-12-8 0-12 5-12 12z"/></svg></span><span class="n">06</span><b>The season runs</b><p>Every activity and every application is tracked as it happens.</p></li>
+      <li><span class="tki" aria-hidden="true"><svg viewBox="-20 -20 40 40"><path d="M-13 13h26M-8 13V3M0 13V-5M8 13V-11"/></svg></span><span class="n">07</span><b>Monthly reviews</b><p>Progress against the plan is reported in numbers.</p></li>
+      <li><span class="tki" aria-hidden="true"><svg viewBox="-20 -20 40 40"><path d="M-12-2a12 12 0 0 1 21-7M12 2a12 12 0 0 1-21 7"/><path d="M10-15v6h-6M-10 15v-6h6"/></svg></span><span class="n">08</span><b>Crop-cycle review and scale-up</b><p>The season is closed and reviewed, and the next cycle is scaled on the findings.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sand" aria-labelledby="h-tier">
+  <div class="wrap">
+    <div class="eyebrow">Levels of engagement</div>
+    <h2 id="h-tier" style="margin-bottom:28px">4 engagement tiers.</h2>
+    <div class="tiers">
+      <div><span class="tri" aria-hidden="true"><svg viewBox="-20 -20 40 40"><rect x="-8" y="-14" width="16" height="28" rx="3"/><path d="M-3 9h6M-3-8l3 4 4-6"/></svg></span><small>00</small><b>CropSight</b><p>This tier gives digital oversight only. Tasks, activities and crop health are monitored on CropSight under a subscription. Management of the farm stays with you.</p></div>
+      <div><span class="tri" aria-hidden="true"><svg viewBox="-20 -20 40 40"><path d="M-15 0q15-15 30 0q-15 15-30 0z"/><circle r="4.5"/></svg></span><small>01</small><b>Supervise</b><p>This tier is for holdings with an existing team that needs expert oversight. VGreen agronomists and CropSight monitor every critical stage and report to you.</p></div>
+      <div><span class="tri" aria-hidden="true"><svg viewBox="-20 -20 40 40"><rect x="-11" y="-12" width="22" height="26" rx="3"/><path d="M-5-15h10v6h-10z"/><path d="M-6 1h12M-6 7h8"/></svg></span><small>02</small><b>Manage</b><p>This tier is for landholders without an operating team. VGreen provides the plan, inputs, personnel and supervision, on your account.</p></div>
+      <div><span class="tri" aria-hidden="true"><svg viewBox="-20 -20 40 40"><circle cx="-6" cy="0" r="6.5"/><path d="M0 0h14M10 0v5M14 0v4"/></svg></span><small>03</small><b>Turnkey</b><p>You hand over the operations in full. VGreen runs the farm against a budgeted P&amp;L and sends you the P&amp;L for review.</p></div>
+    </div>
+    <p class="tnote">Clients with an existing crop plan may submit it. VGreen implements it as written and records every step. · As an option, VGreen can contract a buyer for your crop before sowing.</p>
+  </div>
+</section>
+
+<section aria-labelledby="h-docs">
+  <div class="wrap">
+    <div class="eyebrow">Reporting and documentation</div>
+    <h2 id="h-docs" style="margin-bottom:28px">The reporting you receive, in its actual format.</h2>
+    <div class="docs">
+      <div class="doc">
+        <div class="dh"><b>CROP REPORT: FENUGREEK SEASON</b><span>SPECIMEN · FARM NAME MASKED</span></div>
+        <dl>
+          <dt>Sowing record</dt><dd>dates · acres · seed rate · resowing documented</dd>
+          <dt>Input applications, stage by stage</dt><dd>every product · every dose · on the record</dd>
+          <dt>Challenges, as reported</dt><dd>weed pressure · slow growth · what was done</dd>
+          <dt>Cost analysis</dt><dd>Rs ●●●,●●● per phase · per acre</dd>
+          <dt>Adverse outcomes</dt><dd class="r">a lost first sowing, documented in full</dd>
+        </dl>
+        <p class="src">This specimen is taken from a real season-end crop report delivered to a corporate farm client.</p>
+      </div>
+      <div class="doc">
+        <div class="dh"><b>QUARTERLY PSR / KPI REVIEW</b><span>SPECIMEN · CLIENT AND FARMS MASKED</span></div>
+        <dl>
+          <dt>Overall project status</dt><dd class="g">ON TRACK<i class="box on" aria-label="selected"></i> Watch<i class="box"></i> Off Track<i class="box"></i></dd>
+          <dt>KPI delivery summary</dt><dd>outcome-based, field by field</dd>
+          <dt>Crop calendar adherence</dt><dd class="g">GREEN</dd>
+          <dt>Agronomic risk</dt><dd>GREEN Farm A·B · RED Farm C, identified by name</dd>
+          <dt>System visibility</dt><dd>all fields digitised and monitored on CropSight</dd>
+        </dl>
+        <p class="src">This specimen is taken from a real quarterly review delivered to a corporate client, red flags included.</p>
+      </div>
+    </div>
+    <div class="lctas">
+      <a class="btn btn-terra" href="mailto:kisan@vgreen.com.pk?subject=Large%20farm%20management%20enquiry">Discuss your farm <svg><use href="#i-arrow"/></svg></a>
+      <a class="btn btn-ghost" href="tel:+923005003041">+92 300 5003041</a>
+    </div>
+  </div>
+</section>
+</div>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div><a class="logo" href="/"><img src="data:image/png;base64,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" alt="VGreen" width="123" height="44"></a>
+        <p style="margin-top:14px;font-size:16px;max-width:34ch">VGreen builds near-farm enterprises that farmers and communities own, run and grow.</p></div>
+      <div><h5>Work with us</h5><ul><li><a href="/institutions/">Banks and institutions</a></li><li><a href="./index.html">Farmers and FPOs</a></li><li><a href="/processors/">Processors and exporters</a></li><li><a href="/energy/">Energy and biofuel</a></li></ul></div>
+      <div><h5>VGreen</h5><ul><li><a href="/overview/">How it works</a></li><li><a href="/hubs/">The hubs</a></li><li><a href="/story/">Company story</a></li><li><a href="/notices/">Notices</a></li></ul></div>
+      <div><h5>Contact</h5><ul><li><a href="mailto:partner@vgreen.com.pk">partner@vgreen.com.pk</a></li><li><a href="mailto:kisan@vgreen.com.pk">kisan@vgreen.com.pk</a></li><li>+92 300 5003041</li></ul></div>
+    </div>
+    <div class="foot-base"><span>© 2026 Vital Green (Private) Limited · Pakistan</span></div>
+  </div>
+</footer>
+<script>
+/* ===== Path switch: smallholder / large (#large opens the large-farm path) ===== */
+const sw=document.querySelectorAll('.switch a');
+function path(p,push){document.body.classList.toggle('large',p==='large');sw.forEach(a=>{if(a.dataset.path===p)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+ document.title=p==='large'?'Large Farms · VGreen':'Farmers · VGreen';if(push)history.replaceState(null,'',p==='large'?'#large':'#small')}
+sw.forEach(a=>a.addEventListener('click',e=>{e.preventDefault();path(a.dataset.path,true)}));
+path(location.hash==='#large'?'large':'small',false);
+
+/* ===== Mandi route vs hub route (text from the current page) ===== */
+const LENS={
+ price:{label:'Price',m:'The mandi farmer sows without a committed buyer. At harvest the market is full of the same crop. The crop sells below the cost of picking.',v:'The hub farmer sells at a price agreed before sowing. That price protects the farmer from a market crash.',t:''},
+ cash:{label:'Cash',m:'The mandi farmer pays costs all season but receives income once a year. The farmer borrows to fill the gap.',v:'The hub farmer pays no input costs in cash during the season. The season funding loop below shows how they are paid.',t:'The season costs the same. The hub or the buyer pays first and is repaid at sale.'},
+ loss:{label:'Loss',m:'The mandi farmer dries the crop on open ground. Rain, dust and humidity cause losses before sale.',v:"The hub farmer's crop is dried, sorted and graded at the hub, so it reaches the market in specification.",t:'Part of a fruit or vegetable crop is lost between field and market. The hub reduces that loss.'}
+};
+const lb=document.getElementById('lensBtns');
+lb.innerHTML=Object.entries(LENS).map(([k,v],i)=>`<button data-k="${k}" aria-pressed="${i===0}">${v.label}</button>`).join('');
+function lens(k){lb.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k));const s=LENS[k];
+ document.getElementById('cmpM').textContent=s.m;document.getElementById('cmpV').textContent=s.v;document.getElementById('cmpT').textContent=s.t}
+lb.addEventListener('click',e=>{const b=e.target.closest('button');if(b)lens(b.dataset.k)});
+lens('price');
+
+/* ===== Season funding loop (text from the current page; arrows drawn, not typed) ===== */
+const ARW='<svg aria-label="to"><use href="#i-arrow"/></svg>';
+const ST=[
+ ['Plan','The season is planned: crop, nutrition and buyer.'],
+ ['Inputs delivered as goods','Seed, nutrition and protection are delivered as goods, not cash. The hub pays their cost and takes it back from the crop price at sale. Where the buyer funds the crop, the buyer supplies the inputs to you. You pay nothing in cash.'],
+ ['Season, supervised',"The field team follows the plan with you through the season. CropSight, VGreen's field record system, records each step."],
+ ['Harvest '+ARW+' hub',"The fresh crop is brought to your cluster's hub gate."],
+ ['Sale, agreed before sowing','The buyer contract is agreed before sowing. You deliver the fresh crop to the hub gate. The hub buys it at the agreed price and makes the first payment on arrival, when the crop is weighed.'],
+ ['Input costs deducted','The input costs the hub paid for you are deducted automatically at sale.'],
+ ['You keep the rest','The first payment is the price less the input costs and the advisory fee. A second payment follows after the processed crop is sold. It is your share of the value added.']
+];
+const NS='http://www.w3.org/2000/svg', R=150, C=200, stns=document.getElementById('stns');
+const LI=['<rect x="-12" y="-13" width="24" height="27" rx="3"/><path d="M-6-13v-3h12v3M-6-3h12M-6 4h8"/>','<path d="M-6-13h12l-3 5c7 3 10 9 10 15 0 5-4 7-13 7s-13-2-13-7c0-6 3-12 10-15z"/><path d="M-5 5h10"/>','<path d="M0 14V-2"/><path d="M0 1C-9 1-11-7-11-11-4-11 0-6 0 1Z"/><path d="M0 6C9 6 11-2 11-6 4-6 0-1 0 6Z"/>','<path d="M-15 12V-2L0-12L15-2V12ZM-6 12V2H6V12"/>','<rect x="-11" y="-14" width="22" height="28" rx="3"/><path d="M-6-6h12M-6 0h8"/><path d="M-5 7l3 3 7-7"/>','<circle r="13"/><path d="M-6 0h12"/>','<path d="M-14-8h24a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4h-24z"/><path d="M-14-8l18-6v6"/><circle cx="7" cy="3" r="2"/>'];
+let li=0;
+const pt=i=>{const a=-Math.PI/2+i*2*Math.PI/ST.length;return [C+R*Math.cos(a),C+R*Math.sin(a)]};
+ST.forEach((s,i)=>{const [x,y]=pt(i);stns.insertAdjacentHTML('beforeend',`<g class="stn" data-i="${i}" tabindex="0" role="button" aria-label="Step ${i+1}"><circle cx="${x}" cy="${y}" r="36" fill="transparent"/><g transform="translate(${x} ${y})"><rect class="b" x="-27" y="-27" width="54" height="54" rx="14"/><g class="si" transform="scale(.95)">${LI[i]}</g><circle class="nb" cx="24" cy="-24" r="11"/><text x="24" y="-19.5" text-anchor="middle">${i+1}</text></g></g>`)});
+function arc(i){if(i===0){document.getElementById('loopArc').setAttribute('d','');return}const [x0,y0]=pt(0),[x1,y1]=pt(i);const large=i/ST.length>.5?1:0;
+ document.getElementById('loopArc').setAttribute('d',`M${x0} ${y0} A${R} ${R} 0 ${large} 1 ${x1} ${y1}`)}
+function loop(i){li=(i+ST.length)%ST.length;stns.querySelectorAll('.stn').forEach(g=>g.classList.toggle('on',+g.dataset.i===li));arc(li);
+ document.getElementById('lK').textContent=`Step ${li+1}`;document.getElementById('lH').innerHTML=ST[li][0];document.getElementById('lD').textContent=ST[li][1];
+ document.getElementById('lCount').textContent=`${li+1} of ${ST.length}`}
+stns.addEventListener('click',e=>{const g=e.target.closest('.stn');if(g)loop(+g.dataset.i)});
+stns.addEventListener('keydown',e=>{const g=e.target.closest('.stn');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();loop(+g.dataset.i)}});
+document.getElementById('lPrev').onclick=()=>loop(li-1);
+document.getElementById('lNext').onclick=()=>loop(li+1);
+loop(0);
+
+/* ===== 4 ways to join a hub (text from the current page) ===== */
+const MODES=[
+ {label:'Contract farming',h:'Grow to an agreed contract.',t:"Crop, quality and price are agreed with a buyer before sowing. Until the hub has its own legal form, VGreen signs the buyer contract on the hub's behalf. The hub looks after the quality.",f:'This way suits farmers who need price certainty before the season starts.'},
+ {label:'Supply agreement',h:'Commit your harvest, season to season.',t:"You agree to deliver your harvest to the hub on agreed terms. The hub combines it with your group's harvest and takes it to market as 1 lot.",f:'This way suits farmers who want a buyer every season, without a fixed contract each time.'},
+ {label:'Service purchase',h:'Pay only for the hub services you need.',t:'Grading, drying and storage are available as paid services from the hub, while you continue to sell on your own terms.',f:"This way suits farmers who already have a buyer and need only the hub's equipment and expertise."},
+ {label:'Ownership stake',h:'Hold a stake in the hub itself.',t:'At hubs organised this way, a farmer owns part of the hub and shares in its earnings.',f:'This way suits farmers who want to own part of the enterprise.'}
+];
+const mb=document.getElementById('modeBtns'), mx=document.getElementById('modeBox');
+mb.innerHTML=MODES.map((m,i)=>`<button data-i="${i}" aria-pressed="${i===0}">${m.label}</button>`).join('');
+function mode(i){mb.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.i===i));const m=MODES[i];
+ mx.innerHTML=`<div><div class="eyebrow" style="margin-bottom:8px">${m.label}</div><h3>${m.h}</h3></div><div><p style="margin-top:0">${m.t}</p><p class="fit" style="margin-top:12px">${m.f}</p></div>`}
+mb.addEventListener('click',e=>{const b=e.target.closest('button');if(b)mode(+b.dataset.i)});
+mode(0);
+
+/* ===== Large farms: 4 ownership situations (text from the current page; drawn icons replace the emoji) ===== */
+const PI={
+ overseas:'<path d="M4 30l40-14-6 8-30 10z"/><path d="M18 26l6-12h6l-4 9"/><path d="M8 42h32" stroke="#C86D2D"/>',
+ family:'<path d="M6 22L24 8l18 14"/><path d="M10 20v20h28V20"/><path d="M20 40V30h8v10" stroke="#C86D2D"/>',
+ investor:'<path d="M4 38L14 22H44L34 38Z"/><path d="M11 33H38M15 27H41"/><path d="M14 22V8l9 3.5-9 3.5" stroke="#C86D2D"/>',
+ corp:'<rect x="10" y="8" width="20" height="32"/><path d="M30 18h10v22H30"/><path d="M15 14h4M21 14h4M15 21h4M21 21h4M15 28h4M21 28h4"/><path d="M6 40h36" stroke="#C86D2D"/>'
+};
+const PERS=[
+ {k:'overseas',label:'Overseas or city-based owner',sub:'The farm is run remotely, through phone calls.',h:'The owner holds the farm but does not control its operations.',p:[
+  ['No direct visibility of field operations from a distance',"Every activity is recorded in CropSight, VGreen's field record system, through logs, field photographs and satellite imagery, and is viewable from your phone."],
+  ['Inconsistent inputs, with no record of what was used where','VGreen holds the inputs and issues every bag against the correct crop, acreage and dose. Critical stages are supervised in person and all applications are recorded.'],
+  ['Labour and staff management from another country','VGreen hires and manages the labour, farm staff and supervisors. They report to VGreen.'],
+  ['Unmeasured cost, with the true figure known only after the season','A season budget is set before sowing. Costs are tracked per field through the season. At the end, a profit and loss account (P&amp;L) compares plan against actual.']]},
+ {k:'family',label:'Family land, no longer farmed by the family',sub:'The previous generation farmed it. The current one does not.',h:'The family has inherited land whose returns are falling.',p:[
+  ['The next generation has left, and the land is leased cheaply or lies idle','Turnkey management returns the land to production without the family farming it. It protects the asset season after season.'],
+  ['Land under-earning under practices unchanged for 30 years','Soil-test nutrition, correct variety selection and disciplined agronomy bring the land to its potential.'],
+  ["No field history, and the farm's accumulated knowledge was never recorded","CropSight holds the farm's records: field history, soil map, and every season documented and owned by you."],
+  ['Labour and staff management with no family member on the ground','VGreen arranges and manages labour and supervision. They report to VGreen.']]},
+ {k:'investor',label:'Farmland held as an investment',sub:'The owner holds the farmland. The farm needs an operator.',h:'The farmland was bought without the means to operate it.',p:[
+  ['No operator, as operating capability was not part of the acquisition','VGreen acts as the operator at the tier you select: Supervise, Manage or Turnkey. Each tier runs against a P&amp;L.'],
+  ['No individual accountable for financial performance','The farm is run against a P&amp;L. Monthly reviews compare plan against actual. A named person is responsible for every figure.'],
+  ['Cost is not measured','Per-acre cost control applies from the first day. The return is measured against the investment.'],
+  ['No field history was transferred with the purchase','Baseline soil testing and field mapping are recorded on CropSight from the first week, establishing the knowledge base for the holding.']]},
+ {k:'corp',label:'Corporate or institutional farm',sub:'Reporting and accountability are required.',h:'Farm operations must be reported to business-unit standards.',p:[
+  ['No individual accountable for financial performance','Each field has its own P&amp;L. Each quarter, a review of the project status report (PSR) and the key performance indicators (KPI) gives the status as On Track, Watch or Off Track. The specimen below shows the format.'],
+  ['Field conditions are not visible at head office','CropSight records every activity, with each field digitised, monitored and evidenced. Head office sees the same record as the field team.'],
+  ['Inconsistent inputs, with no application audit trail','Every application is tracked by product, dose, field and date, producing an audit trail your compliance team can use.'],
+  ['Land under-earning against its business case',"Soil-test nutrition and season planning raise the farm's yield towards its potential. VGreen reports actual yield against potential yield each season."]]}
+];
+const pb=document.getElementById('persBtns'), px=document.getElementById('persBox');
+pb.innerHTML=PERS.map((p,i)=>`<button data-i="${i}" aria-pressed="${i===0}"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${PI[p.k]}</svg><b>${p.label}</b><span>${p.sub}</span></button>`).join('');
+function pers(i){pb.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.i===i));const p=PERS[i];
+ px.innerHTML=`<div class="cap">${p.label} · operational issues and the corresponding VGreen measures</div><h3>${p.h}</h3><div class="pains">${p.p.map(([w,a])=>`<div class="pain"><div class="w"><small>THE ISSUE</small>${w}</div><div class="a"><small>WHAT VGREEN DOES</small>${a}</div></div>`).join('')}</div>`}
+pb.addEventListener('click',e=>{const b=e.target.closest('button');if(b)pers(+b.dataset.i)});
+pers(0);
+</script>
+<script>
+/* ===== Motion: season funding loop. The orange arc travels once round the 7 steps, then the loop rests on step 1 =====
+   A separate overlay arc is drawn and faded, so the interactive arc and the selected step are never changed. */
+(function(){
+  const svg=document.getElementById('loopSvg'), stn=document.getElementById('stns'); if(!svg||!stn||!svg.animate)return;
+  const NS='http://www.w3.org/2000/svg', ring=document.createElementNS(NS,'path');
+  ring.setAttribute('d','M200 50 A150 150 0 1 1 200 350 A150 150 0 1 1 200 50');
+  ring.setAttribute('fill','none');ring.setAttribute('stroke','#C86D2D');ring.setAttribute('stroke-width','5');ring.setAttribute('stroke-linecap','round');
+  ring.setAttribute('aria-hidden','true');ring.style.opacity='0';
+  svg.insertBefore(ring,stn);
+  let L=0;try{L=Math.ceil(ring.getTotalLength())+1}catch(e){} if(!L)L=944; ring.style.strokeDasharray=L; ring.style.strokeDashoffset=L;
+  let done=false;
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting||done)return;done=true;io.disconnect();
+    ring.style.opacity='1';
+    ring.animate([{strokeDashoffset:L},{strokeDashoffset:0}],{duration:2200,delay:300,easing:'ease-in-out',fill:'forwards'}).finished
+      .then(()=>ring.animate([{opacity:1},{opacity:0}],{duration:700,easing:'ease',fill:'forwards'}).finished)
+      .then(()=>ring.remove());
+  }),{threshold:0.3});
+  io.observe(svg);
+})();
+</script>
+<script>
+/* ===== Motion: smallholder hub lights its drying and grading as the crop arrives; worked example: the crop passes the hub's work and becomes the second payment. Plays only when visible. ===== */
+(function(){
+ const sm=document.querySelector('.land svg.sm');
+ if(sm){const st=[...sm.querySelectorAll('.vs[data-i]')];let k=0,t=0,vis=false;
+  function tick(){if(!vis||!document.body||document.body.classList.contains('large')){t=0;return;}st.forEach((g,i)=>g.classList.toggle('lit',i===k%st.length));k++;t=setTimeout(tick,1800);}
+  new IntersectionObserver(es=>es.forEach(e=>{vis=e.isIntersecting;clearTimeout(t);if(vis)t=setTimeout(tick,1500);else st.forEach(g=>g.classList.remove('lit'));}),{threshold:0.1}).observe(sm);}
+ const NS='http://www.w3.org/2000/svg';
+ [{sel:'.paytime svg.pw',a:[146,86],b:[462,86]},{sel:'.paytime svg.pt',a:[170,112],b:[170,300]}].forEach(sc=>{
+  const svg=document.querySelector(sc.sel); if(!svg)return; const layer=svg.querySelector('.payPk'), st=[...svg.querySelectorAll('.vs[data-i]')], end=svg.querySelector('.pay1');
+  let run=false,vis=false,raf=0,last=0,p=-0.25,c=null;
+  function frame(ts){if(!run)return;const dt=Math.min(0.05,(ts-(last||ts))/1000);last=ts;p+=dt/7;
+   if(p>1.35){p=-0.25;end.classList.remove('glow');}
+   if(!c){c=document.createElementNS(NS,'circle');c.setAttribute('stroke','#FFF4E0');c.setAttribute('stroke-width','1.6');layer.appendChild(c);}
+   const k=Math.max(0,Math.min(1,p));const x=sc.a[0]+(sc.b[0]-sc.a[0])*k,y=sc.a[1]+(sc.b[1]-sc.a[1])*k;
+   c.setAttribute('cx',x.toFixed(1));c.setAttribute('cy',y.toFixed(1));c.setAttribute('r',(7+4*k).toFixed(1));
+   c.setAttribute('fill',k<0.85?'#E08A2E':'#E9B44C');c.setAttribute('opacity',p<0||p>1.15?'0':'1');
+   const n=st.length;st.forEach((g,i)=>g.classList.toggle('lit',p>=0&&p<=1&&Math.abs(k-(0.12+i*0.76/(n-1)))<0.09));
+   if(p>=1)end.classList.add('glow');
+   raf=requestAnimationFrame(frame);}
+  function play(){if(run)return;setTimeout(()=>{if(vis&&!run){run=true;last=0;raf=requestAnimationFrame(frame)}},800);}
+  function pause(){run=false;cancelAnimationFrame(raf);}
+  new IntersectionObserver(es=>es.forEach(e=>(vis=e.isIntersecting)?play():pause()),{threshold:0.1}).observe(svg);
+ });
+})();
+</script>
+<script>
+/* ===== VGreen motion engine (shared by every page; inline copy in each page) =====
+   Plays only when a scene is on screen; pauses when it leaves. Gentle motion plays even when the
+   device asks for reduced motion (Tahir, 2 Dec 2026): draw-ins once, slow flows, nothing fast or flashing.
+
+   Mark-up API (add to existing SVG or HTML):
+     data-mo-scene                 on the svg or container that is watched (10% visible)
+     class="mo-draw"               a path/line/rect/circle stroke draws itself in
+     class="mo-pop"                an element scales in
+     class="mo-fade"               an element fades and rises in
+     data-mo-delay="0.4"           delay in seconds (on any of the above)
+     data-mo-stagger="0.08"        on a scene or group: children with mo-pop/mo-fade/mo-draw get i*stagger extra delay
+     class="mo-flow"               dashed stroke flows continuously while visible
+     class="mo-sway"               sways gently while visible (grass, trees)
+     class="mo-pulse"              pulses gently while visible
+     data-mo-count="10200"         HTML text counts up once from 0 (keeps the separators of the final text)
+     data-mo-travel="#pathId"      an svg element (circle/g) travels along the path while visible;
+                                   data-mo-dur="6" seconds per trip, data-mo-offset="0.5" start share
+     data-mo-seq="0.5"             on a container: its direct children get class mo-lit one after another, once
+*/
+(function(){
+  const css=`
+  [data-mo-scene] .mo-draw{stroke-dasharray:var(--mo-len);stroke-dashoffset:var(--mo-len);transition:stroke-dashoffset var(--mo-d,1.3s) ease var(--mo-dl,0s)}
+  [data-mo-scene].mo-in .mo-draw{stroke-dashoffset:0}
+  [data-mo-scene] .mo-pop{transform:scale(0);transform-box:fill-box;transform-origin:center;transition:transform .55s cubic-bezier(.3,1.55,.5,1) var(--mo-dl,0s)}
+  [data-mo-scene].mo-in .mo-pop{transform:scale(1)}
+  [data-mo-scene] .mo-fade{opacity:0;transform:translateY(10px);transition:opacity .6s ease var(--mo-dl,0s),transform .6s ease var(--mo-dl,0s)}
+  [data-mo-scene].mo-in .mo-fade{opacity:1;transform:none}
+  @keyframes moflow{to{stroke-dashoffset:-28}}
+  .mo-flow{animation:moflow 1.8s linear infinite;animation-play-state:paused}
+  .mo-play .mo-flow,.mo-play.mo-flow{animation-play-state:running}
+  @keyframes mosway{0%,100%{transform:rotate(-2.2deg)}50%{transform:rotate(2.2deg)}}
+  .mo-sway{transform-box:fill-box;transform-origin:50% 100%;animation:mosway 4.5s ease-in-out infinite;animation-play-state:paused}
+  .mo-play .mo-sway{animation-play-state:running}
+  @keyframes mopulse{0%,100%{opacity:1}50%{opacity:.45}}
+  .mo-pulse{animation:mopulse 2.4s ease-in-out infinite;animation-play-state:paused}
+  .mo-play .mo-pulse,.mo-play.mo-pulse{animation-play-state:running}
+  [data-mo-seq]>*{transition:opacity .5s ease,transform .5s ease}
+  [data-mo-seq].mo-armed>*:not(.mo-lit){opacity:.28}
+  [data-mo-seq]>.mo-lit{opacity:1}
+  `;
+  const st=document.createElement('style'); st.textContent=css; document.head.appendChild(st);
+
+  function prep(scene){
+    // stroke lengths for draw-ins
+    scene.querySelectorAll('.mo-draw').forEach(el=>{let L=0;try{L=el.getTotalLength()}catch(e){} if(!L){const b=el.getBBox?el.getBBox():{width:200,height:0};L=2*(b.width+b.height)||300}
+      el.style.setProperty('--mo-len',Math.ceil(L)+1);});
+    // delays and staggers
+    const stag=[...scene.querySelectorAll('[data-mo-stagger]')]; if(scene.hasAttribute('data-mo-stagger'))stag.unshift(scene);
+    stag.forEach(g=>{const s=parseFloat(g.dataset.moStagger)||0;[...g.children].filter(c=>c.matches('.mo-pop,.mo-fade,.mo-draw')).forEach((c,i)=>{const base=parseFloat(c.dataset.moDelay||g.dataset.moDelay||0);c.style.setProperty('--mo-dl',(base+i*s)+'s')})});
+    scene.querySelectorAll('[data-mo-delay]').forEach(el=>{if(!el.style.getPropertyValue('--mo-dl'))el.style.setProperty('--mo-dl',el.dataset.moDelay+'s')});
+    // sequences start dimmed
+    scene.querySelectorAll('[data-mo-seq]').forEach(s=>s.classList.add('mo-armed'));
+    if(scene.hasAttribute('data-mo-seq'))scene.classList.add('mo-armed');
+  }
+  function counts(scene){
+    scene.querySelectorAll('[data-mo-count]').forEach(el=>{if(el.dataset.moDone)return;el.dataset.moDone=1;
+      const fin=el.textContent, n=parseFloat(el.dataset.moCount), t0=performance.now(), D=1400;
+      (function tick(t){const k=Math.min(1,(t-t0)/D), e=1-Math.pow(1-k,3), v=Math.round(n*e);
+        el.textContent=k<1?v.toLocaleString('en-US'):fin; if(k<1)requestAnimationFrame(tick)})(t0);});
+  }
+  function seqs(scene){
+    const list=[...scene.querySelectorAll('[data-mo-seq]')]; if(scene.hasAttribute('data-mo-seq'))list.unshift(scene);
+    list.forEach(s=>{if(s.dataset.moDone)return;s.dataset.moDone=1;const step=parseFloat(s.dataset.moSeq)||0.5;
+      [...s.children].forEach((c,i)=>setTimeout(()=>c.classList.add('mo-lit'),(0.3+i*step)*1000));});
+  }
+  // travellers
+  const T=[];
+  function travellers(scene){
+    scene.querySelectorAll('[data-mo-travel]').forEach(el=>{const p=document.querySelector(el.dataset.moTravel); if(!p||!p.getTotalLength)return;
+      T.push({el,p,scene,L:p.getTotalLength(),dur:parseFloat(el.dataset.moDur)||6,u:parseFloat(el.dataset.moOffset)||0});});
+  }
+  let last=0;
+  function frame(ts){const dt=Math.min(0.05,(ts-(last||ts))/1000);last=ts;
+    T.forEach(t=>{if(!t.scene.classList.contains('mo-play'))return;t.u=(t.u+dt/t.dur)%1;const pt=t.p.getPointAtLength(t.u*t.L);
+      t.el.setAttribute('transform',`translate(${pt.x.toFixed(1)} ${pt.y.toFixed(1)})`);
+      const fade=Math.min(1,t.u*8,(1-t.u)*8); t.el.style.opacity=fade.toFixed(2);});
+    requestAnimationFrame(frame);}
+  requestAnimationFrame(frame);
+
+  const io=new IntersectionObserver(es=>es.forEach(e=>{const s=e.target;
+    if(e.isIntersecting){s.classList.add('mo-in','mo-play');counts(s);seqs(s);}
+    else s.classList.remove('mo-play');}),{threshold:0.1});
+  const st2=document.createElement('style');st2.textContent='[data-mo-scene].mo-noanim,[data-mo-scene].mo-noanim *{transition:none!important}';document.head.appendChild(st2);
+  // start states are set with transitions off, then watching starts 2 frames later, so the first play is never cancelled (review M1)
+  function init(){const fresh=[];document.querySelectorAll('[data-mo-scene]').forEach(s=>{if(s.dataset.moReady)return;s.dataset.moReady=1;s.classList.add('mo-noanim');prep(s);travellers(s);fresh.push(s);});
+    if(!fresh.length)return;void document.body.offsetHeight;requestAnimationFrame(()=>requestAnimationFrame(()=>fresh.forEach(s=>{s.classList.remove('mo-noanim');io.observe(s);})));}
+  window.VGMotion={init};
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
+})();
+</script>
+</body>
 </html>

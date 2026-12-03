@@ -1,57 +1,1123 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>VGreen · Building rural SMEs across Pakistan</title>
-    <meta name="description" content="VGreen builds rural hubs where a crop is graded, dried, traced and contracted. The buyer is secured before the crop is sown. 4 hubs across Pakistan." />
-    <meta name="theme-color" content="#06110B" />
-    <link rel="canonical" href="https://vgreen.com.pk/" />
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VGreen · Building the missing middle of Pakistan's agriculture</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<meta name="description" content="VGreen builds near-farm rural hubs where a crop is graded, dried, traced and contracted. The hubs are built so that farmers can own and run them. VGreen runs 4 hubs and 18 clusters and has served 10,200 farmers.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ===== VGreen design tokens (Page 1, draft for Gate 1) ===== */
+:root{
+  --green:#1B4332;      /* Fertile Crop Green: headers, primary institutional buttons, anchor cards */
+  --green-2:#2D6A4F;    /* lighter step of the green for lines and hover */
+  --green-soft:#DCE5DC; /* tint for chips on canvas */
+  --canvas:#F7F5F0;     /* Unbleached Cotton / Oat: page background */
+  --sand:#EDE8DF;       /* Sun-Baked Clay / Sand: alternate sections, diagram containers */
+  --sand-2:#E2DACB;     /* sand border */
+  --terra:#C86D2D;      /* Harvest Terracotta: CTAs, timeline nodes, milestones */
+  --terra-ink:#9E4F18;  /* darker terracotta for small text, keeps 4.5:1 on canvas */
+  --ink:#1E2420;        /* Deep Soil Charcoal: body */
+  --ink-2:#4A524C;      /* secondary text */
+  --line:#CFC6B5;
+  --serif:"Newsreader", Georgia, "Times New Roman", serif;
+  --sans:"Source Sans 3", "Segoe UI", system-ui, sans-serif;
+  --r:14px;
+  --max:1240px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--canvas);color:var(--ink);font-family:var(--sans);font-size:18px;line-height:1.55;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 32px}
+h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spacing:-.01em;margin:0;color:var(--green)}
+h1{font-size:clamp(40px,5.6vw,72px);line-height:1.04}
+h2{font-size:clamp(30px,3.6vw,46px);line-height:1.1}
+h3{font-size:24px;line-height:1.2}
+p{margin:0}
+.eyebrow{font-family:var(--sans);font-weight:700;font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:var(--terra-ink);display:flex;align-items:center;gap:10px;margin-bottom:18px}
+.eyebrow::before{content:"";width:28px;height:2px;background:var(--terra)}
+.lede{font-size:20px;color:var(--ink-2);max-width:62ch}
+section{padding:72px 0}
+.sand{background:var(--sand)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:var(--sans);font-weight:700;font-size:19px;line-height:1;padding:17px 24px;border-radius:999px;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:background .2s,color .2s,transform .2s}
+.btn svg{width:18px;height:18px}
+.btn-terra{background:var(--terra);color:#fff}
+.btn-terra:hover{background:var(--terra-ink)}
+.btn-outline{border-color:var(--green);color:var(--green);background:transparent}
+.btn-outline:hover{background:var(--green);color:var(--canvas)}
+.btn-green{background:var(--green);color:var(--canvas)}
+.btn-green:hover{background:var(--green-2)}
+:focus-visible{outline:3px solid var(--terra);outline-offset:3px}
+.draft{font-family:var(--sans);font-size:13px;font-weight:600;color:var(--terra-ink);background:#F6E4D6;border:1px dashed var(--terra);padding:2px 8px;border-radius:6px;white-space:nowrap}
 
-    <!-- Social preview. og:image must be an absolute URL: scrapers fetch it from the public web,
-         so a relative path or a data URI shows nothing. og.png sits at the site root. If the site
-         ever moves off vgreen.com.pk, change SITE in pages.mjs and rebuild. -->
-    <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="VGreen" />
-    <meta property="og:url" content="https://vgreen.com.pk/" />
-    <meta property="og:title" content="VGreen · Building rural SMEs across Pakistan" />
-    <meta property="og:description" content="VGreen builds rural hubs where a crop is graded, dried, traced and contracted. The buyer is secured before the crop is sown. 4 hubs across Pakistan." />
-    <meta property="og:image" content="https://vgreen.com.pk/og.png" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="VGreen. The buyer is secured before the crop is sown." />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="VGreen · Building rural SMEs across Pakistan" />
-    <meta name="twitter:description" content="VGreen builds rural hubs where a crop is graded, dried, traced and contracted. The buyer is secured before the crop is sown. 4 hubs across Pakistan." />
-    <meta name="twitter:image" content="https://vgreen.com.pk/og.png" />
+/* ===== Header ===== */
+header{position:sticky;top:0;z-index:20;background:rgba(247,245,240,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--sand-2)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:76px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--serif);font-size:28px;font-weight:600;color:var(--green)}
+.logo svg{width:34px;height:34px}
+.nav ul{list-style:none;display:flex;gap:28px;margin:0;padding:0}
+.nav ul a{text-decoration:none;font-weight:600;font-size:16px;color:var(--ink)}
+.nav ul a:hover{color:var(--terra-ink)}
+.nav .btn{font-size:16px;padding:12px 18px}
+.menu-btn{display:none;background:none;border:0;padding:8px;cursor:pointer;color:var(--green)}
+.menu-btn svg{width:28px;height:28px}
 
-    <link rel="icon" href="/favicon.png" />
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <!-- Fonts are loaded WITHOUT blocking rendering (9 Sep 2026, after an independent audit).
-         A render-blocking stylesheet on a third-party server means a slow response from Google
-         holds the whole page blank: measured at 3.4s blank for a 3s response and 10.4s for a
-         10s one, with the site fully downloaded and idle behind it. That is a real risk on
-         Pakistani networks where fonts.googleapis.com is throttled rather than cleanly blocked.
-         media="print" makes the browser fetch it at low priority without waiting for it; onload
-         switches it to "all" so it applies the moment it arrives. The page paints immediately in
-         the fallback faces and swaps when the real ones land. <noscript> keeps it working with
-         JavaScript disabled. Do not put this back to a plain blocking stylesheet link. -->
-    <link rel="stylesheet" media="print" onload="this.media='all';this.onload=null" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" />
-    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" /></noscript>
-    <script type="module" crossorigin src="/assets/vendor-Bfx28lbG.js"></script>
-    <script type="module" crossorigin src="/assets/main-2j7AS1sN.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/main-Cz7I9d4h.css">
-  </head>
-  <body>
-    <!-- Old #/hash links (the site used hash routing until 9 Sep 2026) are redirected to the
-         real address before anything else runs, so bookmarks and links already shared do not
-         all land on the homepage. Safe to remove once those links have aged out. -->
-    <script>if('scrollRestoration' in history){history.scrollRestoration='manual'}</script>
-    <script>(function(){var h=location.hash;if(h.indexOf('#/')!==0){return}var t=h.slice(1);if(t.length>1&&t.charAt(t.length-1)==='/'){t=t.slice(0,-1)}var m={'/':'/','/farmers':'/farmers/','/farmers/small':'/farmers/','/farmers/large':'/farmers/large/','/hubs':'/hubs/','/processors':'/processors/','/exporters':'/exporters/','/model':'/overview/','/overview':'/overview/','/institutions':'/institutions/','/energy':'/energy/','/story':'/story/','/notices':'/notices/'};var d=m[t]||'/';if(d!==location.pathname){location.replace(d)}else{history.replaceState({},'',d)}})()</script>
-    <!-- The block inside #root is static text for crawlers and link previews. React clears it
-         when the app mounts, so no visitor sees it. Keep it true to what the page says. -->
-    <div id="root"><div style="max-width:70ch;margin:0 auto;padding:48px 20px;font-family:system-ui,sans-serif;color:#EEF3EC;background:#06110B"><h1>The buyer is secured before the seed is sown.</h1><p>A hub is a rural SME. VGreen builds it so that farmers can own and run it, and it is moving in this direction with hubs run on multiple farmer owner models. There, a crop is graded, dried, traced and contracted, so the market comes to the farmer. The aim is that a countryside no bank will lend to becomes something a bank can lend to. As of 2026: 4 hubs, 18 clusters, 15 districts, 10,200 farmers and 8 value chains running, with 3 more in development. For farmers and farmer groups, for processors and exporters, and for banks, policy and development partners. Farmers: kisan@vgreen.com.pk. Buyers and lenders: partner@vgreen.com.pk.</p><nav aria-label="VGreen pages"><a href="/overview/" style="color:#7FE3A8;margin-right:14px">How it works</a><a href="/farmers/" style="color:#7FE3A8;margin-right:14px">Farmers &amp; Farms</a><a href="/hubs/" style="color:#7FE3A8;margin-right:14px">The Hubs</a><a href="/processors/" style="color:#7FE3A8;margin-right:14px">Food Processors</a><a href="/exporters/" style="color:#7FE3A8;margin-right:14px">Exporters</a><a href="/institutions/" style="color:#7FE3A8;margin-right:14px">For Institutions</a><a href="/energy/" style="color:#7FE3A8;margin-right:14px">Energy &amp; Biofuel</a><a href="/story/" style="color:#7FE3A8;margin-right:14px">Company Background</a><a href="/notices/" style="color:#7FE3A8;margin-right:14px">Notices</a></nav></div></div>
-  </body>
+/* ===== 1 Hero ===== */
+.hero{padding:56px 0 0}
+.hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}
+.hero h1 em{font-style:italic;color:var(--terra)}
+.hero .lede{margin-top:24px}
+.ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
+.hero-photo{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:4/5;background:var(--sand)}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:42% 50%}
+.hero-photo figcaption{position:absolute;left:14px;bottom:14px;right:14px;background:rgba(30,36,32,.72);color:#F7F5F0;font-size:14px;padding:10px 14px;border-radius:10px;line-height:1.4}
+.impact{margin-top:64px;background:var(--green);color:var(--canvas);border-radius:var(--r)}
+.impact ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr)}
+.impact li{padding:28px 30px;border-left:1px solid rgba(247,245,240,.18)}
+.impact li:first-child{border-left:0}
+.impact b{display:block;font-family:var(--serif);font-weight:500;font-size:48px;line-height:1;color:#fff}
+.impact span{display:block;margin-top:8px;font-size:16px;font-weight:600;letter-spacing:.02em}
+.impact small{display:block;font-size:14px;opacity:.78;margin-top:2px}
+.asof{font-size:14px;color:var(--ink-2);margin-top:12px}
+
+/* ===== 2 Missing middle ===== */
+.mm-head{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:end;margin-bottom:56px}
+.mm-head p{color:var(--ink-2)}
+.lanes{display:grid;gap:28px}
+.lane{background:var(--canvas);border:1px solid var(--sand-2);border-radius:20px;padding:30px 30px 34px}
+.lane-title{display:flex;align-items:center;gap:12px;margin-bottom:24px}
+.tag{font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:6px 12px;border-radius:999px}
+.tag-old{background:#EADBD0;color:#7A3A12}
+.tag-new{background:var(--green);color:var(--canvas)}
+.lane-title h3{font-size:22px}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:0;position:relative}
+.step{position:relative;padding:0 22px 0 0;text-align:left}
+.step .ic{width:72px;height:72px;border-radius:18px;display:grid;place-items:center;margin-bottom:14px}
+.step .ic svg{width:44px;height:44px}
+.lane.old .ic{background:#F3E7DD;color:#8A4A22}
+.lane.new .ic{background:var(--green-soft);color:var(--green)}
+.step h4{margin:0;font-size:18px;font-weight:700;line-height:1.25}
+.step p{font-size:16px;color:var(--ink-2);margin-top:6px;line-height:1.45}
+.step .arrow{position:absolute;top:26px;right:-4px;width:24px;height:20px}
+.lane.old .arrow{color:#B9875F}
+.lane.new .arrow{color:var(--green-2)}
+.step:last-child .arrow{display:none}
+.old .leak{position:absolute;left:-6px;top:-6px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:26px}
+.family{border-radius:16px;padding:22px 22px 24px;background:var(--sand)}
+.family h4{margin:0 0 4px;font-family:var(--serif);font-size:21px;font-weight:500;color:var(--green)}
+.family .crops{font-size:15px;color:var(--terra-ink);font-weight:700;margin-bottom:14px}
+.ops{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
+.ops li{display:flex;align-items:center;gap:8px;background:var(--canvas);border:1px solid var(--sand-2);border-radius:999px;padding:7px 14px 7px 8px;font-size:15px;font-weight:600}
+.ops svg{width:22px;height:22px;color:var(--green)}
+.ops li.plan{border-style:dashed;color:var(--ink-2)}
+.ops li.plan svg{color:var(--ink-2)}
+.legend{display:flex;gap:18px;font-size:14px;color:var(--ink-2);margin-top:14px;flex-wrap:wrap}
+.legend i{display:inline-block;width:22px;height:12px;border-radius:999px;border:1px solid var(--sand-2);background:var(--canvas);vertical-align:-1px;margin-right:6px}
+.legend i.d{border-style:dashed;border-color:var(--ink-2)}
+
+/* ===== 3 Five-stage loop ===== */
+.loop-head{max-width:760px;margin-bottom:48px}
+.loop-head p{margin-top:18px;color:var(--ink-2)}
+.stepper{position:relative}
+.rail{display:grid;grid-template-columns:repeat(5,1fr);position:relative;list-style:none;margin:0;padding:0}
+.rail::before{content:"";position:absolute;left:10%;right:10%;top:35px;height:2px;background:var(--line)}
+.rail .fill{position:absolute;left:10%;top:35px;height:2px;background:var(--terra);transition:width .35s ease}
+.rail li{position:relative;text-align:center}
+.rail button{all:unset;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:12px;width:100%;padding:0 8px 8px}
+.node{width:72px;height:72px;border-radius:50%;background:var(--canvas);border:2px solid var(--line);display:grid;place-items:center;color:var(--ink-2);transition:all .25s;position:relative;z-index:1}
+.node svg{width:36px;height:36px}
+.rail .num{font-size:13px;font-weight:700;letter-spacing:.1em;color:var(--ink-2)}
+.rail .lbl{font-family:var(--serif);font-size:20px;line-height:1.2;color:var(--ink);max-width:16ch}
+.rail button[aria-selected=true] .node,.rail button.done .node{background:var(--terra);border-color:var(--terra);color:#fff}
+.rail button[aria-selected=true] .lbl{color:var(--green);font-weight:600}
+.rail button:hover .node{border-color:var(--terra)}
+.panel{margin-top:36px;background:var(--canvas);border:1px solid var(--sand-2);border-radius:20px;display:grid;grid-template-columns:1.2fr 1fr;overflow:hidden;min-height:360px}
+.panel-body{padding:40px 44px}
+.panel-body .k{font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--terra-ink)}
+.panel-body h3{font-size:32px;margin:10px 0 16px}
+.panel-body p{color:var(--ink-2)}
+.panel-body ul{margin:18px 0 0;padding:0;list-style:none;display:grid;gap:10px}
+.panel-body li{display:flex;gap:12px;font-size:17px}
+.panel-body li svg{flex:0 0 20px;width:20px;height:20px;margin-top:3px;color:var(--green-2)}
+.panel-art{background:var(--sand);display:grid;place-items:center;position:relative}
+.panel-art img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.panel-art svg.scene{width:86%;max-width:420px;height:auto}
+.panel-nav{display:flex;gap:10px;margin-top:28px}
+.panel-nav button{all:unset;cursor:pointer;width:46px;height:46px;border-radius:50%;border:2px solid var(--green);display:grid;place-items:center;color:var(--green)}
+.panel-nav button:hover{background:var(--green);color:var(--canvas)}
+.panel-nav button[disabled]{opacity:.3;cursor:default;background:none;color:var(--green)}
+.panel-nav svg{width:20px;height:20px}
+.loopback{display:flex;align-items:center;gap:12px;margin-top:18px;color:var(--ink-2);font-size:16px}
+.loopback svg{width:40px;height:24px;color:var(--terra)}
+.acc{display:none}
+
+/* ===== 4 Hubs + map ===== */
+.hubs-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:48px;align-items:start;margin-top:48px}
+.quote{font-family:var(--serif);font-size:clamp(24px,2.4vw,32px);line-height:1.3;color:var(--green);max-width:28ch;font-style:italic}
+.mapbox{background:var(--sand);border-radius:20px;padding:20px;position:sticky;top:96px}
+.mapbox svg{width:100%;height:auto;display:block}
+.pin{cursor:pointer}
+.pin circle.halo{fill:var(--terra);opacity:0;transition:opacity .2s}
+.pin.on circle.halo{opacity:.22}
+.pin text{font-family:var(--sans);font-weight:700;font-size:15px;fill:var(--ink)}
+.pin .sub{font-weight:500;font-size:12.5px;fill:var(--ink-2)}
+.map-note{font-size:13px;color:var(--ink-2);margin-top:6px;padding:0 6px}
+.cards{display:grid;gap:14px}
+.hub{background:var(--canvas);border:1.5px solid var(--sand-2);border-radius:16px;padding:22px 24px;cursor:pointer;transition:border-color .2s,box-shadow .2s;text-align:left;width:100%;font:inherit;color:inherit}
+.hub:hover,.hub.on{border-color:var(--green);box-shadow:0 6px 24px rgba(27,67,50,.10)}
+.hub-top{display:flex;justify-content:space-between;gap:12px;align-items:baseline;flex-wrap:wrap}
+.hub h3{font-size:25px}
+.hub .prov{font-size:15px;color:var(--ink-2);font-weight:600}
+.hub .milestone{display:inline-flex;align-items:center;gap:6px;margin-top:10px;background:#F6E4D6;color:var(--terra-ink);font-weight:700;font-size:14px;padding:5px 12px;border-radius:999px}
+.hub .milestone svg{width:16px;height:16px}
+.hub dl{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin:14px 0 0;font-size:16px}
+.hub dt{color:var(--ink-2);font-weight:600}
+.hub dd{margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{background:var(--sand);border-radius:999px;padding:2px 10px;font-size:14px;font-weight:600}
+.wa{display:inline-flex;align-items:center;gap:8px;margin-top:14px;font-weight:700;font-size:16px;color:var(--green);text-decoration:none;border:1.5px solid var(--green);border-radius:999px;padding:8px 14px}
+.wa svg{width:18px;height:18px}
+.models{margin-top:56px}
+.models h3{font-size:26px;margin-bottom:8px}
+.models > p{color:var(--ink-2);max-width:70ch}
+.model-row{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:24px}
+.model{background:var(--canvas);border:1px solid var(--sand-2);border-radius:16px;padding:22px}
+.model svg{width:64px;height:64px;color:var(--green)}
+.model h4{margin:12px 0 6px;font-family:var(--serif);font-weight:500;font-size:21px;color:var(--green)}
+.model p{font-size:16px;color:var(--ink-2)}
+.fifth{border:2px dashed var(--line);border-radius:16px;padding:18px 22px;display:flex;gap:14px;align-items:center;color:var(--ink-2)}
+.fifth svg{width:40px;height:40px;flex:0 0 40px;color:var(--terra)}
+
+/* ===== 5 Roadmap ===== */
+.road{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:56px}
+.road::before{content:"";position:absolute;left:24px;right:24px;top:24px;border-top:2px dashed var(--terra)}
+.ms{position:relative;background:var(--canvas);border:1px solid var(--sand-2);border-radius:20px;padding:70px 28px 30px}
+.ms .dot{position:absolute;top:8px;left:24px;width:34px;height:34px;border-radius:50%;background:var(--terra);color:#fff;display:grid;place-items:center;font-weight:700;font-size:15px;box-shadow:0 0 0 6px var(--sand)}
+.ms .k{font-size:14px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--terra-ink)}
+.ms h3{margin:8px 0 12px;font-size:26px}
+.ms p{color:var(--ink-2);font-size:17px}
+.ms svg.art{width:100%;height:120px;margin-top:22px;color:var(--green)}
+.ms .status{display:inline-block;margin-top:16px;font-size:14px;font-weight:700;padding:4px 12px;border-radius:999px;background:var(--green-soft);color:var(--green)}
+.ms.goal{background:var(--green);border-color:var(--green)}
+.ms.goal h3,.ms.goal p,.ms.goal .k{color:var(--canvas)}
+.ms.goal .k{opacity:.85}
+.ms.goal svg.art{color:#E9D8B8}
+.ms.goal .status{background:rgba(247,245,240,.16);color:var(--canvas)}
+
+/* ===== 6 Pathways ===== */
+.paths{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:48px}
+.path{border-radius:22px;padding:44px 40px;display:flex;flex-direction:column;gap:16px}
+.path.inst{background:var(--green);color:var(--canvas)}
+.path.inst h3,.path.inst .k{color:var(--canvas)}
+.path.farm{background:var(--canvas);border:1px solid var(--sand-2)}
+.path .k{font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--terra-ink)}
+.path h3{font-size:32px}
+.path p{font-size:18px;opacity:.92}
+.path ul{margin:4px 0 8px;padding:0;list-style:none;display:grid;gap:8px}
+.path li{display:flex;gap:10px;font-size:17px}
+.path li svg{flex:0 0 20px;width:20px;height:20px;margin-top:3px}
+.path.inst li svg{color:#E9B48A}
+.path.farm li svg{color:var(--green-2)}
+.path .act{margin-top:auto;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.path .contact{font-size:16px}
+.path.inst .contact a{color:var(--canvas)}
+.ground{margin-top:56px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:30px 0;display:grid;grid-template-columns:auto 1fr auto;gap:36px;align-items:center}
+.ground .seal{width:76px;height:76px;border-radius:18px;display:block}
+.ground p{font-size:17px;color:var(--ink-2)}
+.ground p b{color:var(--ink)}
+.ground .holders{display:flex;gap:12px;flex-wrap:wrap}
+.ground .holders span{border:1.5px solid var(--green);border-radius:12px;padding:10px 16px;font-weight:700;font-size:16px;color:var(--green);background:var(--canvas)}
+
+/* ===== Footer ===== */
+footer{background:var(--ink);color:#D9D6CE;padding:64px 0 40px;margin-top:0}
+.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px}
+footer .logo{color:var(--canvas)}
+footer h5{margin:0 0 12px;font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:#E9B48A}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:16px}
+footer a{text-decoration:none}
+footer a:hover{text-decoration:underline}
+.foot-base{margin-top:48px;padding-top:20px;border-top:1px solid rgba(255,255,255,.12);font-size:14px;color:#A9A69E;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+
+/* ===== Tablet ===== */
+@media (max-width:1080px){
+  .nav ul{display:none}
+  .menu-btn{display:block}
+  .hero-grid,.mm-head,.hubs-grid{grid-template-columns:1fr}
+  .hero-photo{aspect-ratio:16/11}
+  .mapbox{position:relative;top:0}
+  .model-row{grid-template-columns:1fr 1fr}
+  .foot{grid-template-columns:1fr 1fr}
+}
+/* ===== Phone ===== */
+@media (max-width:720px){
+  body{font-size:17px}
+  .wrap{padding:0 16px}
+  section{padding:44px 0}
+  .nav{height:64px}
+  .nav .btn{display:none}
+  .hero{padding-top:28px}
+  .lede{font-size:18px}
+  .ctas .btn{width:100%;justify-content:center}
+  .hero-photo{aspect-ratio:4/3.4;border-radius:16px}
+  .impact{margin-top:36px}
+  .impact ul{grid-template-columns:1fr 1fr}
+  .impact li{padding:20px 18px;border-left:0;border-top:1px solid rgba(247,245,240,.18)}
+  .impact li:nth-child(-n+2){border-top:0}
+  .impact li:nth-child(even){border-left:1px solid rgba(247,245,240,.18)}
+  .impact b{font-size:36px}
+  .lane{padding:22px 18px}
+  .flow{grid-template-columns:1fr;gap:0}
+  .step{display:grid;grid-template-columns:60px 1fr;column-gap:16px;padding:0 0 26px}
+  .step .ic{width:60px;height:60px;grid-row:span 2;margin:0}
+  .step .ic svg{width:36px;height:36px}
+  .step .arrow{top:auto;bottom:2px;left:18px;right:auto;transform:rotate(90deg)}
+  .step:last-child{padding-bottom:0}
+  .split{grid-template-columns:1fr}
+  .rail,.panel,.panel-nav,.loopback.desk{display:none}
+  .acc{display:grid;gap:0;position:relative;margin:0;padding:0;list-style:none}
+  .acc::before{content:"";position:absolute;left:27px;top:30px;bottom:30px;width:2px;background:var(--line)}
+  .acc li{position:relative}
+  .acc button{all:unset;cursor:pointer;display:grid;grid-template-columns:56px 1fr 24px;gap:14px;align-items:center;width:100%;padding:10px 0}
+  .acc .node{width:56px;height:56px}
+  .acc .node svg{width:28px;height:28px}
+  .acc .t{font-family:var(--serif);font-size:21px;line-height:1.2;color:var(--ink)}
+  .acc .t small{display:block;font-family:var(--sans);font-size:12px;font-weight:700;letter-spacing:.1em;color:var(--ink-2)}
+  .acc .chev{width:22px;height:22px;color:var(--green);transition:transform .2s}
+  .acc button[aria-expanded=true] .node{background:var(--terra);border-color:var(--terra);color:#fff}
+  .acc button[aria-expanded=true] .chev{transform:rotate(180deg)}
+  .acc .body{display:none;margin:2px 0 14px 70px;background:var(--canvas);border:1px solid var(--sand-2);border-radius:14px;padding:18px;font-size:16px;color:var(--ink-2)}
+  .acc .body ul{margin:12px 0 0;padding-left:18px;display:grid;gap:6px}
+  .acc button[aria-expanded=true] + .body{display:block}
+  .model-row{grid-template-columns:1fr}
+  .model{display:grid;grid-template-columns:52px 1fr;column-gap:14px;padding:18px}
+  .model svg{width:52px;height:52px;grid-row:span 2}
+  .model h4{margin:0 0 4px}
+  .road{grid-template-columns:1fr;gap:18px}
+  .road::before{left:40px;right:auto;top:24px;bottom:24px;border-top:0;border-left:2px dashed var(--terra)}
+  .ms{padding:62px 20px 22px}
+  .paths{grid-template-columns:1fr}
+  .path{padding:30px 22px}
+  .path h3{font-size:27px}
+  .path .act .btn{width:100%;justify-content:center}
+  .ground{grid-template-columns:1fr;gap:16px;text-align:left}
+  .foot{grid-template-columns:1fr;gap:28px}
+  .hub{padding:18px}
+  .hub dl{grid-template-columns:1fr;gap:2px}
+  .hub dt{margin-top:6px}
+}
+
+/* ===== Diagrams in colour (Tahir, 2 Dec 2026: the Story gap diagram is the model for every diagram) ===== */
+/* 1 figures tile */
+.impact{background:linear-gradient(135deg,#1B4332 0%,#21503B 100%)}
+.impact li{display:grid;grid-template-columns:1fr auto;column-gap:12px;align-content:start}
+.impact li>b{grid-column:1;grid-row:1;align-self:center}
+.impact .fic{grid-column:2;grid-row:1;width:52px;height:52px;border-radius:14px;display:grid;place-items:center;color:#fff}
+.impact .fic svg{width:30px;height:30px}
+.impact .fic-farm,.impact .fic-clu{background:linear-gradient(#52B788,#2D6A4F);box-shadow:0 6px 12px rgba(0,0,0,.18)}
+.impact .fic-hub{background:#C86D2D;box-shadow:0 6px 12px rgba(200,109,45,.35)}
+.impact .fic-vc{background:rgba(233,180,138,.12);border:1.5px solid rgba(233,180,138,.55);color:#E9B48A}
+.impact li>span,.impact li>small,.impact .fviz{grid-column:1/-1}
+.impact .fviz{display:block;width:100%;max-width:230px;height:auto;margin-top:16px;overflow:visible}
+/* 2 without a hub: farm (green) -> open-sky drying and loss (orange zone) -> banks and buyers (deep green) */
+.lane .step .ic,.lane .step h4{position:relative;z-index:2}
+.lane .step .arrow{z-index:2}
+.flow .dotlayer,.route .dotlayer{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1;overflow:visible}
+.lane.old .flow::before{content:"";position:absolute;top:32px;left:36px;right:calc(25% - 36px);height:8px;background:repeating-linear-gradient(90deg,#E9C9A6 0 30px,transparent 30px 46px);border-radius:4px}
+.lane.old .step:nth-child(1) .ic{background:linear-gradient(#52B788,#2D6A4F);color:#fff;box-shadow:0 6px 14px rgba(45,106,79,.25)}
+.lane.old .step:nth-child(2) .ic,.lane.old .step:nth-child(3) .ic{background:linear-gradient(#FFF4E6,#FBE3CC);border:2px dashed #C86D2D;color:#B5543A}
+.lane.old .step:nth-child(4) .ic{background:#1B4332;color:#E9B48A}
+.lane.old .arrow{color:#C86D2D;background:var(--canvas);border-radius:6px}
+/* 2 with a VGreen hub: farm -> the hub (orange zone, its work lights up) -> buyer and bank */
+.route{position:relative;display:grid;grid-template-columns:88px 1fr 88px;column-gap:92px;align-items:center;margin-top:10px}
+.route::before{content:"";position:absolute;left:44px;right:44px;top:50%;height:8px;margin-top:-4px;background:repeating-linear-gradient(90deg,#E9C9A6 0 30px,transparent 30px 46px);border-radius:4px}
+.rt{position:relative;z-index:3;width:88px;height:88px;display:grid;place-items:center}
+.rt-farm{border-radius:50%;background:linear-gradient(#52B788,#2D6A4F);box-shadow:0 8px 16px rgba(45,106,79,.28)}
+.rt-farm svg{width:48px;height:48px;fill:none;stroke:#fff;stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round}
+.rt-bank{border-radius:22px;background:#1B4332;color:#E9B48A;box-shadow:0 8px 16px rgba(27,67,50,.25)}
+.rt-bank svg{width:54px;height:54px}
+.hubzone{position:relative;z-index:2;background:linear-gradient(90deg,#FFF4E6,#FBE3CC 50%,#FFF4E6);border:2.2px dashed #C86D2D;border-radius:22px;padding:36px 20px 20px;gap:16px}
+.hz-badge{position:absolute;left:50%;top:-25px;margin-left:-25px;width:50px;height:50px;border-radius:14px;background:#C86D2D;color:#fff;display:grid;place-items:center;box-shadow:0 6px 12px rgba(200,109,45,.35)}
+.hz-badge svg{width:34px;height:34px}
+.lane.new .family{background:rgba(255,251,245,.94);border:1px solid #F0D2B4}
+.lane.new .ops li{background:#fff;border-color:#F0D2B4;transition:transform .55s cubic-bezier(.3,1.55,.5,1) var(--mo-dl,0s),box-shadow .45s ease,border-color .45s ease}
+.lane.new .ops svg{box-sizing:border-box;width:32px;height:32px;padding:4px;border-radius:9px;background:#FFF4E6;color:#C86D2D;border:1.5px dashed #E2B78E;transition:background-color .45s ease,color .45s ease,border-color .45s ease}
+.lane.new .ops li.lit{border-color:#E2B78E;box-shadow:0 6px 14px rgba(200,109,45,.3)}
+.lane.new .ops li.lit svg{background:#C86D2D;color:#fff;border-color:#C86D2D;border-style:solid}
+/* 3 the 5 stages: to come = pale dashed box, done = deep green with gold icon, chosen = orange */
+.node{border-radius:20px;background:#FFFBF5;border:2px dashed #E2B78E;color:#D29B6A}
+.rail li{z-index:1}
+.rail::before{height:6px;top:33px;background:repeating-linear-gradient(90deg,#E9C9A6 0 22px,transparent 22px 34px);border-radius:3px}
+.rail .fill{height:6px;top:33px;background:#2D6A4F;border-radius:3px}
+.rail button.done .node{background:#1B4332;border:2px solid #1B4332;color:#E9B48A}
+.rail button[aria-selected=true] .node{background:#C86D2D;border:2px solid #C86D2D;color:#fff;box-shadow:0 8px 16px rgba(200,109,45,.35)}
+.raildot{position:absolute;top:29px;left:10%;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:#E08A2E;border:2px solid #FFF4E0;opacity:0;pointer-events:none}
+.panel-art{background:radial-gradient(circle at 50% 45%,#FFF4E6 0,#EDE8DF 75%)}
+.panel-art svg.scene{width:90%;max-width:440px}
+.acc-art{display:none}
+/* 4 hub map */
+.mapbox{background:var(--canvas);border:1px solid var(--sand-2)}
+.pin .pb{fill:#FFFBF5;stroke:#C86D2D;stroke-width:2.2;transition:fill .3s ease}
+.pin .pi{fill:none;stroke:#C86D2D;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;transition:stroke .3s ease}
+.pin.on .pb{fill:#C86D2D}
+.pin.on .pi{stroke:#fff}
+.pin.on>g{filter:drop-shadow(0 5px 8px rgba(200,109,45,.45))}
+.pin text{paint-order:stroke;stroke:#F7F5F0;stroke-width:4px;stroke-linejoin:round}
+.model svg{background:#1B4332;color:#E9B48A;border-radius:16px;padding:8px}
+.fifth svg{background:#C86D2D;color:#fff;border-radius:12px;padding:7px}
+@media (max-width:1080px){
+  .route{grid-template-columns:72px 1fr 72px;column-gap:48px}
+  .rt{width:72px;height:72px}
+  .route::before{left:36px;right:36px}
+}
+@media (max-width:720px){
+  .impact .fic{width:40px;height:40px;border-radius:12px}
+  .impact .fic svg{width:24px;height:24px}
+  .impact .fviz{margin-top:12px}
+  .lane.old .flow::before{top:30px;bottom:30px;left:26px;right:auto;width:8px;height:auto;background:repeating-linear-gradient(180deg,#E9C9A6 0 22px,transparent 22px 34px)}
+  .route{grid-template-columns:1fr;row-gap:58px;justify-items:center}
+  .route::before{left:50%;right:auto;top:38px;bottom:38px;width:8px;height:auto;margin:0 0 0 -4px;background:repeating-linear-gradient(180deg,#E9C9A6 0 22px,transparent 22px 34px)}
+  .rt{width:76px;height:76px}
+  .rt-farm svg{width:42px;height:42px}
+  .rt-bank svg{width:46px;height:46px}
+  .hubzone{width:100%;padding:36px 14px 14px}
+  .acc::before{left:25px;width:6px;background:repeating-linear-gradient(180deg,#E9C9A6 0 16px,transparent 16px 26px)}
+  .acc .node{border-radius:16px}
+  .acc button[aria-expanded=true] .node{border-style:solid;box-shadow:0 6px 12px rgba(200,109,45,.35)}
+  .acc-art{display:block;margin:16px 0 0;border-radius:12px;overflow:hidden;background:radial-gradient(circle at 50% 45%,#FFF4E6 0,#EDE8DF 80%)}
+  .acc-art svg{display:block;width:100%;height:auto}
+  .acc-art svg text{font-size:21px}
+  .pin text{font-size:21px}
+  .pin .sub{font-size:16px}
+  .acc-art img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+}
+
+/* Real VGreen logo (embedded) */
+.logo img{display:block;height:44px;width:auto}
+footer .logo{display:inline-flex;background:#F7F5F0;border-radius:12px;padding:8px 14px}
+footer .logo img{height:36px}
+@media (max-width:720px){header .logo img{height:36px}}
+
+/* ===== Review fixes (3 Dec 2026): the crop route runs in view through the hub; no voids; one section rhythm ===== */
+/* With a hub: farm, track and bank sit on the hub zone's bottom strip, so the crop is seen crossing the hub under both cards */
+.route{align-items:end}
+.rt{z-index:4;margin-bottom:-10px}
+.route::before{top:auto;bottom:30px;margin-top:0;z-index:3}
+.route .dotlayer{z-index:3}
+.hubzone{grid-template-columns:1.1fr 1fr;padding-bottom:64px}
+/* The hubs: the lede sits beside the heading */
+.hubs-head{margin-bottom:0;align-items:end}
+.hubs-head .quote{margin:0;max-width:30ch}
+/* Milestones: number in a filled box; the drawing takes the spare height so no card has an empty bottom */
+.ms{display:flex;flex-direction:column}
+.ms svg.art{flex:1 0 120px;height:auto;min-height:120px}
+.ms .status{align-self:flex-start}
+/* Farmers door: the checklist takes the spare height, so there is no empty block above the button */
+.path.farm ul{flex:1 0 auto;align-content:space-evenly}
+.ms .dot{border-radius:11px;background:#1B4332;color:#E9B48A;box-shadow:0 0 0 6px var(--canvas),0 6px 12px rgba(27,67,50,.25)}
+.ms.goal .dot{background:#C86D2D;color:#fff;box-shadow:0 0 0 6px var(--canvas),0 6px 12px rgba(200,109,45,.4)}
+/* One section rhythm on desktop: joins of about 112 to 128 px */
+@media (min-width:721px){section{padding:60px 0}#why{padding-bottom:32px}#hubs{padding-bottom:48px}#next{padding-bottom:36px}}
+@media (max-width:1080px){.rt{margin-bottom:-2px}}
+/* Final fixes (3 Dec 2026), N1: the hub zone takes the full card width; the farm disc and the bank box sit inside its bottom strip at the two ends, so there is no empty block above them */
+@media (min-width:721px){
+  .route{grid-template-columns:1fr;column-gap:0}
+  .route>.rt,.route>.hubzone{grid-area:1/1}
+  .hubzone{padding:36px 20px 124px}
+  .rt-farm{justify-self:start;align-self:end;margin:0 0 18px 22px}
+  .rt-bank{justify-self:end;align-self:end;margin:0 22px 18px 0}
+  .route::before{left:66px;right:66px;bottom:58px}
+}
+@media (min-width:721px) and (max-width:1080px){
+  .hubzone{padding-bottom:108px}
+  .route::before{left:58px;right:58px;bottom:50px}
+}
+@media (max-width:720px){
+  .lane-title{flex-direction:column;align-items:stretch;gap:10px}
+  .lane.old .flow .dotlayer{z-index:3}
+  .lane-title .tag{text-align:center}
+  .route{justify-items:start;row-gap:40px}
+  .rt{width:60px;height:60px;margin:0}
+  .rt-farm svg{width:34px;height:34px}
+  .rt-bank{border-radius:16px}
+  .rt-bank svg{width:38px;height:38px}
+  .route::before{left:26px;top:30px;bottom:30px;margin:0}
+  .hubzone{grid-template-columns:1fr;padding:36px 10px 14px 56px}
+  .lane.new .family{padding:16px 14px 18px}
+  .hubs-head{gap:20px}
+  #hubs{padding-bottom:30px}
+  .mapbox{padding:12px}
+  .mapbox svg{overflow:visible}
+  .pin text{font-size:22px}
+  .pin .sub{font-size:20px;transform:translateY(9px)}
+  #map g[font-size] text{font-size:19px}
+}
+
+/* ===== Motion (play when visible; the engine script at the end sets data-mo-ready, so without JS every drawing stays complete) ===== */
+.lane.old[data-mo-ready] .flow .step .arrow{clip-path:inset(0 100% 0 0);transition:clip-path .5s ease .25s}
+.lane.old .flow .step.mo-lit .arrow{clip-path:inset(0)}
+.stepper[data-mo-ready] .rail::before{transform:scaleX(0);transform-origin:0 50%;transition:transform 1.2s ease .1s}
+.stepper.mo-in .rail::before{transform:none}
+.stepper[data-mo-ready] .rail li:first-of-type .node{transform:scale(.5);opacity:0;transition:transform .55s cubic-bezier(.3,1.55,.5,1) .25s,opacity .4s ease .25s,background-color .25s,border-color .25s,color .25s}
+.stepper.mo-in .rail li:first-of-type .node{transform:none;opacity:1}
+#map[data-mo-ready] #pk,#map[data-mo-ready] #pk2{fill-opacity:0;transition:stroke-dashoffset 1.6s ease,fill-opacity .9s ease .8s}
+#map.mo-in #pk,#map.mo-in #pk2{fill-opacity:1}
+#map[data-mo-ready] .pin.mo-drop{opacity:0;transform:translateY(-22px);transition:opacity .45s ease var(--mo-dl,0s),transform .6s cubic-bezier(.3,1.5,.5,1) var(--mo-dl,0s)}
+#map.mo-in .pin.mo-drop{opacity:1;transform:none}
+.road[data-mo-ready]::before{clip-path:inset(0 100% 0 0);transition:clip-path 1.6s ease .2s}
+@media (max-width:720px){.road[data-mo-ready]::before{clip-path:inset(0 0 100% 0)}}
+.road.mo-in::before{clip-path:inset(0)}
+[data-mo-ready] .mo-house{transform:scale(0);transform-box:fill-box;transform-origin:50% 100%;transition:transform .5s cubic-bezier(.3,1.5,.5,1) var(--mo-dl,0s)}
+svg.mo-in .mo-house{transform:none}
+/* Motion plays even when the device asks for reduced motion (Tahir, 2 Dec 2026): restate the motion transitions over the page rule above */
+@media (prefers-reduced-motion:reduce){
+[data-mo-scene] .mo-draw{transition:stroke-dashoffset var(--mo-d,1.3s) ease var(--mo-dl,0s)!important}
+[data-mo-scene] .mo-pop{transition:transform .55s cubic-bezier(.3,1.55,.5,1) var(--mo-dl,0s)!important}
+[data-mo-scene] .mo-fade{transition:opacity .6s ease var(--mo-dl,0s),transform .6s ease var(--mo-dl,0s)!important}
+[data-mo-seq]>*{transition:opacity .5s ease,transform .5s ease!important}
+.lane.old[data-mo-ready] .flow .step .arrow{transition:clip-path .5s ease .25s!important}
+.stepper[data-mo-ready] .rail li:first-of-type .node{transition:transform .55s cubic-bezier(.3,1.55,.5,1) .25s,opacity .4s ease .25s,background-color .25s,border-color .25s,color .25s!important}
+#map[data-mo-ready] #pk,#map[data-mo-ready] #pk2{transition:stroke-dashoffset 1.6s ease,fill-opacity .9s ease .8s!important}
+#map[data-mo-ready] .pin.mo-drop{transition:opacity .45s ease var(--mo-dl,0s),transform .6s cubic-bezier(.3,1.5,.5,1) var(--mo-dl,0s)!important}
+[data-mo-ready] .mo-house{transition:transform .5s cubic-bezier(.3,1.5,.5,1) var(--mo-dl,0s)!important}
+.lane.new .ops li{transition:transform .55s cubic-bezier(.3,1.55,.5,1) var(--mo-dl,0s),box-shadow .45s ease,border-color .45s ease!important}
+.lane.new .ops svg{transition:background-color .45s ease,color .45s ease,border-color .45s ease!important}
+.rail .fill{transition:width .35s ease!important}
+.pin .pb{transition:fill .3s ease!important}
+.pin .pi{transition:stroke .3s ease!important}
+}
+</style>
+</head>
+<body>
+
+<!-- Shared line icons -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="vgFarm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#52B788"/><stop offset="1" stop-color="#2D6A4F"/></linearGradient>
+    <linearGradient id="vgMid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF4E6"/><stop offset="1" stop-color="#FBE3CC"/></linearGradient>
+    <linearGradient id="vgArea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#52B788" stop-opacity=".55"/><stop offset="1" stop-color="#52B788" stop-opacity="0"/></linearGradient>
+    <symbol id="i-chain" viewBox="0 0 36 36"><rect x="3" y="12" width="17" height="12" rx="6" fill="none" stroke="currentColor" stroke-width="2.2"/><rect x="16" y="12" width="17" height="12" rx="6" fill="none" stroke="currentColor" stroke-width="2.2"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="M20 12H5m6-6-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-flow" viewBox="0 0 24 20"><path d="M2 10h17m-5-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m7.5 12.3 3 3 6-6.3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2-1-1 .9c-1.2-.5-2.3-1.6-2.8-2.8l.9-1-1-2z" fill="currentColor"/></symbol>
+    <symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4m0 0h11l-2 4 2 4H5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+
+    <!-- Lane icons: the old gap -->
+    <symbol id="i-plot" viewBox="0 0 48 48"><path d="M6 34 24 26l18 8-18 8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M15 30l18 8M20 28l18 8M10 32l18 8" stroke="currentColor" stroke-width="1.4" opacity=".6"/><path d="M24 25V12m0 5c-4 0-6-3-6-6 4 0 6 2.5 6 6zm0-2c4 0 6-3 6-6-4 0-6 2.5-6 6z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 48 48"><circle cx="24" cy="15" r="6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M24 3v3m0 18v3M12 15h3m18 0h3M15.5 6.5l2 2m13 13 2 2m0-17-2 2m-13 13-2 2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M5 38c6-3 10-3 14-1s10 2 14 0 7-2 10 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M8 44h32" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-dasharray="2 4"/></symbol>
+    <symbol id="i-debt" viewBox="0 0 48 48"><ellipse cx="20" cy="30" rx="12" ry="5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 30v5c0 2.8 5.4 5 12 5s12-2.2 12-5v-5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M30 8l8 8m0-8-8 8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M16 23l4-9 4 6 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-bankrisk" viewBox="0 0 48 48"><path d="M6 18 24 8l18 10z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M10 22v14m8-14v14m12-14v14m8-14v14M6 40h36" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="38" cy="10" r="7" fill="currentColor" opacity=".15"/><path d="M38 6v5m0 3v.01" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+
+    <!-- Lane icons: VGreen -->
+    <symbol id="i-contract" viewBox="0 0 48 48"><rect x="10" y="6" width="24" height="32" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 14h12m-12 6h12m-12 6h7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M28 34l4 4 9-10" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-cluster" viewBox="0 0 48 48"><path d="M4 30 16 24l12 6-12 6zM20 22l12-6 12 6-12 6z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M16 23v-8m0 3c-3 0-4-2-4-4 3 0 4 1.7 4 4zm16-5V6m0 3c3 0 4-2 4-4-3 0-4 1.7-4 4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 36v6m16-14v6" stroke="currentColor" stroke-width="1.6" stroke-dasharray="2 3"/></symbol>
+    <symbol id="i-hub" viewBox="0 0 48 48"><path d="M6 22 24 10l18 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 20v20h28V20" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><rect x="19" y="28" width="10" height="12" fill="none" stroke="currentColor" stroke-width="2"/><path d="M14 25h5m10 0h5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-bankok" viewBox="0 0 48 48"><path d="M6 18 24 8l18 10z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M10 22v14m8-14v14m12-14v14m8-14v14M6 40h36" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="38" cy="10" r="7" fill="var(--canvas)" stroke="currentColor" stroke-width="2"/><path d="m35 10 2 2 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+
+    <!-- Hub operation icons -->
+    <symbol id="o-wash" viewBox="0 0 24 24"><path d="M12 3s5 5.5 5 9a5 5 0 0 1-10 0c0-3.5 5-9 5-9z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+    <symbol id="o-grade" viewBox="0 0 24 24"><path d="M3 6h18l-6 7v6l-6 2v-8z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+    <symbol id="o-solar" viewBox="0 0 24 24"><path d="M3 19 7 9h14l-4 10z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9.5 9 7 19m7.5-10L12 19M5 14h14" stroke="currentColor" stroke-width="1.4"/><circle cx="5" cy="4.5" r="2" fill="currentColor"/></symbol>
+    <symbol id="o-steam" viewBox="0 0 24 24"><path d="M4 13h16v3a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 10c-1-1.5 1-2.5 0-4m4 4c-1-1.5 1-2.5 0-4m4 4c-1-1.5 1-2.5 0-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+    <symbol id="o-pulp" viewBox="0 0 24 24"><path d="M6 4h12l-2 8H8z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M10 12v3h4v-3m-2 3v2" stroke="currentColor" stroke-width="1.8"/><rect x="7" y="17" width="10" height="4" rx="1" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+    <symbol id="o-moist" viewBox="0 0 24 24"><circle cx="12" cy="13" r="8" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 13l4-4M8 5.5 6.5 3.5M16 5.5l1.5-2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="o-silo" viewBox="0 0 24 24"><path d="M6 8a6 4 0 0 1 12 0v13H6z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M6 12h12M6 16h12" stroke="currentColor" stroke-width="1.4"/></symbol>
+    <symbol id="o-oil" viewBox="0 0 24 24"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9.5 15a2.5 2.5 0 0 0 2.5 2.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+
+    <!-- Stage icons -->
+    <symbol id="s1" viewBox="0 0 36 36"><rect x="7" y="4" width="18" height="24" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M11 10h10m-10 5h10m-10 5h5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M21 27l3 3 7-8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="s2" viewBox="0 0 36 36"><path d="M3 22 12 18l9 4-9 4zM15 16l9-4 9 4-9 4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 17v-6m0 2c-2.5 0-3.5-1.6-3.5-3.2 2.4 0 3.5 1.3 3.5 3.2zM24 11V5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="s3" viewBox="0 0 36 36"><path d="M4 16 18 6l14 10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 14v16h22V14" fill="none" stroke="currentColor" stroke-width="2"/><rect x="14" y="21" width="8" height="9" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+    <symbol id="s4" viewBox="0 0 36 36"><circle cx="11" cy="11" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="25" cy="11" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 26c0-4 3-7 7-7s7 3 7 7m0 0c0-4 3-7 7-7s7 3 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M12 31h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="s5" viewBox="0 0 36 36"><path d="M4 14 18 6l14 8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M7 17v10m7-10v10m8-10v10m7-10v10M4 31h28" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  </defs>
+</svg>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="VGreen home"><img src="data:image/png;base64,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" alt="VGreen" width="123" height="44"></a>
+    <ul>
+      <li><a href="/overview/">How it works</a></li>
+      <li><a href="/hubs/">The hubs</a></li>
+      <li><a href="/farmers/">Farmers</a></li>
+      <li><a href="/processors/">Buyers</a></li>
+      <li><a href="/institutions/">Institutions</a></li>
+      <li><a href="/story/">Story</a></li>
+    </ul>
+    <a class="btn btn-green" href="#partner">Partner with us</a>
+    <button class="menu-btn" aria-label="Open menu"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ========== 1 HERO ========== -->
+<section class="hero" aria-labelledby="h1">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <div class="eyebrow">Market-led agriculture</div>
+        <h1 id="h1">The buyer is secured <em>before</em> the seed is sown.</h1>
+        <p class="lede">VGreen is building the missing middle of Pakistan's agriculture: near-farm rural enterprises, built so that farmers can own and run them. These enterprises give buyers a set quality and banks a record of each season. The buyers are national food processors, value-addition industries and exporters.</p>
+        <div class="ctas">
+          <a class="btn btn-terra" href="#partner">Partner as a lender or institution <svg><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-outline" href="#farmers">Connect as a farmer or farmer organisation (FPO) <svg><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+      <figure class="hero-photo" style="margin:0">
+        <img src="img/hero-turmeric-sorting.jpg" alt="VGreen photograph" width="1600" height="1200" fetchpriority="high">
+        
+      </figure>
+    </div>
+    <div class="impact" role="group" aria-label="VGreen network as of 2026" data-mo-scene>
+      <ul>
+        <li><i class="fic fic-farm" aria-hidden="true"><svg><use href="#s4"/></svg></i><b data-mo-count="10200">10,200</b><span>Farmers served</span><small>from 4 in 2018</small><svg class="fviz" viewBox="0 0 222 40" aria-hidden="true"><g class="mo-fade" data-mo-delay="0.4"><g fill="#52B788" fill-opacity=".62"><path d="M2.0 31a8 8 0 0 1 16 0z"/><circle cx="10.0" cy="17" r="4.6"/><path d="M19.0 31a8 8 0 0 1 16 0z"/><circle cx="27.0" cy="17" r="4.6"/><path d="M36.0 31a8 8 0 0 1 16 0z"/><circle cx="44.0" cy="17" r="4.6"/><path d="M53.0 31a8 8 0 0 1 16 0z"/><circle cx="61.0" cy="17" r="4.6"/><path d="M70.0 31a8 8 0 0 1 16 0z"/><circle cx="78.0" cy="17" r="4.6"/><path d="M87.0 31a8 8 0 0 1 16 0z"/><circle cx="95.0" cy="17" r="4.6"/><path d="M104.0 31a8 8 0 0 1 16 0z"/><circle cx="112.0" cy="17" r="4.6"/><path d="M121.0 31a8 8 0 0 1 16 0z"/><circle cx="129.0" cy="17" r="4.6"/><path d="M138.0 31a8 8 0 0 1 16 0z"/><circle cx="146.0" cy="17" r="4.6"/><path d="M155.0 31a8 8 0 0 1 16 0z"/><circle cx="163.0" cy="17" r="4.6"/><path d="M172.0 31a8 8 0 0 1 16 0z"/><circle cx="180.0" cy="17" r="4.6"/><path d="M189.0 31a8 8 0 0 1 16 0z"/><circle cx="197.0" cy="17" r="4.6"/><path d="M206.0 31a8 8 0 0 1 16 0z"/><circle cx="214.0" cy="17" r="4.6"/></g><g fill="#B7E4C7" stroke="#1F4A37" stroke-width="1.4"><path d="M10.0 40a8.5 8.5 0 0 1 17 0z"/><circle cx="18.5" cy="25.5" r="4.8"/><path d="M27.0 40a8.5 8.5 0 0 1 17 0z"/><circle cx="35.5" cy="25.5" r="4.8"/><path d="M44.0 40a8.5 8.5 0 0 1 17 0z"/><circle cx="52.5" cy="25.5" r="4.8"/><path d="M61.0 40a8.5 8.5 0 0 1 17 0z"/><circle cx="69.5" cy="25.5" r="4.8"/><path d="M78.0 40a8.5 8.5 0 0 1 17 0z"/><circle cx="86.5" cy="25.5" r="4.8"/><path d="M95.0 40a8.5 8.5 0 0 1 17 0z"/><circle cx="103.5" cy="25.5" r="4.8"/><path d="M112.0 40a8.5 8.5 0 0 1 17 0z"/><circle cx="120.5" cy="25.5" r="4.8"/><path d="M129.0 40a8.5 8.5 0 0 1 17 0z"/><circle cx="137.5" cy="25.5" r="4.8"/><path d="M146.0 40a8.5 8.5 0 0 1 17 0z"/><circle cx="154.5" cy="25.5" r="4.8"/><path d="M163.0 40a8.5 8.5 0 0 1 17 0z"/><circle cx="171.5" cy="25.5" r="4.8"/><path d="M180.0 40a8.5 8.5 0 0 1 17 0z"/><circle cx="188.5" cy="25.5" r="4.8"/><path d="M197.0 40a8.5 8.5 0 0 1 17 0z"/><circle cx="205.5" cy="25.5" r="4.8"/></g></g></svg></li>
+        <li><i class="fic fic-hub" aria-hidden="true"><svg><use href="#s3"/></svg></i><b data-mo-count="4">4</b><span>Active hubs</span><small>10 by 2030</small><svg class="fviz" viewBox="0 0 220 30" aria-hidden="true"><g data-mo-stagger="0.09" data-mo-delay="0.4"><path class="mo-pop" d="M4.0 27v-10l8-7 8 7v10z" fill="#C86D2D" stroke="#E08A2E" stroke-width="1.4" stroke-linejoin="round"/><path class="mo-pop" d="M25.4 27v-10l8-7 8 7v10z" fill="#C86D2D" stroke="#E08A2E" stroke-width="1.4" stroke-linejoin="round"/><path class="mo-pop" d="M46.8 27v-10l8-7 8 7v10z" fill="#C86D2D" stroke="#E08A2E" stroke-width="1.4" stroke-linejoin="round"/><path class="mo-pop" d="M68.2 27v-10l8-7 8 7v10z" fill="#C86D2D" stroke="#E08A2E" stroke-width="1.4" stroke-linejoin="round"/><path class="mo-pop" d="M89.6 27v-10l8-7 8 7v10z" fill="none" stroke="#E9B48A" stroke-opacity=".7" stroke-width="1.4" stroke-dasharray="3 2.4" stroke-linejoin="round"/><path class="mo-pop" d="M111.0 27v-10l8-7 8 7v10z" fill="none" stroke="#E9B48A" stroke-opacity=".7" stroke-width="1.4" stroke-dasharray="3 2.4" stroke-linejoin="round"/><path class="mo-pop" d="M132.4 27v-10l8-7 8 7v10z" fill="none" stroke="#E9B48A" stroke-opacity=".7" stroke-width="1.4" stroke-dasharray="3 2.4" stroke-linejoin="round"/><path class="mo-pop" d="M153.8 27v-10l8-7 8 7v10z" fill="none" stroke="#E9B48A" stroke-opacity=".7" stroke-width="1.4" stroke-dasharray="3 2.4" stroke-linejoin="round"/><path class="mo-pop" d="M175.2 27v-10l8-7 8 7v10z" fill="none" stroke="#E9B48A" stroke-opacity=".7" stroke-width="1.4" stroke-dasharray="3 2.4" stroke-linejoin="round"/><path class="mo-pop" d="M196.6 27v-10l8-7 8 7v10z" fill="none" stroke="#E9B48A" stroke-opacity=".7" stroke-width="1.4" stroke-dasharray="3 2.4" stroke-linejoin="round"/></g></svg></li>
+        <li><i class="fic fic-clu" aria-hidden="true"><svg><use href="#s2"/></svg></i><b data-mo-count="18">18</b><span>Clusters</span><small>in 15 districts</small><svg class="fviz" viewBox="0 0 230 32" aria-hidden="true"><g data-mo-stagger="0.04" data-mo-delay="0.5"><path class="mo-pop" d="M2.0 10l11-6 11 6-11 6z" fill="#52B788" stroke="#B7E4C7" stroke-width="1"/><path class="mo-pop" d="M26.2 10l11-6 11 6-11 6z" fill="#74A98A" stroke="#B7E4C7" stroke-width="1"/><path class="mo-pop" d="M50.4 10l11-6 11 6-11 6z" fill="#52B788" stroke="#B7E4C7" stroke-width="1"/><path class="mo-pop" d="M74.6 10l11-6 11 6-11 6z" fill="#74A98A" stroke="#B7E4C7" stroke-width="1"/><path class="mo-pop" d="M98.8 10l11-6 11 6-11 6z" fill="#52B788" stroke="#B7E4C7" stroke-width="1"/><path class="mo-pop" d="M123.0 10l11-6 11 6-11 6z" fill="#74A98A" stroke="#B7E4C7" stroke-width="1"/><path class="mo-pop" d="M147.2 10l11-6 11 6-11 6z" fill="#52B788" stroke="#B7E4C7" stroke-width="1"/><path class="mo-pop" d="M171.4 10l11-6 11 6-11 6z" fill="#74A98A" stroke="#B7E4C7" stroke-width="1"/><path class="mo-pop" d="M195.6 10l11-6 11 6-11 6z" fill="#52B788" stroke="#B7E4C7" stroke-width="1"/><path class="mo-pop" d="M14.0 25l11-6 11 6-11 6z" fill="#74A98A" stroke="#B7E4C7" stroke-width="1"/><path class="mo-pop" d="M38.2 25l11-6 11 6-11 6z" fill="#52B788" stroke="#B7E4C7" stroke-width="1"/><path class="mo-pop" d="M62.4 25l11-6 11 6-11 6z" fill="#74A98A" stroke="#B7E4C7" stroke-width="1"/><path class="mo-pop" d="M86.6 25l11-6 11 6-11 6z" fill="#52B788" stroke="#B7E4C7" stroke-width="1"/><path class="mo-pop" d="M110.8 25l11-6 11 6-11 6z" fill="#74A98A" stroke="#B7E4C7" stroke-width="1"/><path class="mo-pop" d="M135.0 25l11-6 11 6-11 6z" fill="#52B788" stroke="#B7E4C7" stroke-width="1"/><path class="mo-pop" d="M159.2 25l11-6 11 6-11 6z" fill="#74A98A" stroke="#B7E4C7" stroke-width="1"/><path class="mo-pop" d="M183.4 25l11-6 11 6-11 6z" fill="#52B788" stroke="#B7E4C7" stroke-width="1"/><path class="mo-pop" d="M207.6 25l11-6 11 6-11 6z" fill="#74A98A" stroke="#B7E4C7" stroke-width="1"/></g></svg></li>
+        <li><i class="fic fic-vc" aria-hidden="true"><svg><use href="#i-chain"/></svg></i><b data-mo-count="11">11</b><span>Value chains</span><small>8 running, 3 in development</small><svg class="fviz" viewBox="0 0 220 22" aria-hidden="true"><g data-mo-stagger="0.07" data-mo-delay="0.6"><circle class="mo-pop" cx="8.0" cy="11" r="6.6" fill="#E08A2E" stroke="#FFF4E0" stroke-width="1.4"/><circle class="mo-pop" cx="28.4" cy="11" r="6.6" fill="#E08A2E" stroke="#FFF4E0" stroke-width="1.4"/><circle class="mo-pop" cx="48.8" cy="11" r="6.6" fill="#E08A2E" stroke="#FFF4E0" stroke-width="1.4"/><circle class="mo-pop" cx="69.2" cy="11" r="6.6" fill="#E08A2E" stroke="#FFF4E0" stroke-width="1.4"/><circle class="mo-pop" cx="89.6" cy="11" r="6.6" fill="#E08A2E" stroke="#FFF4E0" stroke-width="1.4"/><circle class="mo-pop" cx="110.0" cy="11" r="6.6" fill="#E08A2E" stroke="#FFF4E0" stroke-width="1.4"/><circle class="mo-pop" cx="130.4" cy="11" r="6.6" fill="#E08A2E" stroke="#FFF4E0" stroke-width="1.4"/><circle class="mo-pop" cx="150.8" cy="11" r="6.6" fill="#E08A2E" stroke="#FFF4E0" stroke-width="1.4"/><circle class="mo-pop" cx="171.2" cy="11" r="6" fill="none" stroke="#E9B48A" stroke-width="1.6" stroke-dasharray="3 2.6"/><circle class="mo-pop" cx="191.6" cy="11" r="6" fill="none" stroke="#E9B48A" stroke-width="1.6" stroke-dasharray="3 2.6"/><circle class="mo-pop" cx="212.0" cy="11" r="6" fill="none" stroke="#E9B48A" stroke-width="1.6" stroke-dasharray="3 2.6"/></g></svg></li>
+      </ul>
+    </div>
+    <p class="asof">Network figures as of 2026. The farmer figure counts every farmer VGreen has served, including farmers outside the clusters.</p>
+  </div>
+</section>
+
+<!-- ========== 2 MISSING MIDDLE ========== -->
+<section class="sand" id="why" aria-labelledby="h-why" style="margin-top:60px">
+  <div class="wrap">
+    <div class="mm-head">
+      <div>
+        <div class="eyebrow">Why VGreen exists: the missing middle</div>
+        <h2 id="h-why">From too big and too far, to near and small.</h2>
+      </div>
+      <p>Pakistan's post-harvest facilities have been too big, too few and too far from the smallholder. Without storage nearby, farmers must sell at a low price straight after harvest. This is a distress sale. Distant factories also run below capacity. VGreen does the opposite. It builds small hubs near the farm. Each hub serves the clusters of farms around it and is designed to stop the loss at the point where they lose the most value.</p>
+    </div>
+
+    <div class="lanes">
+      <!-- Lane A: the old gap -->
+      <div class="lane old" aria-label="The Old Gap" data-mo-scene>
+        <div class="lane-title"><span class="tag tag-old">Without a hub</span><h3>Scattered, and hard to lend to</h3></div>
+        <ol class="flow" style="list-style:none;margin:0;padding:0" data-mo-seq="0.45">
+          <li class="step"><div class="ic"><svg><use href="#i-plot"/></svg></div><h4>Smallholder farm</h4><svg class="arrow"><use href="#i-flow"/></svg></li>
+          <li class="step"><div class="ic"><svg><use href="#i-sun"/></svg></div><h4>Open-sky drying and distress sale</h4><svg class="arrow"><use href="#i-flow"/></svg></li>
+          <li class="step"><div class="ic"><svg><use href="#i-debt"/></svg></div><h4>Post-harvest loss and informal debt</h4><svg class="arrow"><use href="#i-flow"/></svg></li>
+          <li class="step"><div class="ic"><svg><use href="#i-bankrisk"/></svg></div><h4>High risk for banks and buyers</h4></li>
+        </ol>
+      </div>
+
+      <!-- Lane B: the VGreen missing middle -->
+      <div class="lane new" aria-label="The VGreen Missing Middle" data-mo-scene>
+        <div class="lane-title"><span class="tag tag-new">With a VGreen hub</span><h3>Infrastructure-led, with finance built in</h3></div>
+        <div class="route">
+        <div class="rt rt-farm" aria-hidden="true"><svg viewBox="-24 -24 48 48"><path d="M0 18v-36m0 11c-11 0-16-8-16-16 10 0 16 6 16 16zm0-5c11 0 16-8 16-16-10 0-16 6-16 16z"/></svg></div>
+        <div class="split hubzone" style="margin-top:0">
+          <span class="hz-badge" aria-hidden="true"><svg><use href="#i-hub"/></svg></span>
+          <div class="family">
+            <h4>Horticulture and spices</h4>
+            <div class="crops">Tomato · Chilli · Turmeric · Onion</div>
+            <ul class="ops" data-mo-stagger="0.08" data-mo-delay="1.6">
+              <li class="mo-pop"><svg><use href="#o-wash"/></svg>Washing</li>
+              <li class="mo-pop"><svg><use href="#o-grade"/></svg>Grading</li>
+              <li class="mo-pop"><svg><use href="#o-solar"/></svg>Solar dehydration</li>
+              <li class="mo-pop"><svg><use href="#o-steam"/></svg>Blanching</li>
+              <li class="mo-pop"><svg><use href="#o-pulp"/></svg>Paste and pulp extraction</li>
+            </ul>
+          </div>
+          <div class="family">
+            <h4>Grains and oilseeds</h4>
+            <div class="crops">The hub dries and stores the grain and oilseed, so farmers do not sell the crop raw and wet.</div>
+            <ul class="ops" data-mo-stagger="0.08" data-mo-delay="2.0">
+              <li class="mo-pop"><svg><use href="#o-moist"/></svg>Moisture control</li>
+              <li class="mo-pop"><svg><use href="#o-silo"/></svg>Silos</li>
+              <li class="mo-pop"><svg><use href="#o-oil"/></svg>Near-farm cold-pressed oil extraction</li>
+            </ul>
+          </div>
+        </div>
+        <div class="rt rt-bank" aria-hidden="true"><svg><use href="#i-bankok"/></svg></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 3 HOW IT WORKS: 5-STAGE LOOP ========== -->
+<section id="how" aria-labelledby="h-how">
+  <div class="wrap">
+    <div class="loop-head">
+      <div class="eyebrow">How it works</div>
+      <h2 id="h-how">From buyer demand to collateral a bank can lend against.</h2>
+      <p>The model has 5 stages, in the order they happen. CropSight, VGreen's digital record from plot to hub, records each acre, grade and payment, season by season.</p>
+    </div>
+
+    <div class="stepper" data-mo-scene>
+      <ol class="rail" role="tablist" aria-label="The 5 stages">
+        <span class="fill" aria-hidden="true"></span>
+      </ol>
+      <div class="panel" role="tabpanel" aria-live="polite">
+        <div class="panel-body">
+          <div class="k"></div>
+          <h3></h3>
+          <p></p>
+          <ul></ul>
+          <div class="panel-nav">
+            <button class="prev" aria-label="Previous stage"><svg><use href="#i-left"/></svg></button>
+            <button class="next" aria-label="Next stage"><svg><use href="#i-arrow"/></svg></button>
+          </div>
+        </div>
+        <div class="panel-art"></div>
+      </div>
+      <div class="loopback desk"><svg viewBox="0 0 40 24"><path d="M36 6v6a6 6 0 0 1-6 6H6m5-5-5 5 5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>After stage 5, the next season begins at stage 1.</div>
+      <ol class="acc"></ol>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 4 THE HUBS ========== -->
+<section class="sand" id="hubs" aria-labelledby="h-hubs">
+  <div class="wrap">
+    <div class="mm-head hubs-head">
+      <div>
+        <div class="eyebrow">The hubs</div>
+        <h2 id="h-hubs">A living blueprint for rural enterprise.</h2>
+      </div>
+      <p class="quote">VGreen is testing a different way of owning a rural enterprise at each of its 4 hubs. Together, the hubs test how a rural enterprise in Pakistan can be owned and run.</p>
+    </div>
+
+    <div class="hubs-grid">
+      <div class="mapbox">
+        <svg id="map" data-mo-scene viewBox="0 0 560 520" role="img" aria-label="Map of Pakistan showing the 4 VGreen hubs: Tando Allahyar and Badin in Sindh, Phool Nagar in Punjab and Skardu in Gilgit-Baltistan">
+          <defs>
+            <pattern id="furrow" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(-28)"><path d="M0 5h10" stroke="#2D6A4F" stroke-opacity=".13" stroke-width="1.2"/></pattern>
+            <linearGradient id="landG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D8F3DC"/><stop offset="1" stop-color="#B7E4C7"/></linearGradient>
+          </defs>
+          <path id="pk" class="mo-draw" style="--mo-d:1.6s" fill="url(#landG)" stroke="#2D6A4F" stroke-width="2.4" stroke-linejoin="round"/>
+          <path id="pk2" fill="url(#furrow)" stroke="none"/>
+          <g id="links" fill="none" stroke="#C86D2D" stroke-width="2.4" stroke-dasharray="7 6" stroke-linecap="round" opacity=".85"></g>
+          <g id="mapdots"></g>
+          <g id="pins"></g>
+          <g transform="translate(520 330)" fill="var(--ink-2)" font-family="var(--sans)" font-size="13.5" font-weight="700"><path d="M0 -26v20" stroke="var(--ink-2)" stroke-width="1.6"/><path d="M-5 -18 0 -28l5 10" fill="none" stroke="var(--ink-2)" stroke-width="1.6"/><text x="-4" y="10">N</text></g>
+        </svg>
+        <p class="map-note">The map is a simplified outline and is not to scale. Select a pin or a card.</p>
+      </div>
+
+      <div class="cards" id="hubcards"></div>
+    </div>
+
+    <div class="models">
+      <h3>4 hubs, 4 ownership structures, 1 function.</h3>
+      <p>The cards below describe each hub by how it is owned. What the hubs share is the function: they grade, dry, trace and contract the crop close to the farm.</p>
+      <div class="model-row">
+        <div class="model"><svg viewBox="0 0 64 64"><path d="M8 30 32 14l24 16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 27v25h36V27" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M26 52V38h12v14" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="48" cy="14" r="7" fill="var(--terra)"/><path d="M45 14h6m-3-3v6" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg><h4>VGreen-built and now majority-owned by farmers</h4><p>VGreen built this hub and owned it at first. Farmers now own the majority of it and use it. Buyers who want a set quality sign their contracts through it.</p></div>
+        <div class="model"><svg viewBox="0 0 64 64"><path d="M6 46 32 34l26 12-26 12z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path d="M20 38V26l12-8 12 8v12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path d="M10 20c4-6 12-6 14 0" fill="none" stroke="var(--terra)" stroke-width="2.4" stroke-linecap="round"/><path d="M24 20l-3-3m3 3-4 1" stroke="var(--terra)" stroke-width="2.4" stroke-linecap="round"/></svg><h4>Farmer land, VGreen-built</h4><p>Farmers contributed the land as equity. VGreen built the structure.</p></div>
+        <div class="model"><svg viewBox="0 0 64 64"><circle cx="20" cy="20" r="6" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="44" cy="20" r="6" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="32" cy="14" r="6" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M10 40c0-6 4-10 10-10m24 0c6 0 10 4 10 10M22 36c0-6 4-10 10-10s10 4 10 10" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><rect x="20" y="44" width="24" height="12" rx="3" fill="var(--terra)"/></svg><h4>Farmer-pooled</h4><p>Farmers pooled their land and money to build this hub. VGreen came in as mediator and operator. It runs the hub at the farmers' invitation.</p></div>
+        <div class="model"><svg viewBox="0 0 64 64"><circle cx="32" cy="16" r="7" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M18 40c0-8 6-13 14-13s14 5 14 13" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M14 54h36" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M24 54V46h16v8" fill="none" stroke="var(--terra)" stroke-width="2.4"/></svg><h4>Single-farmer enterprise</h4><p>1 farmer built it step by step with his own capital. It is growing into a rural small and medium enterprise (SME).</p></div>
+      </div>
+      <div class="fifth" style="margin-top:20px"><svg><use href="#i-flag"/></svg><div><b style="color:var(--ink)">The 5th hub, for oilseed (canola), is being set up.</b> It will be counted once it has completed 1 full season, from sowing to payment.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 5 ROADMAP ========== -->
+<section id="next" aria-labelledby="h-next">
+  <div class="wrap">
+    <div class="eyebrow">What we aim to build</div>
+    <h2 id="h-next">The road to hub 10.</h2>
+    <p class="lede" style="margin-top:18px">3 milestones lie between the 4 hubs running in 2026 and VGreen's target of 10 hubs by 2030.</p>
+    <div class="road" data-mo-scene>
+      <article class="ms">
+        <span class="dot mo-pop" data-mo-delay="0.1">1</span>
+        <div class="k">Milestone 1</div>
+        <h3>The 5th hub: oilseed</h3>
+        <p>The 5th hub will store canola near the farm and press its oil for Pakistan's edible oil value chain.</p>
+        <svg class="art" data-art="oil" viewBox="0 0 300 120" aria-hidden="true"><path d="M10 104h280" stroke="#CFC6B5" stroke-width="2"/><path d="M30 104V64a16 10 0 0 1 32 0v40z" fill="url(#vgMid)" stroke="#C86D2D" stroke-width="2"/><path d="M30 76h32M30 90h32" stroke="#E2B78E" stroke-width="2"/><path d="M80 104V58l40-26 40 26v46z" fill="url(#vgMid)" stroke="#C86D2D" stroke-width="2" stroke-linejoin="round"/><path d="M74 61l46-30 46 30" fill="none" stroke="#C86D2D" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><rect x="108" y="76" width="24" height="28" rx="2" fill="#1B4332"/><path d="M180 104c4-30 6-50 10-60m10 60c2-18 6-34 14-44m-48 44c-2-16 0-30 6-40" fill="none" stroke="#2D6A4F" stroke-width="2" stroke-linecap="round"/><circle cx="190" cy="44" r="4" fill="#E1B83A"/><circle cx="214" cy="60" r="4" fill="#E1B83A"/><circle cx="172" cy="64" r="4" fill="#E1B83A"/><path d="M246 14s17 19 17 31a17 17 0 0 1-34 0c0-12 17-31 17-31z" fill="#C86D2D"/><path d="M240 48a7 7 0 0 0 7 7" fill="none" stroke="#FFF4E6" stroke-width="2.2" stroke-linecap="round"/><path d="M241 84h10v6l6 5v9h-22v-9l6-5z" fill="#1B4332" stroke="#1B4332" stroke-width="1.6" stroke-linejoin="round"/><path d="M236 99h20v4h-20z" fill="#E08A2E"/><circle class="m-drip" cx="246" cy="66" r="3.2" fill="#E08A2E" opacity="0"/></svg>
+        <span class="status">Being set up</span>
+      </article>
+      <article class="ms">
+        <span class="dot mo-pop" data-mo-delay="0.8">2</span>
+        <div class="k">Milestone 2</div>
+        <h3>CropSight traceability</h3>
+        <p>CropSight is a digital record from plot to hub. The aim is that banks, development finance institutions (DFIs) and buyers can see each acre, grade and payment.</p>
+        <svg class="art" data-art="crop" viewBox="0 0 300 120" aria-hidden="true"><path d="M14 36 44 22l30 14-30 14z" fill="url(#vgFarm)" opacity=".45"/><path d="M14 64 44 50l30 14-30 14z" fill="url(#vgFarm)" opacity=".7"/><path d="M14 92 44 78l30 14-30 14z" fill="url(#vgFarm)"/><path d="M26 92l18 8M34 88l18 8" stroke="#B7E4C7" stroke-width="1.4" stroke-linecap="round"/><path d="M80 64h112" stroke="#E9C9A6" stroke-width="5" stroke-dasharray="10 7" stroke-linecap="round"/><rect x="200" y="22" width="86" height="84" rx="10" fill="#1B4332"/><path class="m-row" d="M214 44h58M214 60h58M214 76h40" stroke="#E9B48A" stroke-width="2.4" stroke-linecap="round"/><circle cx="264" cy="92" r="9" fill="#C86D2D"/><path d="m259 92 4 4 7-8" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><g class="m-dots"><circle cx="80" cy="64" r="5.5" fill="#E08A2E" stroke="#FFF4E0" stroke-width="1.4"/><circle cx="80" cy="64" r="5.5" fill="#E08A2E" stroke="#FFF4E0" stroke-width="1.4"/><circle cx="80" cy="64" r="5.5" fill="#E08A2E" stroke="#FFF4E0" stroke-width="1.4"/></g></svg>
+        <span class="status">Operational for farm tracking and crop monitoring</span>
+      </article>
+      <article class="ms goal">
+        <span class="dot mo-pop" data-mo-delay="1.5">10</span>
+        <div class="k">Milestone 3 · by 2030</div>
+        <h3>Hub 10: a national blueprint</h3>
+        <p>The aim is a model that repeats across Pakistan, in which rural communities own and govern their enterprise, with the same access to finance and markets as an enterprise in a city.</p>
+        <svg class="art" data-mo-scene data-art="road" viewBox="0 0 300 120" aria-hidden="true"><path d="M8 100h284" stroke="#E9D8B8" stroke-opacity=".5" stroke-width="2"/><path class="mo-house" style="--mo-dl:0.30s" d="M12 100V88l12-9 12 9v12z" fill="#E9B48A" stroke="#E9B48A" stroke-width="1.8" stroke-linejoin="round"/><path class="mo-house" style="--mo-dl:0.39s" d="M40 100V88l12-9 12 9v12z" fill="#E9B48A" stroke="#E9B48A" stroke-width="1.8" stroke-linejoin="round"/><path class="mo-house" style="--mo-dl:0.48s" d="M68 100V88l12-9 12 9v12z" fill="#E9B48A" stroke="#E9B48A" stroke-width="1.8" stroke-linejoin="round"/><path class="mo-house" style="--mo-dl:0.57s" d="M96 100V88l12-9 12 9v12z" fill="#E9B48A" stroke="#E9B48A" stroke-width="1.8" stroke-linejoin="round"/><path class="mo-house" style="--mo-dl:0.66s" d="M124 100V88l12-9 12 9v12z" fill="none" stroke="#E9D8B8" stroke-opacity=".75" stroke-width="1.8" stroke-dasharray="4 3" stroke-linejoin="round"/><path class="mo-house" style="--mo-dl:0.75s" d="M152 100V88l12-9 12 9v12z" fill="none" stroke="#E9D8B8" stroke-opacity=".75" stroke-width="1.8" stroke-dasharray="4 3" stroke-linejoin="round"/><path class="mo-house" style="--mo-dl:0.84s" d="M180 100V88l12-9 12 9v12z" fill="none" stroke="#E9D8B8" stroke-opacity=".75" stroke-width="1.8" stroke-dasharray="4 3" stroke-linejoin="round"/><path class="mo-house" style="--mo-dl:0.93s" d="M208 100V88l12-9 12 9v12z" fill="none" stroke="#E9D8B8" stroke-opacity=".75" stroke-width="1.8" stroke-dasharray="4 3" stroke-linejoin="round"/><path class="mo-house" style="--mo-dl:1.02s" d="M236 100V88l12-9 12 9v12z" fill="none" stroke="#E9D8B8" stroke-opacity=".75" stroke-width="1.8" stroke-dasharray="4 3" stroke-linejoin="round"/><path class="mo-house" style="--mo-dl:1.25s" d="M264 100V82l14-11 14 11v18z" fill="#C86D2D" stroke="#E08A2E" stroke-width="1.8" stroke-linejoin="round"/><path id="hubarc" d="M24 70C80 20 200 10 278 60" fill="none" stroke="#E9B48A" stroke-opacity=".8" stroke-width="2" stroke-dasharray="3 6" stroke-linecap="round"/><circle class="m-trav" r="5.5" fill="#E08A2E" stroke="#FFF4E0" stroke-width="1.6" cx="278" cy="60" opacity="0"/></svg>
+        <span class="status">Target: 10 hubs by 2030</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 6 PATHWAYS ========== -->
+<section class="sand" id="partner" aria-labelledby="h-paths">
+  <div class="wrap">
+    <div class="eyebrow">Work with VGreen</div>
+    <h2 id="h-paths">2 doors, 1 network.</h2>
+    <div class="paths">
+      <div class="path inst">
+        <div class="k" style="color:#E9B48A">Banks, DFIs and development partners</div>
+        <h3>Put working capital where the crop is already contracted.</h3>
+        <p>This door is for working capital and blended finance in rural value chains that have a buyer, a hub and a CropSight record behind them.</p>
+        <ul>
+          <li><svg><use href="#i-check"/></svg>The buyer contract is signed before sowing.</li>
+          <li><svg><use href="#i-check"/></svg>Each lot is graded and recorded from field to delivery.</li>
+          <li><svg><use href="#i-check"/></svg>VGreen has run 15 crop cycles since 2018.</li>
+        </ul>
+        <div class="act">
+          <a class="btn btn-terra" href="mailto:partner@vgreen.com.pk">Contact the partner desk <svg><use href="#i-arrow"/></svg></a>
+          <span class="contact"><a href="mailto:partner@vgreen.com.pk">partner@vgreen.com.pk</a> · +92 300 5003041</span>
+        </div>
+      </div>
+      <div class="path farm" id="farmers">
+        <div class="k">Farmers and FPOs</div>
+        <h3>Grow for a buyer agreed before sowing.</h3>
+        <p>Join a crop cluster near you. Price, grades and the delivery date are agreed before you sow.</p>
+        <ul>
+          <li><svg><use href="#i-check"/></svg>Join a crop cluster with your neighbours.</li>
+          <li><svg><use href="#i-check"/></svg>Sell to a buyer agreed before sowing.</li>
+          <li><svg><use href="#i-check"/></svg>Speak to your nearest hub in-charge.</li>
+        </ul>
+        <div class="act">
+          <a class="btn btn-outline" href="#hubs">Find your hub in-charge <svg><use href="#i-arrow"/></svg></a>
+          <span class="contact"><a href="mailto:kisan@vgreen.com.pk">kisan@vgreen.com.pk</a></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="ground" id="story">
+      <img class="seal" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJgAAACYCAMAAAAvHNATAAAAwFBMVEUsolfp0qfgpmWf17FnlZHa59brkDf/0NCZqq7/+/C318NHZHtCW4JWq3W5vcIocmDlvYVdwH4/ZIBfwIH++ewTmkM1U3kOmD0AAADuiy43U4D//v3O59EuS3T/9+oqo1SttbhEWnrtl0RQtXNNZ4ZxxI2p2bdxhpj/+e7R2NHl6NbW8tsnmlD/+e655MX/+vBJqmtsuYWVqK7/9+pXdYuW1ar//9aHl6Xs7OJne5F0k5qDyZqsxbj//7EKjTm6yMOhg92aAAAAQHRSTlP/////////Bf+9//////////////7///8A//8F//8n////////////cv////9S/9P///+L//8I////////A///YancYgAACTtJREFUeNrtnGtb4joQgKOAy6q7ey5po6Wl1N4ESrkIchH1//+r03szaVpoQcmHM88+2sViX2cmM5NJCHpgpdcLvvQDmeIvl2n4nPSZUBCHqz+Z4G+UyaTPIUMFrNfnKf5mmT6/FtAKGnv5iS8gP1+qNPbee3iZ4gvJ9OWh984HC3T5jC8ozxFCEez1oX9RroCsH0AUwH48TPDFZRJgMGC9h2csgDxn1kSpvoTgCsl+0GC93gQLIpMkoEVg7+99LIz0398zsFdRDBkb8zUFC+IqFkheogGAhONKyCKwqVhg0xjsh2gKC1X24wH1Xvs/RQP72X/toZ5II5JKAKjXn4oHNu330MMECyiTwMcuDNYpSUzogsmoM7q6DuSKm5guBxZQPT3dPN48PokFFmA93tw8BlIC1ruQup4eU+GC9dBlggXFxQebootz8cEwujiXWGA3QoKNrh/F1NhfT2KCMQoTB+xKWLDH/8Fq+tiTqBr7H6ymqNc3YoJ1rkSN/FdQZRcE66h+a7Vq+b4a//dahCTe8Vu7XxIJRSKeuRKkuvBtXZKQlAr6aCcD8+miYL4ZqCoCC/VFgQE3+3Ywde5FNCQxZHRlpgMgnLhdBszRP4gkxZqKJPIylA/N6wZgancAZFhFAO783f2MX51LERYFJgEwPPorMWcdsM87QzYoWajlXHvXAOJGr/5NMhgpYwNg0Vy8tEVQZsqBJdNifZZ70s4wqDsNY0NzSUBlEgSrlJIb9zIEW5T+gu4S3KlFCjNpzzorGN5CsuVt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" alt="" width="76" height="76">
+      <p><b>Vital Green (Private) Limited</b> (VGreen) was incorporated in 2019. Vital Agri Nutrients has provided capital to VGreen since incorporation in 2019. Descon Holdings Limited (Agri Ventures) provided growth capital in 2021. VGreen earns its own revenue from the services it provides.</p>
+      <div class="holders"><span>Vital Agri Nutrients</span><span>Descon Holdings Limited (Agri Ventures)</span></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="logo" href="#top"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQwAAABgCAMAAADfE7w0AAAAwFBMVEUAAAAUm0MNmDz3/fg0Unjv/PPujC6T0Kjb9eFTs3Sv8rBwsY1xxY3S8Nd+/n655Mexs7I2U4Cv5+FRbYd0dnmm2rbioFpGW3i44cWGsKQpZHZttW1srKoA/wB////n1amPqqpzlpZZc4gEfAS10sZr4aaj0bOJpKUA///3+rdYwntodZxuk5Orr8xZb4gXejvhz6Lnq+cAAP9EYXn//wAAqgA5UXgVFX9/f////3/nvYT/tLTbrnL/AAD/f38/v3/KHO0TAAAAQHRSTlMA/f0S/Fz97Z79BfT40gLVBf0K8ASr8+qk6gkDCQEC4p+oqwJcBFpjAQf/E2MRaP6xBAGqAQOoAgIC4QOsAQIEwlYcigAAEhpJREFUeNrtXIl22ziyBVBGwE0STcm2bNmO4zjOnk4v09M9b5b//6spLASqQFDe+p13XqsxE3diQSR4UXVrBYX43xgA4lpXCxyVhkFAIw53DP8GXb3+fmrH6++Ih4DDxUJA9fr09FUYp68X+mDRQDmo/vGKjFOx0HCYaABAdfqKgfHqdAG/HCJvwEeovr/Kxz8rOETZANCvJ1ggbxwibcD/5EoS0EDRWB4gYRQEA8fr6uD0BC3J4rQIxj/+AoOyxsFR6B4wFiCWf4ERJUMcnmRUc2DovySDSsbmYEwqPADG94PgT/iAKQsc75rdZQ+zanIALihKxNXOp3Pc2Ak953T96cGwGGA0glmt1cm2qjCPs9Fld/z1nzyKR6m4QLVYmLaWftRdJcr++Pc/PRZv8cmNBULhcD+OzqFHCj0txWn/P6xhGpvHrPgnazNA9NDoylgIPBjKycYKP9PVPydYiI9elJzdgeW1He6f++Furpf56GGYfgl/t1kuC3OL8rxculXAA2iUFweCfdHxBGa8NUqFhcALhYfEQMHxOq30RyiG8LsG9iAxi9IV5MT1mK2eTH2bf/PyK3zeXLix2czA1eCv46SL4euA/96A7ohESKcs0oEBv+vF61PCnZW/LpSGKMNhkbDMrPP5SNaaLRN6/FOY6CfTmUO4KLm5aBji52dkrM+HAhr9AJe3ZNLZ2Z11rmqmH9KLiAmKYOGww0JhubPHBS/MZKw0OLBzKHq76AontHU22q7rWhOf0VszvHI3mYmj67awS0Jh0XHXdP/Dv2l7e3L37fqIjNv7gqLgVb4csVniEqpPKskDAwM9sKVlDqwgLdDaVmD3BKpVJydDof3Z2gVNborM3NUB7OnoNKLr5cdi1s1OPDIjLS3tNRdWscdhrZ85YXeHlj3nTYHTGnHPEFvjpKpWSTnI03kwwo4JfzH7l6p1E1WOBv6ys+JBBLKBxhkp5floAiBCbi04Egc40PxVykMZHZegF63kcmyv1Rla47o4ow/a3k/0BEXyhgHWwmXVqRGGMhgWB6uc//odibMfdWoiGP6nWRA08L8apys5u93SSkbjb2FqNV65ONOMUQA4y0eMn/IijXCkGtcAcdePj4+P1m/E3zMwkCqZ9Bx/E3o1bmvwMRhneBZA8T2BndsW4XVqbgOVqheR6SzfGL9KJUtfss9QYzoAxpmjzCvCYAkMJ57gxUJyLMJ0e/cRDTBs29cTPfkAn/MZVknohuRg2D1b4V0q70roTkm2ilGi0nPE9YDbQhnBKBGNqrGwbXPPbVmTkgq69aAh1otasU/oUpRc6U0Iuge33YkQsrQDOFo5ToJxiw7GqHJKEh8j7YQXSiukGMY22oyIMTRk+pbdHS8auG6j5h9wBAOhGxzG++ZFU/8Wwu7NqKlFw/ln6LvdHnNGyAwr3K2dDoXPzy7dpSUljfh0tdV+XOai9XRZWS7wgqHYw8dlBJX3nCg+LsGkj5WScqoqHozh0m0J+XyiTiNnAFR14cO0QRaNsBfwnmvBHfzG6TMxhgXkG4AJ91bjE3VmhWYUrT1K+zXCsaqD0hvYDV6pgvjIqBwqUYL7YXADLb1IxVSvuOedRotjZmmFOoEWDE/3xQkjGq0PnjZiuGX8yCm0F3drCsZ641VVJRaXxjmF1g9Ex9QKeoQJWaOBLVm1AwFdJxwysru7jlWUK6FrJZV6GAwBI8R7p6Ka/K3xWp2YNQPDD292cP03lBOO1o24JLZEcLv6M9pJqSIBBjIWzdA0gyPujd+yIBo2cDPjrngFMdjOg6OybpgiqobLsdstJSVZlVNesCZgqWU0j0W7miSjilKc4UxcJdToYM4+nrG9v4FLgkVGn18A4sb766xQgf11roUNNfyWjXvowVDJKi6q0YzpalUTN9banqrODeRkD4OfMc6ccMBETbRJlxph4td0vzLVJpoL6m0zd/BkncjTGRswjMw6ns9rYEV31Ao0A8No72Pid66GxGx2b7YCTA7BjDtejTOJ4Sj6ZybwNzPlSXIS6aB1D17Ve0aRqCd99E+BEIoVG20vnpDFa0CzZGB0VEPryj1hkvoF8a6uRFA5L2cYN3VKMs/W8guGW2m0LlC70YG3yM5imNN2+Wi3XkuSk+PuhBPTkkYxNxANxnEC4+iNT3d7s8/CEvwocNy42rriuRb0PemWyRMBhuxAy9J/kHwFp0HUa3e36Izjl3wEo0ONaLuqSlMB3F4wpwZNn8ZAt1aMQ5zMIhYDvOEBih5FY4B7bne36NkSS4I2CZoMDEMF3YGRCMbecUND9Sg2jjQWUrEnNFU5b7MbVTV6fWYmx4oJ6uD+ypF8PWk5B50xDAqxA0O852HpPfgVo+lfZ674hd2UqHHoYmAmlPtoW/pEKHzEIXDw9wy6bRQjJHTD3aIOXbimWeYpmwYrNZ4HRjAQtd0ufJbNFQkMGdT6wk4dBCUs90OHDCJVBqTLG/C++uVP98wHOXuPVreiPoYyWSwzWAKVqggG/hv924b5+riiqLYLTs31YqaLAW/JwWhn2wmTVodHdl6YD+r1InrC7sc25P6YM4Gx653fv43gdmZtdXCRqYkoqEmSjO0jwXB8blTuPYo9YKSYYDVbrgNxl5wZGy+kNH3wTOOTyFXwJn4auGi8caKBQcY3Jhit3fmKg8HXsRH6XFFvZisIGDIHY+BgdJQybLwwW95u2cxqNnkcwIgAn6flwr99dBOd4FXMWbTJmjgwgm/KiBVzn5tLJ3eS6iBDI+RxJDOtiTMyMJyLFgl0wR4Rv9qLPZIhaZA3D4amYEiq1Y1n7wkYKQLxaPwKX3vLP2vmZNzCZ/Qyg58x0l5XNWkHkbwNiWKVC7YNiek4GJhqINakqzriSdn9HmJtYA8Y9iZo0a7cNMyrwQSM5NBaMJYpa3WSPC8CRnQ1jqMXigj1w5rTp3dLDPeQVz5n57Ke/wnJ0agnNRAwJmoCInkB1ukyJGJ1pu5jAx/7/iOIH7/uAeOTI0W0027XP8AUDJX4nEiGOEnUSsD4lwheaMxauDD0DSOSsx8vPtgnXtD417IwOkHLxhcwqizhYvaCMYy+stcoaDPJ4BWWeckgM3U+VRPG4pKBoYZUBcmw44zFrpuplnwJ/ipNlagQwvsSkSYU6DdkwaLWzJr4tMsoCZik4GC4QD8O2HyYAQPdazLOv4hdWTICZ5Dg4YQGKAkM+C1Faw6S9Qnc3WR21UvhLop2DKZqhKOy5XipaGBsBfjHvWC4QFyOTAydomD8cHQUAy57936GQPHHD6RU8jM6hi8Dgydx3LOv+b8xH/g1PMJW0jSmlw8MqEi2ZlyogXd7wOhFyk26+LZlYLDwc13NgJGnMyQLf54HBnoIt0dMUbKxfh/E7wpLByrLqtKMIonXP1X2JM4MGLYcZsaKnNX7KzCzYKi9YLCZNRCT/EwweviyZm5oDgba1XEpJ6mwwcoFZKt8lOZouAyGKxZ579CnxC42moCRZSiOZsFQUzDgpWpize43Wk7ifzk6+0JCTW14UYgm2pK8uMIXkGQQAQPGckKAzbreg+5Y/eGRYKgpGJuXgsEsacptHYefZzBcMb8xJruJfydpMdpRoihKho0ukW9jAkqaABvPND9TMmiA8GzJEM2aonFMsn02kAXW+iqp001SC6m4JF3jwLIEBrIFGBm/UK+8d8CsSfaI7eM5448A48MmS14wxmhgx44bLablB8lLPq6YVQQDv76t5Zjptykc78ISMKb7/QTO6F/OGSio78/KUGBQD1knU7WSShYq60lhjF7mYPiIH31Yk/Qdi+A+WZbAUBMw5JPAIDHss8GAv8PtnGT0wJrfMFPoUyOlEk7MD9hGkAIYIrpanliw9UXkYEz0pJ5xuiZuhguHXg4GpsLf/HrEuCLmgZsse+Kr/DMdFyRTJQItEjUZSGXFl4Yb9ojJz//BOqFHRzL4vxwMmuuXPyjpJ0plhfgPUBObJV2XXAyb3/g87Q0epZ24WizlghWkzM9wknHh00NENIJYv4WWodqd+2DDD+JXkkyX/4Nzxmnt+Q0Mf4CaOOta5NCf76F8tmTRxcupQuH83narTNWESIZd31iF+hu01Lt2JZbUJMhkn4IRkqVzAe6zJWMjvhTBWBe7V2HsGStVR2O8UeKMltZYY13JgZEkzaXuix2dPAfqvH6xL9P1PDAGuCuCcQ6bmTZ62024NcY1GnK3fMyNl6xJxYphY/kA1YT64tZ+eMmwxYLrckI4FLJC47H/8weBgV8+L2Bx9nU2Neu7llxRvbI9iIr3QnZaTMBo4CKmdFKp3hVpiJo4p+1yb3Y82ZPF7MnIhhLUE8G4zPpCy808WfdwQ1wxWnr02aqLCRihJSWWPm0d+XrMAZKuG8zzDvN1E0LYsRhSKKj5ysazwICfsoq8G+8fOF2G+3LZ9z3mLqy5pQken/bLwRhE6K4YPRVf9xhiITLkRYzGctowaYJeRiMcMbdVy2I39vIFkiHyzhVPn489H5G1koVWtAkYAmJpPLVm2IhlK+mXraFJCXI63tGOBOWbRMozX8QZGzEVjTfwhPMa2tBWgRkwrq+C0isiQGPii0a+tsun0B8PvjWKpJFmZgKIF0gG5rFyl7x9yoHUDUnx0ooaB2P0QkkF3Kb6WTNjIJS2m7bfY7cth81Z4rYw0WzhBZKBFKonuc8ngBEeKBmFkyIYS8Gyyta8OirgrWhzHdPyTWjpkg/NRGf/JWBYlyhLiv/2hJPK0KR2DHenMhih4EAaVWy5FNmuThQq57t/UVirvPuzPNW8hECtaLznzX/Qf3jCKa9erFjclvVnjGAMS20kDdgNwrjchOqnzEMdGv/Zq+grbVQ5Qswa3F4kGZbUf6ZYfIH+sUfcYktCynwFMGJ8HRPCw5g6TL1+wygvpVZXHqVrnmvj8TJtkhzBGJ0f3k5ywppVSmD0v3wjrPHrPrtqz53xg02N0IaFrgaKahLsDtEJ52/uYEW7pctweDC0KScPVAGMiPmTwcAI+FtMBp99/n1eMGD5I2THiBpqEfaCEZs+Q/LC+RoTDlXF9vha01aTuX7iCAZJOj0VDEw8pRaV435OS1xUXS3O0byT9MHb0dNm1kROwXC1RVYy6uAXF98bXpabOVWwbCAcm9jXXK0MVC8DYwOpk+t2H2PY7I60XWgkaPDhebKO23LdxOfKakXPObj+GyzKdA92hNe2X/8KQnPLnl7zEhjL5Mc+AoxeDKN1PbuB+XdE6FXtJNHKhj+/awtDanIypAyG3aHt9DwZpoMqI/cPBwZeQVftbFb6qWCoGTBwd8a+0PU9re9TangXikDhiJk7IWpPEmYnQ0xeRCKpzP46tiV6y+Ai8WuPcslc0pyvD3PjwTM1sSb+mkZXJNP+HDCuY45nmvuM7LeqozJ0PkHnfpf5heFUQfQRW52q8PZgCimRhMQY0nL5TCKtKLmE6JXvCKGHCyZG2MSSxnPBwNewnY+lo/KBcbcG4ifauODEfCL+gd8bPNOyASItDAzfuEPXHt7YZGvSVVfPnV50YOz8QexLFKOZmf44erVgH5oUaLn2ZDp/NcsIN+v1rX2U8uv7ghxz1k/F4vgr25yu6S3Ps86dRc2c51AZtF0dKB14zrc02tqAP1KG/9k55TSF885t+wmDN8sr45kx/P+KvPkHY99a1vGztpoDw6ZK7mZeYgChIzo7+p2f4fCHZHBsaRjJc9f4yFW13eLh6O0WX7Ob3g1pmzfcWfjCqGiWD/wB98LUyh+3xju4g9fV+G/qPLvfLRbjZ7O5TdumczFjR/jJFxI0sIKrTW5uruIZfbdAzTs2IfksInuDBDS7+cX1/Kz+24fe/VIOH+JhjwdetWBFsN/MWtVVriIyP/Xk2cstpXk7/5IGGP7zrkFXbWdfYZAx1BKaxh734gPTi9MXCTR9Ps111A8einfO9O+gaaa3HzAkuoKdtYXPet0JNPTwaSYgJLODlHMdGgSbZlrfmWwRPPYdb80z3gz00MfPf/MLOs1d6QScTB0s7iBfszmMd5Qtuuz1GdkRSVW7zmE4kHf41eyUGBWR8YDncCBvNnRHfChrMCzc+cL+cF7zGE42T1KxocZa+bdFHMzAkmnVyeyFFb5dAt3qi+bg3nepfYMG623D18bo5gDfqz24Bo2uTu6GPYgKojnIt/E3Vy6EtS+d6rD0tar0yxyY/9vxX6XXAREL45+WAAAAAElFTkSuQmCC" alt="VGreen" width="123" height="44"></a>
+        <p style="margin-top:14px;font-size:16px;max-width:34ch">VGreen builds near-farm enterprises that farmers and communities own, run and grow.</p>
+      </div>
+      <div><h5>Work with us</h5><ul><li><a href="/institutions/">Banks and institutions</a></li><li><a href="/farmers/">Farmers and FPOs</a></li><li><a href="/processors/" id="buyers">Processors and exporters</a></li><li><a href="/energy/">Energy and biofuel</a></li></ul></div>
+      <div><h5>VGreen</h5><ul><li><a href="/overview/">How it works</a></li><li><a href="/hubs/">The hubs</a></li><li><a href="/story/">Company story</a></li><li><a href="/notices/">Notices</a></li></ul></div>
+      <div><h5>Contact</h5><ul><li><a href="mailto:partner@vgreen.com.pk">partner@vgreen.com.pk</a></li><li><a href="mailto:kisan@vgreen.com.pk">kisan@vgreen.com.pk</a></li><li>+92 300 5003041</li></ul></div>
+    </div>
+    <div class="foot-base"><span>© 2026 Vital Green (Private) Limited · Pakistan</span></div>
+  </div>
+</footer>
+
+<script>
+/* ===== Stage data (Section 3) ===== */
+const STAGES=[
+ {t:'Buyer-first offtake',k:'Stage 1 · Before sowing',
+  p:'VGreen agrees demand with national food processors and global exporters before sowing.',
+  li:['The buyer and VGreen agree the quality specification: traceability, maximum residue limits for pesticides and the curcumin level in turmeric.','The price and delivery dates are agreed before sowing. The price can rise with costs, as the contract states.','The buyer holds 1 agreement and 1 invoice with the hub. Until the hub has its own legal form, VGreen signs the agreement on the hub’s behalf.'],
+  art:'contract'},
+ {t:'Clustered agronomy',k:'Stage 2 · The season',
+  p:'Small plots next to each other grow 1 crop, to 1 specification, under 1 agronomy plan.',
+  li:['Farmers work in groups of 8 to 10 within a cluster.','VGreen oversees the agronomy in the field through the season.','In the value chains under contract, the buyer funds the inputs. In the others, the hub pays for them and deducts the cost from the first payment.'],
+  art:'cluster'},
+ {t:'The near-farm hub',k:'Stage 3 · Harvest',
+  p:'At the hub the crop is sorted, dried, stored and given its first value addition, close to the field.',
+  li:['The farmer is paid on arrival at the hub gate, when the crop is weighed, and again after the processed crop is sold.','Every lot is traced back to the field.'],
+  art:'photo',img:'img/chili-sorting.jpg',alt:'VGreen photograph'},
+ {t:'Farmer governance and buffer equity',k:'Stage 4 · After sale',
+  p:'The hub keeps part of each season’s profit as a buffer fund.',
+  li:['Farmer committees decide on harvest and sale.','The buffer fund covers unexpected cash needs and small loans to members.','Any unused buffer is the farmers’ equity in the hub, in proportion to each farmer’s ownership stake.'],
+  art:'governance'},
+ {t:'Asset and data collateral',k:'Stage 5 · Finance',
+  p:'The hub building is collateral that a bank already understands. The CropSight record from plot to hub shows the cash flow of each season. A bank can use it to assess a loan.',
+  li:['The next step for CropSight is to let lenders and development finance institutions see this record.'],
+  art:'collateral'}
+];
+const ART={
+ contract:`<svg class="scene" data-art="contract" viewBox="0 0 400 300" aria-hidden="true"><g class="sc-l"><rect x="38" y="34" width="134" height="188" rx="16" fill="#1B4332"/><path d="M92 82V66l9 6v-6l9 6v-6l9 6v10z" fill="none" stroke="#E9B48A" stroke-width="2.4" stroke-linejoin="round"/><path class="sc-line" d="M60 104h90M60 126h90M60 148h90M60 170h58" stroke="#E9B48A" stroke-width="2.6" stroke-linecap="round"/><path class="sc-line" d="M60 198c10-12 18 6 28-4s14-4 22 0" fill="none" stroke="#E9B48A" stroke-width="2.6" stroke-linecap="round"/></g><g class="sc-r"><rect x="228" y="34" width="134" height="188" rx="16" fill="url(#vgFarm)"/><path d="M295 84V66m0 6c-6 0-9-4-9-9 5 0 9 3 9 9zm0-3c6 0 9-4 9-9-5 0-9 3-9 9z" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path class="sc-line" d="M250 104h90M250 126h90M250 148h90M250 170h58" stroke="#fff" stroke-opacity=".9" stroke-width="2.6" stroke-linecap="round"/><path class="sc-line" d="M250 198c10-12 18 6 28-4s14-4 22 0" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></g><path class="sc-flow" d="M172 128h56" stroke="#C86D2D" stroke-width="3" stroke-dasharray="6 5"/><circle class="sc-rip" cx="200" cy="128" r="25" fill="none" stroke="#C86D2D" stroke-width="2" opacity="0"/><g class="sc-seal"><circle cx="200" cy="128" r="25" fill="#C86D2D" stroke="#FFF4E6" stroke-width="3"/><path d="m189 128 7 7 14-15" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></g><text x="105" y="256" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="16" fill="#1E2420">Buyer contract</text><text x="295" y="256" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="16" fill="#1E2420">Farmer contract</text></svg>`,
+ cluster:`<svg class="scene" data-art="cluster" viewBox="0 0 400 300" aria-hidden="true"><circle cx="200" cy="146" r="122" fill="url(#vgMid)" opacity=".7"/><circle class="sc-ring" cx="200" cy="146" r="122" fill="none" stroke="#C86D2D" stroke-width="2.4" stroke-dasharray="9 8"/><g stroke-linejoin="round">${[...Array(12)].map((_,i)=>{const c=i%4,r=Math.floor(i/4);const x=70+c*64-r*30,y=76+r*58+c*14;return `<g class="sc-plot"><path d="M${x} ${y} l56 -14 l34 22 l-56 14z" fill="url(#vgFarm)" stroke="#1B4332" stroke-width="1.4"/><path d="M${x+18} ${y+4} l40 -10 M${x+28} ${y+12} l40 -10" stroke="#B7E4C7" stroke-width="1.6" stroke-linecap="round"/></g>`}).join('')}</g><text x="200" y="292" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="16" fill="#1E2420">One crop · one specification · one plan</text></svg>`,
+ governance:`<svg class="scene" data-art="governance" viewBox="0 0 400 300" aria-hidden="true"><ellipse cx="200" cy="200" rx="124" ry="36" fill="url(#vgMid)" stroke="#C86D2D" stroke-width="2.2" stroke-dasharray="8 6"/>${[0,1,2,3,4,5].map(i=>{const x=82+i*47.2,y=160-46*Math.sqrt(1-Math.pow((x-200)/135,2));return `<g class="sc-fm"><path d="M${x-17} ${y+16}c0-11 7-18 17-18s17 7 17 18z" fill="url(#vgFarm)"/><circle cx="${x}" cy="${y-14}" r="11" fill="#52B788" stroke="#2D6A4F" stroke-width="2"/></g>`}).join('')}<path class="sc-eqp" d="M234 194C310 200 362 178 362 122" fill="none" stroke="#C86D2D" stroke-width="2.4" stroke-dasharray="6 6" stroke-linecap="round"/><rect x="168" y="172" width="66" height="46" rx="9" fill="#C86D2D"/><path d="M181 188h40M181 201h24" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><g class="sc-eq"><rect x="334" y="62" width="56" height="56" rx="14" fill="#1B4332"/><circle cx="362" cy="90" r="15" fill="none" stroke="#E9B48A" stroke-width="2.6"/><path class="sc-pie" d="M362 90V75a15 15 0 0 1 13 22.5z" fill="#E9B48A"/></g><g class="sc-coins"><circle r="6" fill="#E08A2E" stroke="#FFF4E0" stroke-width="1.6" opacity="0"/><circle r="6" fill="#E08A2E" stroke="#FFF4E0" stroke-width="1.6" opacity="0"/><circle r="6" fill="#E08A2E" stroke="#FFF4E0" stroke-width="1.6" opacity="0"/></g><text x="200" y="272" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="16" fill="#1E2420">Buffer fund becomes farmer equity</text></svg>`,
+ collateral:`<svg class="scene" data-art="collateral" viewBox="0 0 400 300" aria-hidden="true"><path d="M42 134v80h116v-80" fill="url(#vgMid)" stroke="#C86D2D" stroke-width="2.4" stroke-linejoin="round"/><path d="M26 142 100 94l74 48z" fill="#C86D2D" stroke="#C86D2D" stroke-width="2.4" stroke-linejoin="round"/><rect x="86" y="166" width="28" height="48" rx="2" fill="#1B4332"/><rect x="56" y="158" width="18" height="16" rx="2" fill="#fff" stroke="#E2B78E" stroke-width="1.6"/><rect x="126" y="158" width="18" height="16" rx="2" fill="#fff" stroke="#E2B78E" stroke-width="1.6"/><path d="M30 214h140" stroke="#2D6A4F" stroke-width="3" stroke-linecap="round"/><rect x="228" y="94" width="144" height="120" rx="12" fill="#1B4332"/><path d="M248 120h104M248 142h104" stroke="#E9B48A" stroke-opacity=".45" stroke-width="2.4" stroke-linecap="round"/><path class="sc-chart" d="M248 192l22-14 20 7 24-18 26 8" fill="none" stroke="#E9B48A" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><g class="sc-pts"><circle cx="248" cy="192" r="4" fill="#E08A2E"/><circle cx="270" cy="178" r="4" fill="#E08A2E"/><circle cx="290" cy="185" r="4" fill="#E08A2E"/><circle cx="314" cy="167" r="4" fill="#E08A2E"/><circle cx="340" cy="175" r="4" fill="#E08A2E"/></g><text x="100" y="250" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="16" fill="#1E2420">Asset</text><text x="300" y="250" text-anchor="middle" font-family="Source Sans 3" font-weight="700" font-size="16" fill="#1E2420">Data</text><text x="200" y="170" text-anchor="middle" font-family="Newsreader" font-size="52" font-weight="600" fill="#C86D2D">+</text></svg>`
+};
+const rail=document.querySelector('.rail'), fill=rail.querySelector('.fill'), panel=document.querySelector('.panel'), acc=document.querySelector('.acc');
+STAGES.forEach((s,i)=>{
+  rail.insertAdjacentHTML('beforeend',`<li><button role="tab" id="tab${i}" aria-selected="false"><span class="node"><svg><use href="#s${i+1}"/></svg></span><span class="num">STAGE ${i+1}</span><span class="lbl">${s.t}</span></button></li>`);
+  acc.insertAdjacentHTML('beforeend',`<li><button aria-expanded="${i===0}"><span class="node"><svg><use href="#s${i+1}"/></svg></span><span class="t"><small>STAGE ${i+1}</small>${s.t}</span><svg class="chev"><use href="#i-chev"/></svg></button><div class="body">${s.p}<ul>${s.li.map(x=>`<li>${x}</li>`).join('')}</ul>${s.draft?`<p style="margin-top:10px"><span class="draft">${s.draft}</span></p>`:''}<div class="acc-art" aria-hidden="true">${s.art==='photo'?`<img src="${s.img}" alt="" loading="lazy">`:ART[s.art]}</div></div></li>`);
+});
+let cur=0;
+function show(i){
+  cur=i; const s=STAGES[i];
+  rail.querySelectorAll('button').forEach((b,j)=>{b.setAttribute('aria-selected',j===i);b.classList.toggle('done',j<i)});
+  fill.style.width=(80*i/4)+'%';
+  panel.querySelector('.k').textContent=s.k;
+  panel.querySelector('h3').textContent=s.t;
+  panel.querySelector('p').textContent=s.p;
+  panel.querySelector('ul').innerHTML=s.li.map(x=>`<li><svg><use href="#i-check"/></svg><span>${x}</span></li>`).join('')+(s.draft?`<li><span class="draft">${s.draft}</span></li>`:'');
+  panel.querySelector('.panel-art').innerHTML=s.art==='photo'?`<img src="${s.img}" alt="${s.alt}" loading="lazy">`:ART[s.art];
+  panel.querySelector('.prev').disabled=i===0; panel.querySelector('.next').disabled=i===STAGES.length-1;
+}
+rail.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show([...rail.querySelectorAll('button')].indexOf(b))});
+panel.querySelector('.prev').onclick=()=>cur>0&&show(cur-1);
+panel.querySelector('.next').onclick=()=>cur<4&&show(cur+1);
+rail.addEventListener('keydown',e=>{if(e.key==='ArrowRight'&&cur<4){show(cur+1);rail.querySelectorAll('button')[cur].focus()}if(e.key==='ArrowLeft'&&cur>0){show(cur-1);rail.querySelectorAll('button')[cur].focus()}});
+acc.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const open=b.getAttribute('aria-expanded')==='true';acc.querySelectorAll('button').forEach(x=>x.setAttribute('aria-expanded','false'));b.setAttribute('aria-expanded',String(!open))});
+show(0);
+
+/* ===== Hubs map + cards (Section 4) ===== */
+const HUBS=[
+ {id:'ta',name:'Tando Allahyar',prov:'Sindh',since:2019,lead:'Muhammad Irfan',email:'irfan@vgreen.com.pk',crops:['Tomato','Chilli','Guava'],lon:68.72,lat:25.46,ms:'The first FPO was registered in 2026. Farmers own the majority of this hub.',dx:-24,dy:-18,anchor:'end'},
+ {id:'pn',name:'Phool Nagar',prov:'Punjab',since:2021,lead:'Muhammad Mamoon',email:'m.mamoon@vgreen.com.pk',crops:['Maize','Sesame','Chilli','Turmeric','Tomato','Fenugreek'],lon:73.94,lat:31.2,dx:24,dy:5,anchor:'start'},
+ {id:'sk',name:'Skardu',prov:'Gilgit-Baltistan',since:2023,lead:'Umar Shahzad',email:'umer.shahzad@vgreen.com.pk',crops:['Chilli','Tomato','Maize'],lon:75.63,lat:35.29,dx:-24,dy:-12,anchor:'end'},
+ {id:'bd',name:'Badin',prov:'Sindh',since:2024,lead:'Naqi Haider',email:'naqi.haider@vgreen.com.pk',crops:['Sugarcane','Chilli','Tomato'],lon:68.84,lat:24.66,dx:26,dy:18,anchor:'start'}
+];
+const PK=[[61.7,25.1],[63.5,25.3],[66.5,25.2],[67.3,24.6],[68.2,23.7],[68.9,24.3],[70.1,24.3],[71.0,24.4],[71.1,25.5],[70.4,26.5],[70.0,27.7],[70.4,28.0],[71.9,28.5],[72.9,29.0],[73.4,29.9],[74.5,31.0],[74.6,31.9],[75.3,32.3],[74.0,33.0],[74.0,33.9],[73.9,34.5],[74.6,35.0],[76.0,35.2],[77.0,35.5],[77.8,35.5],[76.2,36.9],[75.4,36.9],[74.5,37.1],[73.0,36.9],[71.6,36.6],[71.2,36.1],[71.6,35.5],[71.4,34.9],[70.9,34.2],[71.1,33.9],[70.3,33.4],[69.9,32.6],[69.3,31.9],[68.6,31.8],[67.7,31.4],[66.4,30.8],[66.3,29.9],[65.0,29.5],[63.4,29.4],[61.9,29.0],[61.1,28.3],[61.7,27.3],[62.8,26.6],[63.2,26.7],[61.9,25.9]];
+const k=Math.cos(30*Math.PI/180), S=36;
+const X=lo=>14+(lo-60.9)*S*k, Y=la=>16+(37.4-la)*S;
+const d=PK.map(([a,b],i)=>(i?'L':'M')+X(a).toFixed(1)+' '+Y(b).toFixed(1)).join(' ')+'Z';
+document.getElementById('pk').setAttribute('d',d);document.getElementById('pk2').setAttribute('d',d);
+const pins=document.getElementById('pins'), links=document.getElementById('links');
+links.innerHTML=`<path d="M${X(68.84)} ${Y(24.66)} L${X(68.72)} ${Y(25.46)} L${X(73.94)} ${Y(31.2)} L${X(75.63)} ${Y(35.29)}"/>`;
+HUBS.forEach(h=>{
+  const x=X(h.lon),y=Y(h.lat);
+  pins.insertAdjacentHTML('beforeend',`<g class="pin" data-id="${h.id}" tabindex="0" role="button" aria-label="${h.name} hub"><circle class="halo" cx="${x}" cy="${y}" r="24"/><g transform="translate(${x} ${y})"><rect class="pb" x="-15" y="-15" width="30" height="30" rx="8"/><path class="pi" d="M-8 0 0-7 8 0M-6-1v8h12v-8M-2 7v-4h4v4"/></g><text x="${x+h.dx}" y="${y+h.dy}" text-anchor="${h.anchor}">${h.name}</text><text class="sub" x="${x+h.dx}" y="${y+h.dy+18}" text-anchor="${h.anchor}">since ${h.since}</text></g>`);
+});
+const cards=document.getElementById('hubcards');
+HUBS.forEach(h=>{
+  cards.insertAdjacentHTML('beforeend',`<div class="hub" data-id="${h.id}" tabindex="0">
+   <div class="hub-top"><h3>${h.name}</h3><span class="prov">${h.prov} · work began ${h.since}</span></div>
+   ${h.ms?`<div class="milestone"><svg><use href="#i-flag"/></svg>${h.ms}</div>`:''}
+   <dl><dt>Hub in-charge</dt><dd>${h.lead}${h.flag?` <span class="draft">${h.flag}</span>`:''}</dd>
+   <dt>Crops</dt><dd class="chips">${h.crops.map(c=>`<span>${c}</span>`).join('')}</dd>
+   <dt>Email</dt><dd><a href="mailto:${h.email}">${h.email}</a></dd></dl>
+  </div>`);
+});
+function sel(id){document.querySelectorAll('.pin,.hub').forEach(e=>e.classList.toggle('on',e.dataset.id===id))}
+document.querySelectorAll('.pin').forEach(p=>{p.addEventListener('click',()=>{sel(p.dataset.id);if(innerWidth<1080)document.querySelector(`.hub[data-id=${p.dataset.id}]`).scrollIntoView({block:'center'})});p.addEventListener('keydown',e=>{if(e.key==='Enter')p.click()})});
+document.querySelectorAll('.hub').forEach(c=>{c.addEventListener('mouseenter',()=>sel(c.dataset.id));c.addEventListener('focus',()=>sel(c.dataset.id));c.addEventListener('click',()=>sel(c.dataset.id))});
+sel('ta');
+</script>
+<script>
+/* ===== Motion: tags for the drawings built by the scripts above (runs before the motion engine) ===== */
+(function(){
+  const map=document.getElementById('map'); if(!map||typeof HUBS==='undefined')return;
+  // hub map: pins drop in the order the hubs began (2019, 2021, 2023, 2024)
+  const order=[...HUBS].sort((a,b)=>a.since-b.since).map(h=>h.id);
+  map.querySelectorAll('#pins .pin').forEach(p=>{const i=Math.max(0,order.indexOf(p.dataset.id));
+    p.classList.add('mo-drop');p.style.setProperty('--mo-dl',(1.0+i*0.35).toFixed(2)+'s');});
+  // the dashed links draw after the pins: a solid copy of the link path, drawn in a mask, keeps the dashes as they are
+  const lp=document.querySelector('#links path'), defs=map.querySelector('defs');
+  if(lp&&defs){const NS='http://www.w3.org/2000/svg';
+    const m=document.createElementNS(NS,'mask');m.id='moLinksMask';
+    [['maskUnits','userSpaceOnUse'],['x','0'],['y','0'],['width','560'],['height','520']].forEach(([k,v])=>m.setAttribute(k,v));
+    const mp=document.createElementNS(NS,'path');
+    [['d',lp.getAttribute('d')],['fill','none'],['stroke','#fff'],['stroke-width','8'],['stroke-linecap','round'],['class','mo-draw'],['data-mo-delay','2.5']].forEach(([k,v])=>mp.setAttribute(k,v));
+    mp.style.setProperty('--mo-d','1.4s');
+    m.appendChild(mp);defs.appendChild(m);document.getElementById('links').setAttribute('mask','url(#moLinksMask)');}
+})();
+</script>
+<script>
+/* ===== Diagram motion, Page 1 (Tahir, 2 Dec 2026: colour, and movement that means something). Each drawing moves only while it is on screen. ===== */
+(function(){
+ const NS='http://www.w3.org/2000/svg', L=[];
+ const io=new IntersectionObserver(es=>es.forEach(e=>L.forEach(l=>{if(l.el===e.target)l.vis=e.isIntersecting})),{threshold:0.1});
+ function loop(el,step){if(!el)return null;const l={el,vis:false,t:0,step};L.push(l);io.observe(el);return l}
+ let last=0;
+ (function frame(ts){const dt=Math.min(0.05,(ts-(last||ts))/1000);last=ts;
+   L.forEach(l=>{if(!l.vis)return;l.t+=dt;try{l.step(dt,l.t)}catch(e){}});requestAnimationFrame(frame)})(0);
+ const mk=(tag,at,par)=>{const e=document.createElementNS(NS,tag);for(const k in at)e.setAttribute(k,at[k]);if(par)par.appendChild(e);return e};
+ const ease=x=>x<=0?0:x>=1?1:x*x*(3-2*x);
+ const overlay=host=>mk('svg',{class:'dotlayer','aria-hidden':'true'},host);
+ const rel=(el,host)=>{const a=el.getBoundingClientRect(),b=host.getBoundingClientRect();return {x:a.left-b.left+a.width/2,y:a.top-b.top+a.height/2}};
+ const dot=(par,r)=>mk('circle',{r:r||7,fill:'#E08A2E',stroke:'#FFF4E0','stroke-width':1.6},par);
+
+ const mix=(c1,c2,k)=>{const h=c=>[1,3,5].map(i=>parseInt(c.substr(i,2),16)),A=h(c1),B=h(c2);return 'rgb('+A.map((v,i)=>Math.round(v+(B[i]-v)*k)).join(',')+')'};
+ const clamp=x=>x<0?0:x>1?1:x;
+
+ /* 1. Without a hub: every crop dot loses value gradually as it crosses the open-sky drying and the loss (it shrinks, fades and turns the loss colour); no dot is counted as lost or kept */
+ const oldFlow=document.querySelector('.lane.old .flow');
+ if(oldFlow){const lay=overlay(oldFlow),P=[];let acc=0.6;
+  loop(oldFlow,dt=>{const ic=oldFlow.querySelectorAll('.step .ic');if(ic.length<4)return;
+   const a=rel(ic[0],oldFlow),d=rel(ic[3],oldFlow);lay.setAttribute('viewBox',`0 0 ${oldFlow.clientWidth} ${oldFlow.clientHeight}`);
+   const dx=d.x-a.x,dy=d.y-a.y,l2=(dx*dx+dy*dy)||1,len=Math.sqrt(l2);
+   const at=el=>{const q=rel(el,oldFlow);return ((q.x-a.x)*dx+(q.y-a.y)*dy)/l2};
+   const m0=at(ic[1])-0.06,m1=at(ic[2])+0.06;
+   acc+=dt;if(acc>1.1&&P.length<8){acc=0;P.push({c:dot(lay),u:0})}
+   for(let i=P.length-1;i>=0;i--){const p=P[i];p.u+=dt*74/len;
+    const k=ease(clamp((p.u-m0)/(m1-m0))),u=Math.min(p.u,1);
+    p.c.setAttribute('cx',(a.x+dx*u).toFixed(1));p.c.setAttribute('cy',(a.y+dy*u).toFixed(1));
+    p.c.setAttribute('r',(7-3.5*k).toFixed(2));p.c.setAttribute('fill',mix('#E08A2E','#B5543A',k));
+    p.c.setAttribute('opacity',(Math.min(1-0.55*k,(1-u)/0.05)).toFixed(2));
+    if(p.u>=1){p.c.remove();P.splice(i,1)}}
+  });}
+
+ /* 2. With a VGreen hub: every crop dot crosses the hub in view along the zone's bottom strip and grows and deepens there (value kept and added), then reaches the buyer and the bank; the hub's work lights up in turn */
+ const route=document.querySelector('.lane.new .route');
+ if(route){const lay=overlay(route),P=[],R=[],ops=[...route.querySelectorAll('.ops li')];let acc=1.2,lt=0,li=-1;
+  loop(route,dt=>{const zEl=route.querySelector('.hubzone'),fEl=route.querySelector('.rt-farm'),kEl=route.querySelector('.rt-bank');if(!zEl||!fEl||!kEl)return;
+   const f=rel(fEl,route),k=rel(kEl,route),z=zEl.getBoundingClientRect(),rb=route.getBoundingClientRect();
+   lay.setAttribute('viewBox',`0 0 ${route.clientWidth} ${route.clientHeight}`);
+   const vert=Math.abs(k.y-f.y)>Math.abs(k.x-f.x), len=(vert?k.y-f.y:k.x-f.x)||1;
+   const z0=((vert?z.top-rb.top:z.left-rb.left)-(vert?f.y:f.x))/len, z1=((vert?z.bottom-rb.top:z.right-rb.left)-(vert?f.y:f.x))/len;
+   lt+=dt;if(lt>1.1&&ops.length){lt=0;if(li>=0)ops[li].classList.remove('lit');li=(li+1)%ops.length;ops[li].classList.add('lit')}
+   acc+=dt;if(acc>1.6&&P.length<8){acc=0;P.push({c:dot(lay),u:0})}
+   for(let i=P.length-1;i>=0;i--){const p=P[i];p.u+=dt*(vert?96:84)/Math.abs(len);
+    const g=ease(clamp((p.u-z0)/(z1-z0))),u=Math.min(p.u,1);
+    p.c.setAttribute('r',(7+3*g).toFixed(2));p.c.setAttribute('fill',mix('#E08A2E','#C86D2D',g));
+    p.c.setAttribute('stroke',g>0.5?'#FBE3CC':'#FFF4E0');p.c.setAttribute('stroke-width',(1.6+1*g).toFixed(2));
+    p.c.setAttribute('cx',(f.x+(vert?0:len*u)).toFixed(1));p.c.setAttribute('cy',(f.y+(vert?len*u:0)).toFixed(1));
+    if(p.u>=1){p.c.remove();P.splice(i,1);R.push({c:mk('circle',{cx:k.x,cy:k.y,r:46,fill:'none',stroke:'#C86D2D','stroke-width':2.4},lay),t:0})}}
+   const r0=(vert?30:44);
+   for(let i=R.length-1;i>=0;i--){const r=R[i];r.t+=dt;const q=r.t/1.4;r.c.setAttribute('cx',k.x);r.c.setAttribute('cy',k.y);r.c.setAttribute('r',(r0+22*q).toFixed(1));r.c.setAttribute('opacity',Math.max(0,0.7*(1-q)).toFixed(2));if(q>=1){r.c.remove();R.splice(i,1)}}
+  });}
+
+ /* 3. The 5 stages: a crop dot walks the season from stage 1 to stage 5, then the next season begins */
+ const st=document.querySelector('.stepper'), railEl=st&&st.querySelector('.rail');
+ if(railEl){const d=document.createElement('span');d.className='raildot';d.setAttribute('aria-hidden','true');railEl.appendChild(d);
+  loop(st,(dt,t)=>{if(t<1.4)return;const u=((t-1.4)*0.09)%1;d.style.left=(10+80*u).toFixed(2)+'%';d.style.opacity=Math.min(1,u*12,(1-u)*12).toFixed(2)})}
+
+ /* 4. Stage drawings: each one builds, then keeps a slow loop that shows what the stage does */
+ function art(s,t){const k=s.dataset.art;
+  if(k==='contract'){const i=ease(t/0.7),l=s.querySelector('.sc-l'),r=s.querySelector('.sc-r');
+   l.setAttribute('transform',`translate(${(-34*(1-i)).toFixed(1)} 0)`);l.style.opacity=i;r.setAttribute('transform',`translate(${(34*(1-i)).toFixed(1)} 0)`);r.style.opacity=i;
+   s.querySelectorAll('.sc-line').forEach((p,j)=>{const n=p.getTotalLength();p.style.strokeDasharray=n;p.style.strokeDashoffset=(n*(1-ease((t-0.5-(j%2)*0.25)/0.9))).toFixed(1)});
+   const se=s.querySelector('.sc-seal');se.style.transformBox='fill-box';se.style.transformOrigin='center';se.style.transform=`scale(${ease((t-1.3)/0.45).toFixed(3)})`;
+   s.querySelector('.sc-flow').style.strokeDashoffset=(-t*12).toFixed(1);
+   const rp=s.querySelector('.sc-rip');if(t>1.9){const q=((t-1.9)%2.6)/2.6;rp.setAttribute('r',(25+30*q).toFixed(1));rp.setAttribute('opacity',(0.75*(1-q)).toFixed(2))}}
+  else if(k==='cluster'){s.querySelectorAll('.sc-plot').forEach((g,j)=>{g.style.opacity=ease((t-j*0.07)/0.4);const w=((t-1.4-j*0.15)%4+4)%4;const b=t>1.4&&w<0.7?Math.sin(w/0.7*Math.PI):0;g.style.filter=b>0.01?`brightness(${(1+0.4*b).toFixed(2)})`:''});
+   s.querySelector('.sc-ring').style.strokeDashoffset=(-t*7).toFixed(1)}
+  else if(k==='governance'){s.querySelectorAll('.sc-fm').forEach((g,j)=>{g.style.opacity=ease((t-j*0.1)/0.4)});
+   const p=s.querySelector('.sc-eqp'),n=p.getTotalLength();p.style.strokeDashoffset=(-t*9).toFixed(1);
+   s.querySelectorAll('.sc-coins circle').forEach((c,j)=>{const t0=0.9+j*1.1;if(t<t0){c.setAttribute('opacity','0');return}const u=((t-t0)/3.3)%1,pt=p.getPointAtLength(u*n);
+    c.setAttribute('cx',pt.x.toFixed(1));c.setAttribute('cy',pt.y.toFixed(1));c.setAttribute('opacity',Math.min(1,u*8,(1-u)*8).toFixed(2))});
+   const pie=s.querySelector('.sc-pie');pie.style.opacity=(0.55+0.45*Math.abs(Math.sin(t*0.9))).toFixed(2)}
+  else if(k==='collateral'){const c=s.querySelector('.sc-chart'),n=c.getTotalLength(),w=(t%5.5)/5.5;c.style.strokeDasharray=n;c.style.strokeDashoffset=(n*(1-ease(w/0.4))).toFixed(1);
+   const out=w>0.88?Math.max(0,1-(w-0.88)*8.3):1;c.style.opacity=out.toFixed(2);
+   s.querySelectorAll('.sc-pts circle').forEach((d,j)=>d.setAttribute('opacity',(w>0.03+j*0.08?out:0).toFixed(2)))}
+ }
+ document.querySelectorAll('.panel-art,.acc-art').forEach(el=>loop(el,dt=>{const s=el.querySelector('svg.scene');if(!s)return;s._t=(s._t||0)+dt;art(s,s._t)}));
+ const accEl=document.querySelector('.acc');if(accEl)accEl.addEventListener('click',()=>accEl.querySelectorAll('svg.scene').forEach(s=>{s._t=0}));
+
+ /* 5. Hub map: crop dots move along the line that links the hubs; the chosen hub sends out a slow ring */
+ const map=document.getElementById('map'), lp=map&&map.querySelector('#links path'), md=document.getElementById('mapdots');
+ if(map&&lp&&md){const n=lp.getTotalLength(),ds=[0,1,2].map(()=>dot(md,5.5));ds.forEach(c=>c.setAttribute('opacity','0'));
+  loop(map,(dt,t)=>{if(t<3.8)return;const tt=t-3.8;
+   ds.forEach((c,j)=>{const u=(tt/11+j/3)%1,pt=lp.getPointAtLength(u*n);c.setAttribute('cx',pt.x.toFixed(1));c.setAttribute('cy',pt.y.toFixed(1));c.setAttribute('opacity',Math.min(1,u*10,(1-u)*10).toFixed(2))});
+   const on=map.querySelector('.pin.on .halo');map.querySelectorAll('.pin .halo').forEach(x=>{if(x!==on)x.style.opacity='0'});
+   if(on){const q=(tt%2.4)/2.4;on.setAttribute('r',(17+24*q).toFixed(1));on.style.opacity=(0.5*(1-q)).toFixed(2)}})}
+
+ /* 6. Milestones: oil drips from the press; CropSight records travel from the plots to the record; the road runs on to hub 10 */
+ const oil=document.querySelector('svg[data-art="oil"]');
+ if(oil){const d=oil.querySelector('.m-drip');loop(oil,(dt,t)=>{const q=(t%2.6)/2.6;d.setAttribute('cy',(66+16*ease(q/0.75)).toFixed(1));d.setAttribute('opacity',(q<0.75?Math.min(1,q*8):Math.max(0,1-(q-0.75)*4)).toFixed(2))})}
+ const crop=document.querySelector('svg[data-art="crop"]');
+ if(crop){const cs=crop.querySelectorAll('.m-dots circle');loop(crop,(dt,t)=>cs.forEach((c,j)=>{const u=(t/3.9+j/3)%1;c.setAttribute('cx',(80+112*u).toFixed(1));c.setAttribute('opacity',Math.min(1,u*8,(1-u)*8).toFixed(2))}))}
+ const road=document.querySelector('svg[data-art="road"]');
+ if(road){const a=road.querySelector('#hubarc'),c=road.querySelector('.m-trav'),n=a.getTotalLength();
+  loop(road,(dt,t)=>{if(t<1.8)return;const u=((t-1.8)/6.5)%1,pt=a.getPointAtLength(u*n);c.setAttribute('cx',pt.x.toFixed(1));c.setAttribute('cy',pt.y.toFixed(1));c.setAttribute('opacity',Math.min(1,u*8,(1-u)*8).toFixed(2))})}
+})();
+</script>
+<script>
+/* ===== VGreen motion engine (shared by every page; inline copy in each page) =====
+   Plays only when a scene is on screen; pauses when it leaves. Gentle motion plays even when the
+   device asks for reduced motion (Tahir, 2 Dec 2026): draw-ins once, slow flows, nothing fast or flashing.
+
+   Mark-up API (add to existing SVG or HTML):
+     data-mo-scene                 on the svg or container that is watched (10% visible)
+     class="mo-draw"               a path/line/rect/circle stroke draws itself in
+     class="mo-pop"                an element scales in
+     class="mo-fade"               an element fades and rises in
+     data-mo-delay="0.4"           delay in seconds (on any of the above)
+     data-mo-stagger="0.08"        on a scene or group: children with mo-pop/mo-fade/mo-draw get i*stagger extra delay
+     class="mo-flow"               dashed stroke flows continuously while visible
+     class="mo-sway"               sways gently while visible (grass, trees)
+     class="mo-pulse"              pulses gently while visible
+     data-mo-count="10200"         HTML text counts up once from 0 (keeps the separators of the final text)
+     data-mo-travel="#pathId"      an svg element (circle/g) travels along the path while visible;
+                                   data-mo-dur="6" seconds per trip, data-mo-offset="0.5" start share
+     data-mo-seq="0.5"             on a container: its direct children get class mo-lit one after another, once
+*/
+(function(){
+  const css=`
+  [data-mo-scene] .mo-draw{stroke-dasharray:var(--mo-len);stroke-dashoffset:var(--mo-len);transition:stroke-dashoffset var(--mo-d,1.3s) ease var(--mo-dl,0s)}
+  [data-mo-scene].mo-in .mo-draw{stroke-dashoffset:0}
+  [data-mo-scene] .mo-pop{transform:scale(0);transform-box:fill-box;transform-origin:center;transition:transform .55s cubic-bezier(.3,1.55,.5,1) var(--mo-dl,0s)}
+  [data-mo-scene].mo-in .mo-pop{transform:scale(1)}
+  [data-mo-scene] .mo-fade{opacity:0;transform:translateY(10px);transition:opacity .6s ease var(--mo-dl,0s),transform .6s ease var(--mo-dl,0s)}
+  [data-mo-scene].mo-in .mo-fade{opacity:1;transform:none}
+  @keyframes moflow{to{stroke-dashoffset:-28}}
+  .mo-flow{animation:moflow 1.8s linear infinite;animation-play-state:paused}
+  .mo-play .mo-flow,.mo-play.mo-flow{animation-play-state:running}
+  @keyframes mosway{0%,100%{transform:rotate(-2.2deg)}50%{transform:rotate(2.2deg)}}
+  .mo-sway{transform-box:fill-box;transform-origin:50% 100%;animation:mosway 4.5s ease-in-out infinite;animation-play-state:paused}
+  .mo-play .mo-sway{animation-play-state:running}
+  @keyframes mopulse{0%,100%{opacity:1}50%{opacity:.45}}
+  .mo-pulse{animation:mopulse 2.4s ease-in-out infinite;animation-play-state:paused}
+  .mo-play .mo-pulse,.mo-play.mo-pulse{animation-play-state:running}
+  [data-mo-seq]>*{transition:opacity .5s ease,transform .5s ease}
+  [data-mo-seq].mo-armed>*:not(.mo-lit){opacity:.28}
+  [data-mo-seq]>.mo-lit{opacity:1}
+  `;
+  const st=document.createElement('style'); st.textContent=css; document.head.appendChild(st);
+
+  function prep(scene){
+    // stroke lengths for draw-ins
+    scene.querySelectorAll('.mo-draw').forEach(el=>{let L=0;try{L=el.getTotalLength()}catch(e){} if(!L){const b=el.getBBox?el.getBBox():{width:200,height:0};L=2*(b.width+b.height)||300}
+      el.style.setProperty('--mo-len',Math.ceil(L)+1);});
+    // delays and staggers
+    const stag=[...scene.querySelectorAll('[data-mo-stagger]')]; if(scene.hasAttribute('data-mo-stagger'))stag.unshift(scene);
+    stag.forEach(g=>{const s=parseFloat(g.dataset.moStagger)||0;[...g.children].filter(c=>c.matches('.mo-pop,.mo-fade,.mo-draw')).forEach((c,i)=>{const base=parseFloat(c.dataset.moDelay||g.dataset.moDelay||0);c.style.setProperty('--mo-dl',(base+i*s)+'s')})});
+    scene.querySelectorAll('[data-mo-delay]').forEach(el=>{if(!el.style.getPropertyValue('--mo-dl'))el.style.setProperty('--mo-dl',el.dataset.moDelay+'s')});
+    // sequences start dimmed
+    scene.querySelectorAll('[data-mo-seq]').forEach(s=>s.classList.add('mo-armed'));
+    if(scene.hasAttribute('data-mo-seq'))scene.classList.add('mo-armed');
+  }
+  function counts(scene){
+    scene.querySelectorAll('[data-mo-count]').forEach(el=>{if(el.dataset.moDone)return;el.dataset.moDone=1;
+      const fin=el.textContent, n=parseFloat(el.dataset.moCount), t0=performance.now(), D=1400;
+      (function tick(t){const k=Math.min(1,(t-t0)/D), e=1-Math.pow(1-k,3), v=Math.round(n*e);
+        el.textContent=k<1?v.toLocaleString('en-US'):fin; if(k<1)requestAnimationFrame(tick)})(t0);});
+  }
+  function seqs(scene){
+    const list=[...scene.querySelectorAll('[data-mo-seq]')]; if(scene.hasAttribute('data-mo-seq'))list.unshift(scene);
+    list.forEach(s=>{if(s.dataset.moDone)return;s.dataset.moDone=1;const step=parseFloat(s.dataset.moSeq)||0.5;
+      [...s.children].forEach((c,i)=>setTimeout(()=>c.classList.add('mo-lit'),(0.3+i*step)*1000));});
+  }
+  // travellers
+  const T=[];
+  function travellers(scene){
+    scene.querySelectorAll('[data-mo-travel]').forEach(el=>{const p=document.querySelector(el.dataset.moTravel); if(!p||!p.getTotalLength)return;
+      T.push({el,p,scene,L:p.getTotalLength(),dur:parseFloat(el.dataset.moDur)||6,u:parseFloat(el.dataset.moOffset)||0});});
+  }
+  let last=0;
+  function frame(ts){const dt=Math.min(0.05,(ts-(last||ts))/1000);last=ts;
+    T.forEach(t=>{if(!t.scene.classList.contains('mo-play'))return;t.u=(t.u+dt/t.dur)%1;const pt=t.p.getPointAtLength(t.u*t.L);
+      t.el.setAttribute('transform',`translate(${pt.x.toFixed(1)} ${pt.y.toFixed(1)})`);
+      const fade=Math.min(1,t.u*8,(1-t.u)*8); t.el.style.opacity=fade.toFixed(2);});
+    requestAnimationFrame(frame);}
+  requestAnimationFrame(frame);
+
+  const io=new IntersectionObserver(es=>es.forEach(e=>{const s=e.target;
+    if(e.isIntersecting){s.classList.add('mo-in','mo-play');counts(s);seqs(s);}
+    else s.classList.remove('mo-play');}),{threshold:0.1});
+  const st2=document.createElement('style');st2.textContent='[data-mo-scene].mo-noanim,[data-mo-scene].mo-noanim *{transition:none!important}';document.head.appendChild(st2);
+  // start states are set with transitions off, then watching starts 2 frames later, so the first play is never cancelled (review M1)
+  function init(){const fresh=[];document.querySelectorAll('[data-mo-scene]').forEach(s=>{if(s.dataset.moReady)return;s.dataset.moReady=1;s.classList.add('mo-noanim');prep(s);travellers(s);fresh.push(s);});
+    if(!fresh.length)return;void document.body.offsetHeight;requestAnimationFrame(()=>requestAnimationFrame(()=>fresh.forEach(s=>{s.classList.remove('mo-noanim');io.observe(s);})));}
+  window.VGMotion={init};
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
+})();
+</script>
+</body>
 </html>
