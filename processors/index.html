@@ -17,6 +17,8 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="VGreen logo with the line: VGreen’s mission is to build rural small and medium enterprises (SMEs) that farmers own and govern. VGreen has served 10,200 farmers.">
 <meta name="twitter:card" content="summary_large_image">
+<script>document.documentElement.classList.add('mo-js')</script>
+<style>/* hide drawings until the motion engine sets their start state, so they never flash finished (4 Dec 2026); shown after 3 s whatever happens */.mo-js [data-mo-scene]:not([data-mo-ready]){visibility:hidden;animation:mo-reveal 0s 3s forwards}@keyframes mo-reveal{to{visibility:visible}}</style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -1143,6 +1145,12 @@ window.vzEase=t=>t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2;
    p.c.setAttribute('cx',p.x.toFixed(1));p.c.setAttribute('opacity',Math.max(0,Math.min(1,(400-p.x)/18)).toFixed(2));
    if(p.x>400){p.c.remove();P.splice(i,1)}}
   sts.forEach((s,k)=>s.classList.toggle('on',!!lit[k]))}}});})();
+</script>
+<script>
+/* Tile drawing: hide it when the tile text leaves it too little room, instead of shrinking it to a speck (4 Dec 2026) */
+(function(){const p=document.querySelector('.tdet'),b=document.getElementById('tileBox');if(!p||!b||!window.ResizeObserver)return;
+  const fit=()=>{const v=p.querySelector('.tdv');if(!v)return;const cs=getComputedStyle(p);const room=p.clientHeight-parseFloat(cs.paddingTop)-parseFloat(cs.paddingBottom)-b.offsetHeight-18;v.style.visibility=room<90?'hidden':'';};
+  const ro=new ResizeObserver(fit);ro.observe(b);ro.observe(p);fit();})();
 </script>
 <script>
 /* ===== VGreen motion engine (shared by every page; inline copy in each page) =====
