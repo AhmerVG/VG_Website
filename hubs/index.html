@@ -360,6 +360,15 @@ footer .logo img{height:36px}
 [data-mo-scene] .mo-fade{transition:opacity .6s ease var(--mo-dl,0s),transform .6s ease var(--mo-dl,0s)!important}
 [data-mo-seq]>*{transition:opacity .5s ease,transform .5s ease!important}
 </style>
+<style>
+/* Where this leads: vision band (site consistency fixes v3, 4 Dec 2026) */
+.vband{padding:48px 0}
+.vision{max-width:860px;background:var(--sand);border-left:4px solid var(--terra);border-radius:0 14px 14px 0;padding:26px 30px}
+.vision.in{margin:44px 0 8px}
+.vision .eyebrow{margin-bottom:10px}
+.vision p{font-family:var(--serif);font-size:clamp(18px,1.7vw,21px);line-height:1.5;color:var(--ink);margin:0;max-width:none}
+@media (max-width:640px){.vband{padding:36px 0}.vision{padding:22px 20px}}
+</style>
 </head>
 <body>
 
@@ -397,7 +406,7 @@ footer .logo img{height:36px}
     <div>
       <div class="eyebrow">The hubs</div>
       <h1 id="h1">The <em>hub network</em>: 4 hubs, 18 clusters.</h1>
-      <p class="lede">A hub is a working yard near the farm where a crop is weighed, graded, dried or processed, sampled, packed and traced. It is also where the contract signed before sowing is carried out. The sections below show where the hubs are, who runs them and the work done inside each.</p>
+      <p class="lede">A hub is a tool, not the mission. The mission is to build rural small and medium enterprises (SMEs) that farmers own and govern. Each hub is built to become 1 of these rural SMEs near the farm. It grades, dries or processes and traces the crop. It carries out the buyer contract signed before sowing. The sections below show where the hubs are, who runs them and the work done inside each.</p>
       <div class="ctas">
         <a class="btn btn-terra" href="mailto:partner@vgreen.com.pk?subject=Visiting%20a%20hub">Arrange a visit <svg><use href="#i-arrow"/></svg></a>
         <a class="btn btn-ghost" href="#where">Where they are</a>
@@ -518,6 +527,16 @@ footer .logo img{height:36px}
 </section>
 
 <!-- ========== VISIT ========== -->
+<!-- ========== WHERE THIS LEADS ========== -->
+<section class="vband" aria-label="Where this leads">
+  <div class="wrap">
+    <div class="vision" role="note" aria-label="Where this leads">
+      <div class="eyebrow">Where this leads</div>
+      <p>The next steps towards rural SMEs that farmers own and govern are hub 10 and then 20 hubs by 2030. Hub 10 is meant to be the national blueprint, with a validated operating model. These steps are meant to lead to a national farmer marketing company that farmers own through their hubs.</p>
+    </div>
+  </div>
+</section>
+
 <section class="contact" aria-labelledby="h-visit">
   <div class="wrap">
     <div class="eyebrow">Visit a hub</div>
@@ -585,7 +604,7 @@ const HBH=[
  {n:'01',name:'The first hub',live:1,built:'VGreen asked the village to provide land or a building. The village declined, so VGreen built the hub on its own land, with its own machines.',owns:'VGreen built the hub and owned it at first. Since the FPO was registered in 2026, farmers own the majority of it. Farmers use the hub. Buyers who want a set quality sign their contracts through it.',vg:'Builder, first owner and operator, serving both the farmer and the buyer.',note:'The lesson: a hub can start without local ownership. Trust has to be earned in the village before anyone will invest alongside VGreen.'},
  {n:'02',name:'The second hub',live:1,built:'Farmers contributed the land as equity. VGreen built the structure.',owns:'Ownership is split. The land belongs to the farmers. VGreen built the shed on it.',vg:'VGreen built the hub and operates it. This was the first hub where farmers contributed something of their own.',note:'The lesson: once a buyer and a working hub exist next door, farmers contribute their land as equity. They would never have offered it to a stranger.'},
  {n:'03',name:'The third hub',live:1,built:'Farmers pooled their land and money to build the hub themselves. They then could not agree on decisions.',owns:'The farmers who pooled their land and money own it. VGreen came in as mediator and operator. It runs the hub at the farmers’ invitation.',vg:'VGreen runs the hub at the farmers’ invitation and organises how the farmer-owners take decisions.',note:'The lesson: ownership without a decision-making structure stalls. Governance is the part of VGreen’s hub model still being worked out.'},
- {n:'04',name:'The fourth hub',live:1,built:'1 farmer built it step by step with his own capital, as a rural small and medium enterprise (SME) in the making.',owns:'The farmer who built it owns and runs it. He runs the hub as an enterprise. He buys the crop from the farmers around him at his gate. VGreen signs the contract with the buyer.',vg:'Service partner: buyer access, inputs, harvest services, tracing and documentation.',note:'The lesson: a hub can be run as a private enterprise as readily as a cooperative. The rural SME is the form VGreen’s hub model is built around.'},
+ {n:'04',name:'The fourth hub',live:1,built:'1 farmer built it step by step with his own capital, as a rural SME in the making.',owns:'The farmer who built it owns and runs it. He runs the hub as an enterprise. He buys the crop from the farmers around him at his gate. VGreen signs the contract with the buyer.',vg:'Service partner: buyer access, inputs, harvest services, tracing and documentation.',note:'The lesson: a hub can be run as a private enterprise as readily as a cooperative. The rural SME is the form VGreen’s hub model is built around.'},
  {n:'05',name:'The 5th hub, being set up',live:0,built:'VGreen is arranging a seed partner, a buyer contract and oil extraction at the hub.',owns:'Ownership is being settled with the cluster. The farmer will sell the oilseed to the hub. The hub will press the seed, then grade and pack the oil. It will sell the oil to oil distribution and marketing companies. VGreen plans routine testing at this hub.',vg:'Chain designer and contract manager, performing the same function on a new crop.',note:'The 5th hub is VGreen’s first oilseed hub. It will count towards VGreen’s target of 20 hubs by 2030 once it completes 1 full season, from sowing to payment.'}
 ];
 const hT=document.getElementById('hbhTabs'), hC=document.getElementById('hbhCols'), hL=document.getElementById('hbhLesson');
@@ -597,7 +616,7 @@ hbh(0);
 
 /* ===== Map + hub cards (facts from the current Hubs page; emails are company addresses, calls go to the company line) ===== */
 const HUBS=[
- {id:'ta',name:'Tando Allahyar',prov:'Sindh',since:2019,lead:'Muhammad Irfan',email:'irfan@vgreen.com.pk',crops:['Tomato','Chilli','Guava'],linked:['Shaikh Bhirkio','Matiari','Tando Jam','Hyderabad'],lon:68.72,lat:25.46,ms:'The first farmer organisation (FPO) was registered in 2026. Farmers own the majority of this hub.',dx:-24,dy:-18,anchor:'end'},
+ {id:'ta',name:'Tando Allahyar',prov:'Sindh',since:2019,lead:'Muhammad Irfan',email:'irfan@vgreen.com.pk',crops:['Tomato','Chilli','Guava'],linked:['Shaikh Bhirkio','Matiari','Tando Jam','Hyderabad'],lon:68.72,lat:25.46,ms:'The first farmer producer organisation (FPO) was registered in 2026. Farmers own the majority of this hub.',dx:-24,dy:-18,anchor:'end'},
  {id:'pn',name:'Phool Nagar',prov:'Punjab',since:2021,lead:'Muhammad Mamoon',email:'m.mamoon@vgreen.com.pk',crops:['Maize','Sesame','Chilli','Turmeric','Tomato','Fenugreek'],linked:['Kasur','Renala Khurd','Kanganpur'],lon:73.94,lat:31.2,dx:24,dy:5,anchor:'start'},
  {id:'sk',name:'Skardu',prov:'Gilgit-Baltistan',since:2023,lead:'Umar Shahzad',email:'umer.shahzad@vgreen.com.pk',crops:['Chilli','Tomato','Maize'],linked:['Surrounding valleys'],note:'A plum value chain is being set up.',lon:75.63,lat:35.29,dx:-24,dy:-12,anchor:'end'},
  {id:'bd',name:'Badin',prov:'Sindh',since:2024,lead:'Naqi Haider',email:'naqi.haider@vgreen.com.pk',crops:['Sugarcane','Chilli','Tomato'],linked:['Badin and surroundings'],note:'Sugarcane is a second income stream.',lon:68.84,lat:24.66,dx:26,dy:18,anchor:'start'}

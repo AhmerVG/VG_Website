@@ -291,6 +291,15 @@ footer .logo img{height:36px}
   .ret{display:grid;grid-template-columns:1fr;overflow:visible;margin-left:0;margin-right:0;padding:0;gap:12px}
 }
 </style>
+<style>
+/* Where this leads: vision band (site consistency fixes v3, 4 Dec 2026) */
+.vband{padding:48px 0}
+.vision{max-width:860px;background:var(--sand);border-left:4px solid var(--terra);border-radius:0 14px 14px 0;padding:26px 30px}
+.vision.in{margin:44px 0 8px}
+.vision .eyebrow{margin-bottom:10px}
+.vision p{font-family:var(--serif);font-size:clamp(18px,1.7vw,21px);line-height:1.5;color:var(--ink);margin:0;max-width:none}
+@media (max-width:640px){.vband{padding:36px 0}.vision{padding:22px 20px}}
+</style>
 </head>
 <body>
 
@@ -424,7 +433,7 @@ footer .logo img{height:36px}
 <g transform="translate(714 168)"><g class="gst mo-pop" data-i="4"><rect class="gbx" x="-38.0" y="-38.0" width="76" height="76" rx="16"/><g class="gic" transform="scale(1.27)"><circle r="13"/><text x="0" y="5" text-anchor="middle" font-size="13" font-weight="700" stroke-width="0.6" font-family="Source Sans 3">Rs</text></g><text class="glb" y="58.0" text-anchor="middle" font-size="14">finance</text></g></g>
 <g transform="translate(822 168)"><g class="gst mo-pop" data-i="5"><rect class="gbx" x="-38.0" y="-38.0" width="76" height="76" rx="16"/><g class="gic" transform="scale(1.27)"><rect x="-9" y="-9" width="18" height="18" rx="3"/><path d="M-4-13v4M4-13v4M-4 9v4M4 9v4M-13-4h4M-13 4h4M9-4h4M9 4h4"/></g><text class="glb" y="58.0" text-anchor="middle" font-size="14">technology</text></g></g>
 <text x="552" y="290" text-anchor="middle" font-size="15" fill="#6B4A2E">post-harvest loss · no infrastructure</text>
-<text x="552" y="312" text-anchor="middle" font-size="15" fill="#6B4A2E">no near-farm enterprise · no processing near the field</text>
+<text x="552" y="312" text-anchor="middle" font-size="15" fill="#6B4A2E">no near-farm rural SME · no processing near the field</text>
 <rect x="904" y="88" width="172" height="160" rx="20" fill="#1B4332"/><g transform="translate(990 170) scale(2.6)" fill="none" stroke="#E9B48A" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round"><path d="M-16 14V-2l9-6v6l9-6v6l9-6V14zM9-6V-16h5V-4M-10 6h4M0 6h4"/></g>
 <text x="990" y="282" text-anchor="middle" font-weight="700" font-size="17" fill="#1E2420">MARKET</text><text x="990" y="304" text-anchor="middle" font-size="15" fill="#4A524C">processors · exporters</text><text x="990" y="322" text-anchor="middle" font-size="15" fill="#4A524C">brands · finance</text>
 </g></svg>
@@ -446,7 +455,7 @@ footer .logo img{height:36px}
 <rect x="30" y="137" width="300" height="32" rx="10" fill="#FEF1E3"/><text x="180" y="160" text-anchor="middle" font-family="Newsreader" font-size="24" fill="#9E4F18">The middle: mostly nothing</text>
 <rect x="26" y="440" width="308" height="60" rx="10" fill="#FCE9D6"/>
 <text x="180" y="456" text-anchor="middle" font-size="13" fill="#6B4A2E">post-harvest loss · no infrastructure</text>
-<text x="180" y="474" text-anchor="middle" font-size="13" fill="#6B4A2E">no near-farm enterprise</text><text x="180" y="492" text-anchor="middle" font-size="13" fill="#6B4A2E">no processing near the field</text>
+<text x="180" y="474" text-anchor="middle" font-size="13" fill="#6B4A2E">no near-farm rural SME</text><text x="180" y="492" text-anchor="middle" font-size="13" fill="#6B4A2E">no processing near the field</text>
 <rect x="40" y="524" width="280" height="96" rx="16" fill="url(#gFarm2)"/><text x="180" y="566" text-anchor="middle" font-weight="700" font-size="17" fill="#FFFFFF">FARMER</text><text x="180" y="592" text-anchor="middle" font-size="13.5" fill="#D8F3DC">bottom of the chain</text>
 </g></svg>
       <p class="note" style="margin-top:14px">The gap has 6 parts. Select each one below.</p>
@@ -459,7 +468,7 @@ footer .logo img{height:36px}
       <div>
         <div class="eyebrow">How the model began</div>
         <h3>The founders found the gap in the field</h3>
-        <p>Season after season, the founding team worked with farmers on crop nutrition and agronomy. At each harvest they saw the same result. The farmers grew a good crop. The crop then lost value between the farm and the buyer. The founders saw that the answer was the missing middle. That is the small but critical infrastructure close to the farm that adds value to the crop. A VGreen hub is a centre near the farms that grades and dries the crop, sends samples for testing, records where the crop came from and manages the contracts with buyers.</p>
+        <p>Season after season, the founding team worked with farmers on crop nutrition and agronomy. At each harvest they saw the same result. The farmers grew a good crop. The crop then lost value between the farm and the buyer. The founders saw that the answer was the missing middle. That is the small but critical infrastructure close to the farm that adds value to the crop. A VGreen hub is a centre near the farms. It grades, dries or processes and traces the crop, and manages its buyer contract.</p>
       </div>
     </div>
   </div>
@@ -473,7 +482,7 @@ footer .logo img{height:36px}
       <p>The timeline below covers 2018 to 2026. Choose people, process, capital or outcomes to see each year from that view.</p>
     </div>
     <div class="lenses" role="group" aria-label="Choose a lens"></div>
-    <p class="terms">3 terms are used below. First-loss cover means a partner carries the first part of a loss before anyone else. Value-chain financing means the buyer funds the season, and the funding is settled against the crop the buyer buys. FPO means farmer organisation.</p>
+    <p class="terms">3 terms are used below. First-loss cover means a partner carries the first part of a loss before anyone else. Value-chain financing means the buyer funds the season, and the funding is settled against the crop the buyer buys. FPO stands for farmer producer organisation. This site also calls it a farmer organisation.</p>
     <div class="years" role="group" aria-label="Choose a year" data-mo-scene></div>
     <div class="timeline" id="timeline" aria-live="polite"></div>
     <div class="tlnav"><button class="tp" aria-label="Previous year"><svg><use href="#i-left"/></svg></button><button class="tn" aria-label="Next year"><svg><use href="#i-arrow"/></svg></button><span id="tlcount"></span></div>
@@ -568,6 +577,16 @@ footer .logo img{height:36px}
   </div>
 </section>
 
+<!-- ========== WHERE THIS LEADS ========== -->
+<section class="vband" aria-label="Where this leads">
+  <div class="wrap">
+    <div class="vision" role="note" aria-label="Where this leads">
+      <div class="eyebrow">Where this leads</div>
+      <p>A hub is a tool, not the mission. The mission is to build rural small and medium enterprises (SMEs) that farmers own and govern. The next steps towards that mission are hub 10 and then 20 hubs by 2030. Hub 10 is meant to be the national blueprint, with a validated operating model. These steps are meant to lead to a national farmer marketing company that farmers own through their hubs.</p>
+    </div>
+  </div>
+</section>
+
 </main>
 
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photograph">
@@ -615,8 +634,8 @@ const STEPS=[
  {yr:'2018',t:'First trial',l:{
   people:{n:'4',label:'farmers in the first trial · 24 by the next cycle',text:'4 farmers joined the first trial. By the next cycle there were 24, in 1 cluster. The founders worked in the field alongside them for 5 months.'},
   process:{n:'1',label:'crop · 1 buyer agreed before sowing',text:'The trial covered seed, fertiliser, crop protection, advice and harvest support. The buyer was agreed before sowing.'},
-  capital:{n:'1',label:'source of capital: VGreen’s own',text:'VGreen’s own capital carried the whole season.'},
-  outcomes:{n:'1',label:'informal FPO formed, tested and proved',text:'In the trial, the farmers began to act together as an informal FPO. VGreen tested this over the full crop cycle. The economics held before anything was scaled.'}}},
+  capital:{n:'1',label:'source of capital: the founders’ own',text:'The founders’ own capital carried the whole season.'},
+  outcomes:{n:'1',label:'informal FPO formed and tested',text:'In the trial, the farmers began to act together as an informal FPO. VGreen tested this over the full crop cycle. The economics held before anything was scaled.'}}},
  {yr:'2019',t:'Entity formed',l:{
   people:{n:'2',label:'co-founders, and an early team that took the risk',text:'1 came for a senior management job and was sent to work in the field instead, becoming the first person to run a hub. Another left a corporate career to hold the company together.'},
   process:{n:'3',label:'functions define a hub',text:'Vital Green (Private) Limited was incorporated. VGreen defined the hub by its functions: a quality centre, a traceability centre and a contract-management centre. The foundation of the first hub was laid.'},
@@ -627,24 +646,24 @@ const STEPS=[
   process:{n:'1',label:'structure, land and process started',text:'VGreen secured a structure and land. The hub then became a working site with a daily routine.'},
   capital:{n:'1',label:'source of capital: VGreen',text:'VGreen’s own capital paid to set up the first hub.'},
   outcomes:{n:'1',label:'first order taken by the hub',text:'The Tando Allahyar hub took its first order. It is VGreen’s first hub. Its foundation was laid in 2019. The hub was built in 2020. It became a formal hub that year, when its first crop cycle was contracted through the hub and processed.'}}},
- {yr:'2021',t:'Collapse and rebuild',l:{
-  people:{n:'2',label:'models that failed before one held',text:'VGreen tried a model to give farmers access to finance. No lending partner would fund it. It also tried a single service point for farmers. Both failed. The team stayed with VGreen.'},
+ {yr:'2021',t:'A lending loss and a rebuild',l:{
+  people:{n:'2',label:'models that failed before one held',text:'2 models failed in 2021. The first was VGreen’s own lending model. The Capital view tells that story. The second was a single service point for farmers. The team stayed with VGreen.'},
   process:{n:'3',label:'changes made by 2021',text:'By 2021, VGreen had agronomy designed for each crop, input credit designed for each cluster and skills built to meet each buyer’s needs. These 3 capabilities reduced the input and agronomy risk through precise advice, monitoring, training and early action against climate and disease risk. The Capital view shows what happened to lending in 2021.'},
-  capital:{n:'1',label:'new investor · equity to build hubs and pilot financial products',text:'Descon Holdings Limited (Agri Ventures) invested equity in VGreen. VGreen used it to build hubs and to pilot financial products for the farmers who use them. In the same year, VGreen’s own lending model broke. VGreen’s own capital absorbed the loss. From 2022, the buyer-backed model replaced it. That model still runs.'},
-  outcomes:{n:'1',label:'buyer-backed lending model, from 2022',text:'The 2021 lending loss, told in the Capital view, led to the buyer-backed model. It is shown under 2022 to 2024.'}}},
+  capital:{n:'1',label:'new investor · equity to build hubs and pilot financial products',text:'Descon Holdings Limited (Agri Ventures) invested equity in VGreen. VGreen used it to build hubs and to pilot financial products for the farmers who use them. In the same year, VGreen’s own lending model broke. No lending partner would fund that model. VGreen’s own capital absorbed the loss. From 2022, value-chain financing replaced VGreen’s own lending model. Value-chain financing still runs.'},
+  outcomes:{n:'1',label:'value-chain financing, from 2022',text:'The 2021 lending loss, told in the Capital view, led to value-chain financing. It is shown under 2022 to 2024.'}}},
  {yr:'2022–24',t:'Hub by hub',l:{
-  people:{n:'',label:'youth to take it forward · women as operators and decision-makers',text:'VGreen earned trust again at each hub before anything was built. Women run operations and take decisions in their own right. What VGreen is building depends on rural youth to carry it forward. VGreen therefore runs an academy that trains cooperative managers.'},
+  people:{n:'',label:'youth to take it forward · women as operators and decision-makers',text:'VGreen earned trust again at each hub before anything was built. Women run operations and take decisions in their own right. What VGreen is building depends on rural youth to carry it forward. VGreen therefore runs an academy that trains managers for farmer organisations.'},
   process:{n:'4',label:'hubs · 4 ownership structures · 4 ways to join',text:'The 4 hubs have 4 ownership structures: VGreen-built and now majority-owned by farmers, VGreen-built on land the farmers contributed as equity, farmer-pooled with VGreen operating by invitation, and 1 farmer’s own enterprise. Farmers join in 4 ways: contract farming, supply agreement, service purchase and ownership stake. All 4 hubs perform the same functions.'},
-  capital:{n:'1',label:'lending model survived the pilots: value-chain financing',text:'VGreen piloted several ways of giving farmers access to finance in 2021 and 2022. Only 1 succeeded: value-chain financing under a buyback agreement, the buyer-backed model that still runs. In the 4 value chains under contract, the buyer funds the season and carries the credit risk. In the other 4, the hub bears the input cost and carries the credit risk. A global fund backed farmer and hub capability building at the first 2 hubs, to prove the model and scale it. In the season after 2021, VGreen tried a first climate insurance product. The insurer withdrew it.'},
+  capital:{n:'1',label:'1 model survived the pilots: value-chain financing',text:'VGreen piloted several ways of giving farmers access to finance in 2021 and 2022. Only 1 succeeded: value-chain financing under a buyer contract. It still runs. In the 4 value chains under contract, the buyer funds the season and carries the credit risk. In the other 4, the hub bears the input cost and carries the credit risk. A global fund backed farmer and hub capability building at the first 2 hubs, to prove the model and scale it. In the season after 2021, VGreen tried a first climate insurance product. The insurer withdrew it.'},
   outcomes:{n:'3',label:'changes recorded by the hub teams',text:'Farmers kept returning to the hubs. As they returned, VGreen added hubs 1 at a time. Each new hub had a different ownership structure from the hubs before it. Some farmers asked to lead the building of a hub themselves. The hub teams also recorded 3 changes among farmers. Farmers’ informal debt fell. Farmers saved for the first time. Farmers bought productive livestock. These 3 changes are observations from the hub teams.'}}},
  {yr:'2025',t:'Climate first-loss cover',l:{
   people:{n:'300',label:'farmers covered through the floods',text:'Floods hit about 300 farmers. No farmer carried the loss alone. Separately, in Skardu, a community that had doubted the chilli crop formed a new cooperative in 2025.'},
   process:{n:'3',label:'instruments behind a 3-year supply commitment from farmers and processors',text:'Loans on damaged crop were frozen. Partners gave first-loss cover. Input costs on destroyed crop were waived. A new sowing window was tested. The hub teams found that it helps the crop adapt to climate risk.'},
-  capital:{n:'3',label:'value-chain financing partners gave first-loss cover',text:'In 2025, 3 value-chain financing partners gave first-loss cover for the climate loss, under contract. It was the first time the loss did not fall on the farmer.'},
+  capital:{n:'3',label:'value-chain financing partners gave first-loss cover',text:'In 2025, 3 value-chain financing partners gave first-loss cover for the climate loss, under contract. It was the first time the farmer did not carry the loss alone.'},
   outcomes:{n:'1',label:'flood year in which the farmer did not carry the loss alone',text:'Climate risk was reduced but is not yet resolved. In 2025, 3 partners gave first-loss cover, that year only. No guarantee covers hub losses. The next step is to discuss first-loss cover and loans to hubs with lenders and institutions.'}}},
  {yr:'2026',t:'Today',today:1,l:{
   people:{n:'10,200',label:'farmers served · 18 clusters · 15 districts',text:'A 5th hub, for oilseed, is being set up with its own farmer group.'},
-  process:{n:'15',label:'cycles · 11 value chains (8 running, 3 in development)',text:'Sesame is cleaned, graded, pressed for oil, packed and sold to an exporter. Oilseed is being set up. The hub will press the seed for oil.'},
+  process:{n:'15',label:'cycles · 11 value chains (8 running, 3 in development or trials)',text:'Sesame is cleaned, graded, pressed for oil, packed and sold to an exporter. The oilseed for the 5th hub is still being arranged. That hub is meant to press the seed for oil.'},
   capital:{n:'',label:'farmer equity, and a hub that can borrow: the structure being built towards',text:'At the oilseed hub, VGreen is building towards 2 things. Farmers will own equity in the hub. The hub will be able to borrow from banks in its own name.'},
   outcomes:{n:'8',label:'crops leaving the hub · 4 under contract to processors, 4 sold to other buyers',text:'The 8 running value chains cover horticulture and field crops. 4 are under contract to national processors. The other 4 are brought together at the hub, processed and sold to other buyers agreed before sowing. Both get the same grading, drying and traceability. VGreen’s target is 20 hubs by 2030.'}}}
 ];
